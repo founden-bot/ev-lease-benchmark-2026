@@ -4,6 +4,10 @@ Open machine-readable dataset of **2026/27 electric vehicle lease benchmarks, co
 
 Maintained by **[EVLease.net](https://evlease.net)**: compare all 1022+ live offers with amortized upfront deposits and interactive local tax calculators at [https://evlease.net](https://evlease.net).
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25129955.svg)](https://doi.org/10.5281/zenodo.25129955)
+
+Cite as: EVLease.net (2026). *EV Lease and Company-Car Tax Benchmark, December 2026* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25129955
+
 ## What is inside
 
 - `countries-ev-tax-2026.csv` / `.json`: Official 2026/27 EV benefit-in-kind and lease tax rules across 14 Western countries (NL 18%/22% bijtelling, UK 4% BiK salary sacrifice, DE 0.25% Dienstwagen up to €100k, US no federal EV credit since 30 Sep 2025, BE 100% deductibility, AT 0% Sachbezug, NO 0% MVA) with official government sources and lowest tracked monthly lease rates.
