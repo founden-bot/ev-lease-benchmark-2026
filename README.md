@@ -6,7 +6,7 @@ Maintained by **[EVLease.net](https://evlease.net)** — compare all 1022+ live 
 
 ## What is inside
 
-- `countries-ev-tax-2026.csv` / `.json` — Official 2026/27 EV benefit-in-kind and lease tax rules across 14 Western countries (NL 18%/22% bijtelling, UK 4% BiK salary sacrifice, DE 0.25% Dienstwagen up to €100k, US §45W lease credit, BE 100% deductibility, AT 0% Sachbezug, NO 0% MVA) with official government sources and lowest tracked monthly lease rates.
+- `countries-ev-tax-2026.csv` / `.json` — Official 2026/27 EV benefit-in-kind and lease tax rules across 14 Western countries (NL 18%/22% bijtelling, UK 4% BiK salary sacrifice, DE 0.25% Dienstwagen up to €100k, US no federal EV credit since 30 Sep 2025, BE 100% deductibility, AT 0% Sachbezug, NO 0% MVA) with official government sources and lowest tracked monthly lease rates.
 - `ev-models-lease-benchmarks-2026.csv` / `.json` — 100 electric vehicles with WLTP range, battery kWh, DC peak charging speed, EU catalogue & UK P11D prices, and lowest tracked effective monthly lease cost.
 
 ## Highlights (December 2026)
@@ -18,7 +18,7 @@ Maintained by **[EVLease.net](https://evlease.net)** — compare all 1022+ live 
 | Germany (DE) | 0.25% Dienstwagen rule up to €100k | Dacia Spring — €125/mo (LeasingMarkt.de) | [Compare DE](https://evlease.net/countries/de) |
 | France (FR) | 70% AEN abatement · Zero CO2 TVS | Citroen e-C3 — €235/mo (Beev) | [Compare FR](https://evlease.net/countries/fr) |
 | Belgium (BE) | 100% corporate deductibility (2026) · 4% VAA | Renault 5 E-Tech — €312/mo (DirectLease) | [Compare BE](https://evlease.net/countries/be) |
-| United States (US) | $7,500 §45W lease credit · EV Loan Refi | Chevrolet Equinox EV — $423/mo (Autopay) | [Compare US](https://evlease.net/countries/us) |
+| United States (US) | No federal EV credit since 30 Sep 2025 · EV loan refinance | Chevrolet Equinox EV — $423/mo (Autopay) | [Compare US](https://evlease.net/countries/us) |
 | Norway (NO) | 0% MVA up to NOK 500k | Tesla Model 3 — 5,763 NOK/mo (Ayvens (LeasePlan / ALD)) | [Compare NO](https://evlease.net/countries/no) |
 | Sweden (SE) | 50% förmånsvärde reduction (up to 350k SEK) | MG MG4 Electric — 3,062 SEK/mo (Carla) | [Compare SE](https://evlease.net/countries/se) |
 | Denmark (DK) | Reduced BEV registration tax | Tesla Model 3 — 3,533 DKK/mo (Ayvens (LeasePlan / ALD)) | [Compare DK](https://evlease.net/countries/dk) |
