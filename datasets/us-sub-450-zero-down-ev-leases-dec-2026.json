@@ -1,0 +1,39 @@
+{
+  "schema_version": "2026.12.2",
+  "publisher": "EVLease.net (O-mega Enterprise, Inc.)",
+  "source_url": "https://evlease.net",
+  "api_endpoint": "https://evlease.net/api/v1/prices",
+  "mcp_endpoint": "https://evlease.net/api/mcp",
+  "license": "CC-BY-4.0",
+  "verified_on": "2026-12-13",
+  "report_window": "December 15, 2026 to January 31, 2027 (Year-End Dealer Quota Clearance)",
+  "title": "US Sub-$450/mo $0-Down Normalized EV Lease Clearance Benchmark (Dec 2026 / Jan 2027)",
+  "market": "US",
+  "hub_url": "https://evlease.net/private-lease",
+  "record_count": 1,
+  "records": [
+    {
+      "offer_id": "live-us-oem-kia-ev3",
+      "country": "US",
+      "model": "Kia EV3",
+      "model_slug": "kia-ev3",
+      "provider": "Kia Finance America (US)",
+      "finance_type": "private-lease",
+      "currency": "USD",
+      "monthly_local": 448,
+      "down_payment_local": 0,
+      "effective_monthly_local": 448,
+      "effective_monthly_usd": 448,
+      "term_months": 36,
+      "annual_km": 16093,
+      "tax_highlight": "Dec 2026 OEM Lease",
+      "battery_kwh": 65,
+      "range_wltp_km": 537,
+      "range_epa_miles": 296,
+      "source_host": "realcartips.com",
+      "verified_on": "2026-12-13",
+      "evlease_model_url": "https://evlease.net/evs/kia-ev3",
+      "evlease_country_url": "https://evlease.net/countries/us"
+    }
+  ]
+}
