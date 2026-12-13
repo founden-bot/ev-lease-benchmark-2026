@@ -1,0 +1,64 @@
+id,country,model,model_slug,live_model_url,provider,finance_type,currency,monthly_local,down_payment_local,effective_monthly_local,term_months,annual_km,tax_highlight,verified_on
+partner-uk-loveelectric-byd-dolphin-sala,UK,BYD Dolphin,byd-dolphin,https://evlease.net/evs/byd-dolphin,loveelectric,salary-sacrifice,GBP,170,0,170,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-loveelectric-renault-5-etech-sala,UK,Renault 5 E-Tech,renault-5-etech,https://evlease.net/evs/renault-5-etech,loveelectric,salary-sacrifice,GBP,198,0,198,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-the-electric-car-scheme-renault-5-etech-sala,UK,Renault 5 E-Tech,renault-5-etech,https://evlease.net/evs/renault-5-etech,The Electric Car Scheme,salary-sacrifice,GBP,202,0,202,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-octopus-ev-renault-5-etech-sala,UK,Renault 5 E-Tech,renault-5-etech,https://evlease.net/evs/renault-5-etech,Octopus Electric Vehicles,salary-sacrifice,GBP,204,0,204,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-loveelectric-mg-mg4-electric-sala,UK,MG MG4 Electric,mg-mg4-electric,https://evlease.net/evs/mg-mg4-electric,loveelectric,salary-sacrifice,GBP,214,0,214,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-the-electric-car-scheme-hyundai-inster-sala,UK,Hyundai Inster,hyundai-inster,https://evlease.net/evs/hyundai-inster,The Electric Car Scheme,salary-sacrifice,GBP,214,0,214,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-octopus-ev-mg-mg4-electric-sala,UK,MG MG4 Electric,mg-mg4-electric,https://evlease.net/evs/mg-mg4-electric,Octopus Electric Vehicles,salary-sacrifice,GBP,221,0,221,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-octopus-ev-hyundai-kona-electric-sala,UK,Hyundai Kona Electric,hyundai-kona-electric,https://evlease.net/evs/hyundai-kona-electric,Octopus Electric Vehicles,salary-sacrifice,GBP,294,0,294,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-loveelectric-skoda-elroq-sala,UK,Skoda Elroq,skoda-elroq,https://evlease.net/evs/skoda-elroq,loveelectric,salary-sacrifice,GBP,298,0,298,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-loveelectric-bmw-ix1-sala,UK,BMW iX1,bmw-ix1,https://evlease.net/evs/bmw-ix1,loveelectric,salary-sacrifice,GBP,303,0,303,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-the-electric-car-scheme-skoda-elroq-sala,UK,Skoda Elroq,skoda-elroq,https://evlease.net/evs/skoda-elroq,The Electric Car Scheme,salary-sacrifice,GBP,305,0,305,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-octopus-ev-skoda-elroq-sala,UK,Skoda Elroq,skoda-elroq,https://evlease.net/evs/skoda-elroq,Octopus Electric Vehicles,salary-sacrifice,GBP,308,0,308,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-octopus-ev-bmw-ix1-sala,UK,BMW iX1,bmw-ix1,https://evlease.net/evs/bmw-ix1,Octopus Electric Vehicles,salary-sacrifice,GBP,313,0,313,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-octopus-ev-renault-scenic-etech-sala,UK,Renault Scenic E-Tech,renault-scenic-etech,https://evlease.net/evs/renault-scenic-etech,Octopus Electric Vehicles,salary-sacrifice,GBP,313,0,313,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-loveelectric-kia-ev3-sala,UK,Kia EV3,kia-ev3,https://evlease.net/evs/kia-ev3,loveelectric,salary-sacrifice,GBP,314,0,314,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-tusker-bmw-ix1-sala,UK,BMW iX1,bmw-ix1,https://evlease.net/evs/bmw-ix1,Tusker (Lloyds Banking Group),salary-sacrifice,GBP,320,0,320,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-the-electric-car-scheme-kia-ev3-sala,UK,Kia EV3,kia-ev3,https://evlease.net/evs/kia-ev3,The Electric Car Scheme,salary-sacrifice,GBP,321,0,321,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-loveelectric-volkswagen-id3-sala,UK,Volkswagen ID.3,volkswagen-id3,https://evlease.net/evs/volkswagen-id3,loveelectric,salary-sacrifice,GBP,323,0,323,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-loveelectric-cupra-born-sala,UK,Cupra Born,cupra-born,https://evlease.net/evs/cupra-born,loveelectric,salary-sacrifice,GBP,323,0,323,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-loveelectric-ford-explorer-ev-sala,UK,Ford Explorer Electric,ford-explorer-ev,https://evlease.net/evs/ford-explorer-ev,loveelectric,salary-sacrifice,GBP,323,0,323,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-loveelectric-peugeot-e-3008-sala,UK,Peugeot E-3008,peugeot-e-3008,https://evlease.net/evs/peugeot-e-3008,loveelectric,salary-sacrifice,GBP,324,0,324,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-octopus-ev-kia-ev3-sala,UK,Kia EV3,kia-ev3,https://evlease.net/evs/kia-ev3,Octopus Electric Vehicles,salary-sacrifice,GBP,325,0,325,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-tusker-kia-ev3-sala,UK,Kia EV3,kia-ev3,https://evlease.net/evs/kia-ev3,Tusker (Lloyds Banking Group),salary-sacrifice,GBP,332,0,332,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-octopus-ev-cupra-born-sala,UK,Cupra Born,cupra-born,https://evlease.net/evs/cupra-born,Octopus Electric Vehicles,salary-sacrifice,GBP,334,0,334,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-loveelectric-volvo-ex30-sala,UK,Volvo EX30,volvo-ex30,https://evlease.net/evs/volvo-ex30,loveelectric,salary-sacrifice,GBP,339,0,339,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-loveelectric-tesla-model-3-sala,UK,Tesla Model 3,tesla-model-3,https://evlease.net/evs/tesla-model-3,loveelectric,salary-sacrifice,GBP,346,0,346,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-the-electric-car-scheme-volvo-ex30-sala,UK,Volvo EX30,volvo-ex30,https://evlease.net/evs/volvo-ex30,The Electric Car Scheme,salary-sacrifice,GBP,347,0,347,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-octopus-ev-volvo-ex30-sala,UK,Volvo EX30,volvo-ex30,https://evlease.net/evs/volvo-ex30,Octopus Electric Vehicles,salary-sacrifice,GBP,350,0,350,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-the-electric-car-scheme-tesla-model-3-sala,UK,Tesla Model 3,tesla-model-3,https://evlease.net/evs/tesla-model-3,The Electric Car Scheme,salary-sacrifice,GBP,353,0,353,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-loveelectric-byd-atto-3-sala,UK,BYD Atto 3,byd-atto-3,https://evlease.net/evs/byd-atto-3,loveelectric,salary-sacrifice,GBP,355,0,355,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-octopus-ev-tesla-model-3-sala,UK,Tesla Model 3,tesla-model-3,https://evlease.net/evs/tesla-model-3,Octopus Electric Vehicles,salary-sacrifice,GBP,357,0,357,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-tusker-volvo-ex30-sala,UK,Volvo EX30,volvo-ex30,https://evlease.net/evs/volvo-ex30,Tusker (Lloyds Banking Group),salary-sacrifice,GBP,358,0,358,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-loveelectric-volkswagen-id4-sala,UK,Volkswagen ID.4,volkswagen-id4,https://evlease.net/evs/volkswagen-id4,loveelectric,salary-sacrifice,GBP,360,0,360,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-octopus-ev-volkswagen-id4-sala,UK,Volkswagen ID.4,volkswagen-id4,https://evlease.net/evs/volkswagen-id4,Octopus Electric Vehicles,salary-sacrifice,GBP,371,0,371,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-tusker-volkswagen-id4-sala,UK,Volkswagen ID.4,volkswagen-id4,https://evlease.net/evs/volkswagen-id4,Tusker (Lloyds Banking Group),salary-sacrifice,GBP,379,0,379,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-octopus-ev-skoda-enyaq-sala,UK,Skoda Enyaq,skoda-enyaq,https://evlease.net/evs/skoda-enyaq,Octopus Electric Vehicles,salary-sacrifice,GBP,381,0,381,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-tusker-skoda-enyaq-sala,UK,Skoda Enyaq,skoda-enyaq,https://evlease.net/evs/skoda-enyaq,Tusker (Lloyds Banking Group),salary-sacrifice,GBP,389,0,389,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-loveelectric-hyundai-ioniq-5-sala,UK,Hyundai IONIQ 5,hyundai-ioniq-5,https://evlease.net/evs/hyundai-ioniq-5,loveelectric,salary-sacrifice,GBP,402,0,402,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-octopus-ev-volvo-ex40-sala,UK,Volvo EX40,volvo-ex40,https://evlease.net/evs/volvo-ex40,Octopus Electric Vehicles,salary-sacrifice,GBP,412,0,412,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-octopus-ev-hyundai-ioniq-5-sala,UK,Hyundai IONIQ 5,hyundai-ioniq-5,https://evlease.net/evs/hyundai-ioniq-5,Octopus Electric Vehicles,salary-sacrifice,GBP,415,0,415,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-tusker-hyundai-ioniq-5-sala,UK,Hyundai IONIQ 5,hyundai-ioniq-5,https://evlease.net/evs/hyundai-ioniq-5,Tusker (Lloyds Banking Group),salary-sacrifice,GBP,424,0,424,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-octopus-ev-byd-seal-sala,UK,BYD Seal,byd-seal,https://evlease.net/evs/byd-seal,Octopus Electric Vehicles,salary-sacrifice,GBP,430,0,430,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-octopus-ev-audi-q4-etron-sala,UK,Audi Q4 e-tron,audi-q4-etron,https://evlease.net/evs/audi-q4-etron,Octopus Electric Vehicles,salary-sacrifice,GBP,435,0,435,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-tusker-audi-q4-etron-sala,UK,Audi Q4 e-tron,audi-q4-etron,https://evlease.net/evs/audi-q4-etron,Tusker (Lloyds Banking Group),salary-sacrifice,GBP,444,0,444,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-loveelectric-polestar-2-sala,UK,Polestar 2,polestar-2,https://evlease.net/evs/polestar-2,loveelectric,salary-sacrifice,GBP,448,0,448,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-loveelectric-tesla-model-y-sala,UK,Tesla Model Y,tesla-model-y,https://evlease.net/evs/tesla-model-y,loveelectric,salary-sacrifice,GBP,455,0,455,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-octopus-ev-polestar-2-sala,UK,Polestar 2,polestar-2,https://evlease.net/evs/polestar-2,Octopus Electric Vehicles,salary-sacrifice,GBP,463,0,463,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-the-electric-car-scheme-tesla-model-y-sala,UK,Tesla Model Y,tesla-model-y,https://evlease.net/evs/tesla-model-y,The Electric Car Scheme,salary-sacrifice,GBP,465,0,465,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-octopus-ev-tesla-model-y-sala,UK,Tesla Model Y,tesla-model-y,https://evlease.net/evs/tesla-model-y,Octopus Electric Vehicles,salary-sacrifice,GBP,470,0,470,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-tusker-polestar-2-sala,UK,Polestar 2,polestar-2,https://evlease.net/evs/polestar-2,Tusker (Lloyds Banking Group),salary-sacrifice,GBP,472,0,472,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-tusker-tesla-model-y-sala,UK,Tesla Model Y,tesla-model-y,https://evlease.net/evs/tesla-model-y,Tusker (Lloyds Banking Group),salary-sacrifice,GBP,480,0,480,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-octopus-ev-kia-ev6-sala,UK,Kia EV6,kia-ev6,https://evlease.net/evs/kia-ev6,Octopus Electric Vehicles,salary-sacrifice,GBP,490,0,490,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-octopus-ev-volkswagen-id7-sala,UK,Volkswagen ID.7,volkswagen-id7,https://evlease.net/evs/volkswagen-id7,Octopus Electric Vehicles,salary-sacrifice,GBP,517,0,517,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-loveelectric-bmw-i4-sala,UK,BMW i4,bmw-i4,https://evlease.net/evs/bmw-i4,loveelectric,salary-sacrifice,GBP,541,0,541,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-the-electric-car-scheme-byd-sealion-7-sala,UK,BYD Sealion 7,byd-sealion-7,https://evlease.net/evs/byd-sealion-7,The Electric Car Scheme,salary-sacrifice,GBP,549,0,549,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-the-electric-car-scheme-bmw-i4-sala,UK,BMW i4,bmw-i4,https://evlease.net/evs/bmw-i4,The Electric Car Scheme,salary-sacrifice,GBP,553,0,553,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-octopus-ev-byd-sealion-7-sala,UK,BYD Sealion 7,byd-sealion-7,https://evlease.net/evs/byd-sealion-7,Octopus Electric Vehicles,salary-sacrifice,GBP,555,0,555,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-octopus-ev-bmw-i4-sala,UK,BMW i4,bmw-i4,https://evlease.net/evs/bmw-i4,Octopus Electric Vehicles,salary-sacrifice,GBP,559,0,559,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-the-electric-car-scheme-polestar-4-sala,UK,Polestar 4,polestar-4,https://evlease.net/evs/polestar-4,The Electric Car Scheme,salary-sacrifice,GBP,565,0,565,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-octopus-ev-polestar-4-sala,UK,Polestar 4,polestar-4,https://evlease.net/evs/polestar-4,Octopus Electric Vehicles,salary-sacrifice,GBP,571,0,571,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-octopus-ev-kia-ev9-sala,UK,Kia EV9,kia-ev9,https://evlease.net/evs/kia-ev9,Octopus Electric Vehicles,salary-sacrifice,GBP,595,0,595,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-octopus-ev-porsche-macan-electric-sala,UK,Porsche Macan Electric,porsche-macan-electric,https://evlease.net/evs/porsche-macan-electric,Octopus Electric Vehicles,salary-sacrifice,GBP,657,0,657,48,16000,4% BiK (2026/27),2026-12-10
+partner-uk-octopus-ev-audi-q6-etron-sala,UK,Audi Q6 e-tron,audi-q6-etron,https://evlease.net/evs/audi-q6-etron,Octopus Electric Vehicles,salary-sacrifice,GBP,677,0,677,48,16000,4% BiK (2026/27),2026-12-10
