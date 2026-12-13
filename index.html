@@ -2,129 +2,265 @@
 <html lang="en">
 <head>
 <meta charset="utf-8" />
-<meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>December 2026 / January 2027 US &amp; UK EV Lease Clearance Benchmarks — EVLease.net Open Data</title>
-<meta name="description" content="Download 8 open CC BY 4.0 December 2026 / January 2027 US & UK EV lease effective monthly cost, zero-down, post-§45W tax credit, 4% BiK salary sacrifice, and home EV charger benchmark PDFs & datasets from EVLease.net." />
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "EVLease.net December 2026 / January 2027 US & UK EV Lease Clearance Benchmarks", "description": "Open CC BY 4.0 benchmark PDFs, CSVs, and JSON datasets covering US & UK EV lease effective monthly cost, zero-down deals, post-45W tax-credit reality, UK 4% BiK salary sacrifice, and Level-2 home EV chargers across 1,022 live offers.", "url": "https://founden-bot.github.io/ev-lease-benchmark-2026/", "sameAs": "https://evlease.net", "license": "https://creativecommons.org/licenses/by/4.0/", "dateModified": "2026-12-13", "creator": {"@type": "Organization", "name": "EVLease.net", "url": "https://evlease.net"}}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>EVLease.net Open EV Lease &amp; Tax Clearance Benchmarks (Dec 2026 / Jan 2027)</title>
+<meta name="description" content="22 open CC BY 4.0 December 2026 / January 2027 EV lease-cash, Section 179 (>6,000 lb GVWR), UK 4% BiK salary sacrifice, Germany 0.25% Dienstwagen, and Netherlands bijtelling benchmark datasets from EVLease.net." />
 <style>
-  body { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; background: #F8FAFC; color: #0F172A; margin: 0; padding: 32px 20px; line-height: 1.55; }
-  .wrap { max-width: 980px; margin: 0 auto; }
-  header { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #2563EB; padding-bottom: 16px; margin-bottom: 24px; flex-wrap: wrap; gap: 12px; }
-  h1 { font-size: 28px; margin: 0 0 8px 0; letter-spacing: -0.02em; }
-  .lead { color: #334155; font-size: 15px; max-width: 780px; margin: 0 0 24px 0; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; }
-  .card { background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 16px; padding: 18px; display: flex; flex-direction: column; justify-content: space-between; }
-  .badge { display: inline-block; width: fit-content; background: #EFF6FF; color: #2563EB; font-weight: 700; font-size: 11px; padding: 3px 9px; border-radius: 999px; margin-bottom: 8px; }
-  .card h3 { font-size: 15px; margin: 0 0 12px 0; line-height: 1.35; }
-  .links { display: flex; flex-wrap: wrap; gap: 8px; }
-  .links a { font-size: 12.5px; font-weight: 600; color: #1E293B; background: #F1F5F9; padding: 5px 10px; border-radius: 8px; text-decoration: none; }
-  .links a.primary { background: #2563EB; color: #FFFFFF; }
-  footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid #E2E8F0; font-size: 13px; color: #475569; }
-  footer a { color: #2563EB; font-weight: 600; text-decoration: none; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #F8FAFC; color: #0F172A; line-height: 1.5; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 32px 20px 60px; }
+  header { border-bottom: 2px solid #2563EB; padding-bottom: 18px; margin-bottom: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
+  h1 { margin: 0 0 8px 0; font-size: 26px; letter-spacing: -0.02em; }
+  .lead { color: #334155; max-width: 780px; margin: 0 0 18px 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 16px; }
+  .card { background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; padding: 18px; display: flex; flex-direction: column; justify-content: space-between; }
+  .badge-row { display: flex; gap: 8px; margin-bottom: 8px; }
+  .badge { background: #EFF6FF; color: #1D4ED8; font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 999px; }
+  .wave { background: #F1F5F9; color: #475569; font-size: 11px; font-weight: 600; padding: 3px 9px; border-radius: 999px; }
+  .card h2 { font-size: 15px; margin: 0 0 14px 0; line-height: 1.35; }
+  .links { display: flex; flex-wrap: wrap; gap: 7px; }
+  .btn { display: inline-block; padding: 6px 11px; border-radius: 8px; border: 1px solid #CBD5E1; color: #0F172A; text-decoration: none; font-size: 12px; font-weight: 600; }
+  .btn.primary { background: #2563EB; border-color: #2563EB; color: #FFFFFF; }
+  .btn.live { background: #ECFEFF; border-color: #BAE6FD; color: #0369A1; }
+  footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid #E2E8F0; font-size: 13px; color: #64748B; }
+  footer a { color: #2563EB; }
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <div><svg width="220" height="44" viewBox="0 0 220 44" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="EVLease.net">
-  <g transform="translate(2,3) scale(0.5625)">
-    <rect x="19" y="14" width="26" height="6" rx="3" fill="#2563EB"/>
-    <rect x="9" y="24" width="16" height="6" rx="3" fill="#2563EB"/>
-    <rect x="39" y="24" width="16" height="6" rx="3" fill="#2563EB"/>
-    <rect x="5" y="34" width="54" height="6" rx="3" fill="#2563EB"/>
-    <rect x="5" y="44" width="14" height="6" rx="3" fill="#2563EB"/>
-    <rect x="45" y="44" width="14" height="6" rx="3" fill="#2563EB"/>
-  </g>
-  <text x="45" y="29" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="700" letter-spacing="-0.03em" fill="#0F172A">EVLease<tspan fill="#2563EB">.net</tspan></text>
-</svg></div>
-    <div><strong>Open Data Index</strong> · Updated 2026-12-13 · CC BY 4.0</div>
-  </header>
-  <h1>December 2026 / January 2027 US &amp; UK EV Lease Clearance Benchmarks</h1>
-  <p class="lead">Machine-readable CSV/JSON datasets and house-styled benchmark PDFs built from <strong>1,022 live EV lease, salary sacrifice, EV refinance, and Level-2 home charger offers</strong> across 14 Western markets on <a href="https://evlease.net">EVLease.net</a>.</p>
-  <div class="grid">
-    <article class="card">
-      <span class="badge">US</span>
-      <h3>US EV Lease &amp; Finance Effective Monthly Cost Benchmark (Dec 2026 / Jan 2027)</h3>
-      <div class="links">
-        <a href="pdfs/us-ev-lease-effective-monthly-cost-dec-2026.pdf">Download PDF</a>
-        <a href="datasets/us-ev-lease-effective-monthly-cost-dec-2026.csv">CSV</a>
-        <a href="datasets/us-ev-lease-effective-monthly-cost-dec-2026.json">JSON</a>
-        <a class="primary" href="https://evlease.net/countries/us">Live EVLease.net Table &rarr;</a>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>EVLease.net Open EV Lease Benchmarks (Dec 2026 / Jan 2027)</h1>
+        <p class="lead">22 CC BY 4.0 year-end electric car lease-cash, US Section 179 (&gt;6,000 lb GVWR), UK 4% BiK salary sacrifice, German 0.25% Dienstwagen, and Dutch bijtelling benchmark reports and machine-readable datasets compiled from <strong>1,119 verified offers</strong> across 14 Western markets.</p>
       </div>
-    </article>
-    <article class="card">
-      <span class="badge">US</span>
-      <h3>US Zero-Down ($0 Due at Signing) EV Deals &amp; Refinance Benchmark (Dec 2026 / Jan 2027)</h3>
-      <div class="links">
-        <a href="pdfs/us-zero-down-ev-deals-refinance-dec-2026.pdf">Download PDF</a>
-        <a href="datasets/us-zero-down-ev-deals-refinance-dec-2026.csv">CSV</a>
-        <a href="datasets/us-zero-down-ev-deals-refinance-dec-2026.json">JSON</a>
-        <a class="primary" href="https://evlease.net/calculators/us-ev-refinance">Live EVLease.net Table &rarr;</a>
+      <div>
+        <a class="btn primary" href="https://evlease.net">Open Live EVLease.net Index &rarr;</a>
       </div>
-    </article>
-    <article class="card">
-      <span class="badge">US</span>
-      <h3>US Post-§45W Tax-Credit Pass-Through Reality, Section 179 &amp; §30C Benchmark (Dec 2026)</h3>
-      <div class="links">
-        <a href="pdfs/us-post-45w-tax-credit-passthrough-30c-dec-2026.pdf">Download PDF</a>
-        <a href="datasets/us-post-45w-tax-credit-passthrough-30c-dec-2026.csv">CSV</a>
-        <a href="datasets/us-post-45w-tax-credit-passthrough-30c-dec-2026.json">JSON</a>
-        <a class="primary" href="https://evlease.net/blog/us-ev-auto-loan-refinance-and-45w-lease-buyout-guide">Live EVLease.net Table &rarr;</a>
-      </div>
-    </article>
-    <article class="card">
-      <span class="badge">UK</span>
-      <h3>UK EV Salary Sacrifice (4% BiK 2026/27) Net-Pay Clearance Benchmark (Dec 2026 / Jan 2027)</h3>
-      <div class="links">
-        <a href="pdfs/uk-ev-salary-sacrifice-4-bik-dec-2026.pdf">Download PDF</a>
-        <a href="datasets/uk-ev-salary-sacrifice-4-bik-dec-2026.csv">CSV</a>
-        <a href="datasets/uk-ev-salary-sacrifice-4-bik-dec-2026.json">JSON</a>
-        <a class="primary" href="https://evlease.net/salary-sacrifice">Live EVLease.net Table &rarr;</a>
-      </div>
-    </article>
-    <article class="card">
-      <span class="badge">UK</span>
-      <h3>UK Zero-Deposit EV Lease, Salary Sacrifice &amp; HP/PCP Finance Benchmark (Dec 2026)</h3>
-      <div class="links">
-        <a href="pdfs/uk-business-private-ev-lease-zero-deposit-dec-2026.pdf">Download PDF</a>
-        <a href="datasets/uk-business-private-ev-lease-zero-deposit-dec-2026.csv">CSV</a>
-        <a href="datasets/uk-business-private-ev-lease-zero-deposit-dec-2026.json">JSON</a>
-        <a class="primary" href="https://evlease.net/countries/uk">Live EVLease.net Table &rarr;</a>
-      </div>
-    </article>
-    <article class="card">
-      <span class="badge">US+UK</span>
-      <h3>Top 30 EV Models Year-End Lease Clearance Index — US &amp; UK (Dec 2026 / Jan 2027)</h3>
-      <div class="links">
-        <a href="pdfs/us-uk-top30-ev-models-year-end-clearance-dec-2026.pdf">Download PDF</a>
-        <a href="datasets/us-uk-top30-ev-models-year-end-clearance-dec-2026.csv">CSV</a>
-        <a href="datasets/us-uk-top30-ev-models-year-end-clearance-dec-2026.json">JSON</a>
-        <a class="primary" href="https://evlease.net/evs">Live EVLease.net Table &rarr;</a>
-      </div>
-    </article>
-    <article class="card">
-      <span class="badge">US+UK</span>
-      <h3>US &amp; UK Level-2 Home EV Charger, NACS Adapter &amp; EV Insurance TCO Benchmark (Dec 2026)</h3>
-      <div class="links">
-        <a href="pdfs/us-uk-level2-home-ev-charger-insurance-tco-dec-2026.pdf">Download PDF</a>
-        <a href="datasets/us-uk-level2-home-ev-charger-insurance-tco-dec-2026.csv">CSV</a>
-        <a href="datasets/us-uk-level2-home-ev-charger-insurance-tco-dec-2026.json">JSON</a>
-        <a class="primary" href="https://evlease.net/ev-chargers">Live EVLease.net Table &rarr;</a>
-      </div>
-    </article>
-    <article class="card">
-      <span class="badge">14-Country</span>
-      <h3>14-Country Western EV Lease &amp; Company-Car Tax Clearance Index (Dec 2026 / Jan 2027)</h3>
-      <div class="links">
-        <a href="pdfs/western-14-country-ev-lease-tax-index-dec-2026.pdf">Download PDF</a>
-        <a href="datasets/western-14-country-ev-lease-tax-index-dec-2026.csv">CSV</a>
-        <a href="datasets/western-14-country-ev-lease-tax-index-dec-2026.json">JSON</a>
-        <a class="primary" href="https://evlease.net">Live EVLease.net Table &rarr;</a>
-      </div>
-    </article></div>
-  <footer>
-    Live comparison tables: <a href="https://evlease.net/countries/us">US EV Deals</a> · <a href="https://evlease.net/salary-sacrifice">UK 4% BiK Salary Sacrifice</a> · <a href="https://evlease.net/calculators/uk-bik">UK BiK Calculator</a> · <a href="https://evlease.net/calculators/us-ev-refinance">US Refinance Calculator</a> · <a href="https://evlease.net/ev-chargers">Level-2 Home Chargers</a> · <a href="https://evlease.net/api/v1/prices">Free JSON API</a> · <a href="https://evlease.net/api/mcp">MCP Server</a>
-  </footer>
-</div>
+    </header>
+    <section class="grid">
+        <article class="card">
+          <div class="badge-row"><span class="badge">US</span><span class="wave">Wave 1</span></div>
+          <h2>US EV Lease &amp; Finance Effective Monthly Cost Benchmark (Dec 2026 / Jan 2027)</h2>
+          <div class="links">
+            <a class="btn primary" href="pdfs/us-ev-lease-effective-monthly-cost-dec-2026.pdf">PDF Report</a>
+            <a class="btn" href="datasets/us-ev-lease-effective-monthly-cost-dec-2026.csv">CSV</a>
+            <a class="btn" href="datasets/us-ev-lease-effective-monthly-cost-dec-2026.json">JSON</a>
+            <a class="btn live" href="https://evlease.net/countries/us">Live Table &rarr;</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="badge-row"><span class="badge">US</span><span class="wave">Wave 1</span></div>
+          <h2>US Zero-Down ($0 Due at Signing) EV Deals &amp; Refinance Benchmark (Dec 2026 / Jan 2027)</h2>
+          <div class="links">
+            <a class="btn primary" href="pdfs/us-zero-down-ev-deals-refinance-dec-2026.pdf">PDF Report</a>
+            <a class="btn" href="datasets/us-zero-down-ev-deals-refinance-dec-2026.csv">CSV</a>
+            <a class="btn" href="datasets/us-zero-down-ev-deals-refinance-dec-2026.json">JSON</a>
+            <a class="btn live" href="https://evlease.net/calculators/us-ev-refinance">Live Table &rarr;</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="badge-row"><span class="badge">US</span><span class="wave">Wave 1</span></div>
+          <h2>US Post-§45W Tax-Credit Pass-Through Reality, Section 179 &amp; §30C Benchmark (Dec 2026)</h2>
+          <div class="links">
+            <a class="btn primary" href="pdfs/us-post-45w-tax-credit-passthrough-30c-dec-2026.pdf">PDF Report</a>
+            <a class="btn" href="datasets/us-post-45w-tax-credit-passthrough-30c-dec-2026.csv">CSV</a>
+            <a class="btn" href="datasets/us-post-45w-tax-credit-passthrough-30c-dec-2026.json">JSON</a>
+            <a class="btn live" href="https://evlease.net/blog/us-ev-auto-loan-refinance-and-45w-lease-buyout-guide">Live Table &rarr;</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="badge-row"><span class="badge">UK</span><span class="wave">Wave 1</span></div>
+          <h2>UK EV Salary Sacrifice (4% BiK 2026/27) Net-Pay Clearance Benchmark (Dec 2026 / Jan 2027)</h2>
+          <div class="links">
+            <a class="btn primary" href="pdfs/uk-ev-salary-sacrifice-4-bik-dec-2026.pdf">PDF Report</a>
+            <a class="btn" href="datasets/uk-ev-salary-sacrifice-4-bik-dec-2026.csv">CSV</a>
+            <a class="btn" href="datasets/uk-ev-salary-sacrifice-4-bik-dec-2026.json">JSON</a>
+            <a class="btn live" href="https://evlease.net/salary-sacrifice">Live Table &rarr;</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="badge-row"><span class="badge">UK</span><span class="wave">Wave 1</span></div>
+          <h2>UK Zero-Deposit EV Lease, Salary Sacrifice &amp; HP/PCP Finance Benchmark (Dec 2026)</h2>
+          <div class="links">
+            <a class="btn primary" href="pdfs/uk-business-private-ev-lease-zero-deposit-dec-2026.pdf">PDF Report</a>
+            <a class="btn" href="datasets/uk-business-private-ev-lease-zero-deposit-dec-2026.csv">CSV</a>
+            <a class="btn" href="datasets/uk-business-private-ev-lease-zero-deposit-dec-2026.json">JSON</a>
+            <a class="btn live" href="https://evlease.net/countries/uk">Live Table &rarr;</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="badge-row"><span class="badge">US+UK</span><span class="wave">Wave 1</span></div>
+          <h2>Top 30 EV Models Year-End Lease Clearance Index  -  US &amp; UK (Dec 2026 / Jan 2027)</h2>
+          <div class="links">
+            <a class="btn primary" href="pdfs/us-uk-top30-ev-models-year-end-clearance-dec-2026.pdf">PDF Report</a>
+            <a class="btn" href="datasets/us-uk-top30-ev-models-year-end-clearance-dec-2026.csv">CSV</a>
+            <a class="btn" href="datasets/us-uk-top30-ev-models-year-end-clearance-dec-2026.json">JSON</a>
+            <a class="btn live" href="https://evlease.net/evs">Live Table &rarr;</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="badge-row"><span class="badge">US+UK</span><span class="wave">Wave 1</span></div>
+          <h2>US &amp; UK Level-2 Home EV Charger, NACS Adapter &amp; EV Insurance TCO Benchmark (Dec 2026)</h2>
+          <div class="links">
+            <a class="btn primary" href="pdfs/us-uk-level2-home-ev-charger-insurance-tco-dec-2026.pdf">PDF Report</a>
+            <a class="btn" href="datasets/us-uk-level2-home-ev-charger-insurance-tco-dec-2026.csv">CSV</a>
+            <a class="btn" href="datasets/us-uk-level2-home-ev-charger-insurance-tco-dec-2026.json">JSON</a>
+            <a class="btn live" href="https://evlease.net/ev-chargers">Live Table &rarr;</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="badge-row"><span class="badge">14-Country</span><span class="wave">Wave 1</span></div>
+          <h2>14-Country Western EV Lease &amp; Company-Car Tax Clearance Index (Dec 2026 / Jan 2027)</h2>
+          <div class="links">
+            <a class="btn primary" href="pdfs/western-14-country-ev-lease-tax-index-dec-2026.pdf">PDF Report</a>
+            <a class="btn" href="datasets/western-14-country-ev-lease-tax-index-dec-2026.csv">CSV</a>
+            <a class="btn" href="datasets/western-14-country-ev-lease-tax-index-dec-2026.json">JSON</a>
+            <a class="btn live" href="https://evlease.net">Live Table &rarr;</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="badge-row"><span class="badge">US</span><span class="wave">Wave 2</span></div>
+          <h2>US Section 179 (&gt;6,000 lb GVWR) Heavy EV SUV &amp; Truck Year-End Lease &amp; Deduction Benchmark (Dec 2026)</h2>
+          <div class="links">
+            <a class="btn primary" href="pdfs/us-section-179-heavy-ev-suv-truck-dec-2026.pdf">PDF Report</a>
+            <a class="btn" href="datasets/us-section-179-heavy-ev-suv-truck-dec-2026.csv">CSV</a>
+            <a class="btn" href="datasets/us-section-179-heavy-ev-suv-truck-dec-2026.json">JSON</a>
+            <a class="btn live" href="https://evlease.net/countries/us">Live Table &rarr;</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="badge-row"><span class="badge">US</span><span class="wave">Wave 2</span></div>
+          <h2>US Automaker Dec 15-31 Year-End OEM Lease-Cash &amp; Quota Clearance Index (2026/27)</h2>
+          <div class="links">
+            <a class="btn primary" href="pdfs/us-oem-december-lease-cash-clearance-2026.pdf">PDF Report</a>
+            <a class="btn" href="datasets/us-oem-december-lease-cash-clearance-2026.csv">CSV</a>
+            <a class="btn" href="datasets/us-oem-december-lease-cash-clearance-2026.json">JSON</a>
+            <a class="btn live" href="https://evlease.net/countries/us">Live Table &rarr;</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="badge-row"><span class="badge">US</span><span class="wave">Wave 2</span></div>
+          <h2>US Sub-$450/mo $0-Down Normalized EV Lease Clearance Benchmark (Dec 2026 / Jan 2027)</h2>
+          <div class="links">
+            <a class="btn primary" href="pdfs/us-sub-450-zero-down-ev-leases-dec-2026.pdf">PDF Report</a>
+            <a class="btn" href="datasets/us-sub-450-zero-down-ev-leases-dec-2026.csv">CSV</a>
+            <a class="btn" href="datasets/us-sub-450-zero-down-ev-leases-dec-2026.json">JSON</a>
+            <a class="btn live" href="https://evlease.net/private-lease">Live Table &rarr;</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="badge-row"><span class="badge">Global</span><span class="wave">Wave 2</span></div>
+          <h2>Tesla Model Y &amp; Model 3 Global EV Lease Clearance Index (US, UK, DE, NL, Dec 2026)</h2>
+          <div class="links">
+            <a class="btn primary" href="pdfs/tesla-model-y-model-3-global-lease-index-dec-2026.pdf">PDF Report</a>
+            <a class="btn" href="datasets/tesla-model-y-model-3-global-lease-index-dec-2026.csv">CSV</a>
+            <a class="btn" href="datasets/tesla-model-y-model-3-global-lease-index-dec-2026.json">JSON</a>
+            <a class="btn live" href="https://evlease.net/evs/tesla-model-y">Live Table &rarr;</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="badge-row"><span class="badge">Global</span><span class="wave">Wave 2</span></div>
+          <h2>Hyundai IONIQ 5/6/9 &amp; Kia EV3/EV6/EV9 Year-End Lease Clearance Index (Dec 2026)</h2>
+          <div class="links">
+            <a class="btn primary" href="pdfs/hyundai-kia-egmp-ev-lease-clearance-dec-2026.pdf">PDF Report</a>
+            <a class="btn" href="datasets/hyundai-kia-egmp-ev-lease-clearance-dec-2026.csv">CSV</a>
+            <a class="btn" href="datasets/hyundai-kia-egmp-ev-lease-clearance-dec-2026.json">JSON</a>
+            <a class="btn live" href="https://evlease.net/evs/hyundai-ioniq-5">Live Table &rarr;</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="badge-row"><span class="badge">Global</span><span class="wave">Wave 2</span></div>
+          <h2>Luxury Electric SUV Lease Benchmark: Rivian R1S, BMW iX, Cadillac Lyriq, Polestar 3 &amp; Porsche Macan (Dec 2026)</h2>
+          <div class="links">
+            <a class="btn primary" href="pdfs/luxury-ev-suv-lease-benchmark-dec-2026.pdf">PDF Report</a>
+            <a class="btn" href="datasets/luxury-ev-suv-lease-benchmark-dec-2026.csv">CSV</a>
+            <a class="btn" href="datasets/luxury-ev-suv-lease-benchmark-dec-2026.json">JSON</a>
+            <a class="btn live" href="https://evlease.net/evs/rivian-r1s">Live Table &rarr;</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="badge-row"><span class="badge">UK</span><span class="wave">Wave 2</span></div>
+          <h2>UK Sub-£350/mo Personal Contract Hire (PCH) &amp; Octopus EV Live Clearance Index (Dec 2026)</h2>
+          <div class="links">
+            <a class="btn primary" href="pdfs/uk-octopus-ev-sub-350-pch-clearance-dec-2026.pdf">PDF Report</a>
+            <a class="btn" href="datasets/uk-octopus-ev-sub-350-pch-clearance-dec-2026.csv">CSV</a>
+            <a class="btn" href="datasets/uk-octopus-ev-sub-350-pch-clearance-dec-2026.json">JSON</a>
+            <a class="btn live" href="https://evlease.net/countries/uk">Live Table &rarr;</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="badge-row"><span class="badge">UK</span><span class="wave">Wave 2</span></div>
+          <h2>UK 4% BiK Executive &amp; Family EV Salary Sacrifice Net-Cost Index (2026/27 Tax Year)</h2>
+          <div class="links">
+            <a class="btn primary" href="pdfs/uk-4-percent-bik-executive-ev-fleet-dec-2026.pdf">PDF Report</a>
+            <a class="btn" href="datasets/uk-4-percent-bik-executive-ev-fleet-dec-2026.csv">CSV</a>
+            <a class="btn" href="datasets/uk-4-percent-bik-executive-ev-fleet-dec-2026.json">JSON</a>
+            <a class="btn live" href="https://evlease.net/calculators/uk-bik">Live Table &rarr;</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="badge-row"><span class="badge">DE</span><span class="wave">Wave 2</span></div>
+          <h2>Germany 0.25% Dienstwagen Gewerbeleasing Dec 2026 Live Clearance Index</h2>
+          <div class="links">
+            <a class="btn primary" href="pdfs/germany-025-dienstwagen-gewerbeleasing-dec-2026.pdf">PDF Report</a>
+            <a class="btn" href="datasets/germany-025-dienstwagen-gewerbeleasing-dec-2026.csv">CSV</a>
+            <a class="btn" href="datasets/germany-025-dienstwagen-gewerbeleasing-dec-2026.json">JSON</a>
+            <a class="btn live" href="https://evlease.net/countries/de">Live Table &rarr;</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="badge-row"><span class="badge">NL</span><span class="wave">Wave 2</span></div>
+          <h2>Netherlands 18%/22% Bijtelling Zakelijke EV Lease Lock-In Index (Dec 2026 Cutoff)</h2>
+          <div class="links">
+            <a class="btn primary" href="pdfs/netherlands-18-percent-bijtelling-zakelijke-lease-dec-2026.pdf">PDF Report</a>
+            <a class="btn" href="datasets/netherlands-18-percent-bijtelling-zakelijke-lease-dec-2026.csv">CSV</a>
+            <a class="btn" href="datasets/netherlands-18-percent-bijtelling-zakelijke-lease-dec-2026.json">JSON</a>
+            <a class="btn live" href="https://evlease.net/countries/nl">Live Table &rarr;</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="badge-row"><span class="badge">FR+BE</span><span class="wave">Wave 2</span></div>
+          <h2>France LLD Pro &amp; Belgium 100%-Deductible Company EV Lease Benchmark (Dec 2026)</h2>
+          <div class="links">
+            <a class="btn primary" href="pdfs/france-belgium-corporate-ev-lease-index-dec-2026.pdf">PDF Report</a>
+            <a class="btn" href="datasets/france-belgium-corporate-ev-lease-index-dec-2026.csv">CSV</a>
+            <a class="btn" href="datasets/france-belgium-corporate-ev-lease-index-dec-2026.json">JSON</a>
+            <a class="btn live" href="https://evlease.net/business-lease">Live Table &rarr;</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="badge-row"><span class="badge">CH+AT</span><span class="wave">Wave 2</span></div>
+          <h2>Switzerland (CHF) &amp; Austria (EUR) DACH Electric Car Lease Clearance Index (Dec 2026)</h2>
+          <div class="links">
+            <a class="btn primary" href="pdfs/switzerland-austria-dach-ev-lease-index-dec-2026.pdf">PDF Report</a>
+            <a class="btn" href="datasets/switzerland-austria-dach-ev-lease-index-dec-2026.csv">CSV</a>
+            <a class="btn" href="datasets/switzerland-austria-dach-ev-lease-index-dec-2026.json">JSON</a>
+            <a class="btn live" href="https://evlease.net/countries/ch">Live Table &rarr;</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="badge-row"><span class="badge">NO+SE+DK</span><span class="wave">Wave 2</span></div>
+          <h2>Nordic (Norway, Sweden, Denmark) Winter-Ready EV Lease Benchmark (Dec 2026 / Jan 2027)</h2>
+          <div class="links">
+            <a class="btn primary" href="pdfs/nordic-no-se-dk-winter-ev-lease-index-dec-2026.pdf">PDF Report</a>
+            <a class="btn" href="datasets/nordic-no-se-dk-winter-ev-lease-index-dec-2026.csv">CSV</a>
+            <a class="btn" href="datasets/nordic-no-se-dk-winter-ev-lease-index-dec-2026.json">JSON</a>
+            <a class="btn live" href="https://evlease.net/countries/no">Live Table &rarr;</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="badge-row"><span class="badge">US+UK</span><span class="wave">Wave 2</span></div>
+          <h2>US &amp; UK EV Auto Loan Refinance, Residual Lease Buyout &amp; HP/PCP APR Benchmark (Dec 2026)</h2>
+          <div class="links">
+            <a class="btn primary" href="pdfs/us-uk-ev-auto-refi-lease-buyout-apr-index-dec-2026.pdf">PDF Report</a>
+            <a class="btn" href="datasets/us-uk-ev-auto-refi-lease-buyout-apr-index-dec-2026.csv">CSV</a>
+            <a class="btn" href="datasets/us-uk-ev-auto-refi-lease-buyout-apr-index-dec-2026.json">JSON</a>
+            <a class="btn live" href="https://evlease.net/ev-loans">Live Table &rarr;</a>
+          </div>
+        </article></section>
+    <footer>
+      Published by <a href="https://evlease.net">EVLease.net</a> (O-mega Enterprise, Inc.) · Free JSON API: <a href="https://evlease.net/api/v1/prices">evlease.net/api/v1/prices</a> · MCP Server: <code>https://evlease.net/api/mcp</code> · Verified 2026-12-13 · License: CC BY 4.0.
+    </footer>
+  </div>
 </body>
 </html>
