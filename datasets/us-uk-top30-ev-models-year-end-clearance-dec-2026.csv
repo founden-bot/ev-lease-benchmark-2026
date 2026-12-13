@@ -1,0 +1,31 @@
+model,model_slug,live_model_url,us_lowest_effective_usd,us_provider,uk_lowest_effective_gbp,uk_provider,de_lowest_effective_eur,nl_lowest_effective_eur
+Tesla Model 3,tesla-model-3,https://evlease.net/evs/tesla-model-3,439,Tenet Energy,346,loveelectric,,429
+Volvo EX30,volvo-ex30,https://evlease.net/evs/volvo-ex30,503,Autopay,339,loveelectric,284,464
+Hyundai IONIQ 5,hyundai-ioniq-5,https://evlease.net/evs/hyundai-ioniq-5,557,Tenet Energy,402,loveelectric,250,545
+Audi Q4 e-tron,audi-q4-etron,https://evlease.net/evs/audi-q4-etron,579,Autopay,435,Octopus Electric Vehicles,359,533
+Volkswagen ID.4,volkswagen-id4,https://evlease.net/evs/volkswagen-id4,580,Caribou,360,loveelectric,234,521
+Polestar 2,polestar-2,https://evlease.net/evs/polestar-2,592,Tenet Energy,448,loveelectric,589,548
+Tesla Model Y,tesla-model-y,https://evlease.net/evs/tesla-model-y,616,Tenet Energy,455,loveelectric,613,603
+Ford Mustang Mach-E,ford-mustang-mache,https://evlease.net/evs/ford-mustang-mache,697,Autopay,717,CarFinance 247,432,685
+Kia EV6,kia-ev6,https://evlease.net/evs/kia-ev6,698,Autopay,490,Octopus Electric Vehicles,,550
+Nissan Ariya,nissan-ariya,https://evlease.net/evs/nissan-ariya,753,Caribou,538,CarFinance 247,,
+BMW i4,bmw-i4,https://evlease.net/evs/bmw-i4,815,Autopay,541,loveelectric,503,751
+Kia EV9,kia-ev9,https://evlease.net/evs/kia-ev9,863,Tenet Energy,595,Octopus Electric Vehicles,629,881
+Porsche Macan Electric,porsche-macan-electric,https://evlease.net/evs/porsche-macan-electric,1113,AutoApprove,657,Octopus Electric Vehicles,672,1033
+Chevrolet Equinox EV,chevrolet-equinox-ev,https://evlease.net/evs/chevrolet-equinox-ev,423,Autopay,,,,
+Honda Prologue,honda-prologue,https://evlease.net/evs/honda-prologue,574,Autopay,,,,
+Hyundai IONIQ 9,hyundai-ioniq-9,https://evlease.net/evs/hyundai-ioniq-9,582,Leasehackr Pre-Negotiated,,,687,
+BMW iX,bmw-ix,https://evlease.net/evs/bmw-ix,585,AutoApprove,,,587,
+Hyundai IONIQ 6,hyundai-ioniq-6,https://evlease.net/evs/hyundai-ioniq-6,667,Autopay,,,449,
+Toyota bZ4X,toyota-bz4x,https://evlease.net/evs/toyota-bz4x,678,Caribou,,,335,
+Rivian R1T,rivian-r1t,https://evlease.net/evs/rivian-r1t,797,Tenet Energy,,,,
+Rivian R1S,rivian-r1s,https://evlease.net/evs/rivian-r1s,865,Tenet Energy,,,,
+Cadillac Lyriq,cadillac-lyriq,https://evlease.net/evs/cadillac-lyriq,1044,Autopay,,,,
+Porsche Taycan,porsche-taycan,https://evlease.net/evs/porsche-taycan,1391,AutoApprove,,,1045,1273
+Mercedes-Benz EQE,mercedes-eqe,https://evlease.net/evs/mercedes-eqe,1496,AutoApprove,,,,1350
+Lucid Air,lucid-air,https://evlease.net/evs/lucid-air,1588,Tenet Energy,,,428,
+BYD Dolphin,byd-dolphin,https://evlease.net/evs/byd-dolphin,,,170,loveelectric,,287
+Renault 5 E-Tech,renault-5-etech,https://evlease.net/evs/renault-5-etech,,,198,loveelectric,208,290
+MG MG4 Electric,mg-mg4-electric,https://evlease.net/evs/mg-mg4-electric,,,214,loveelectric,142,301
+Hyundai Inster,hyundai-inster,https://evlease.net/evs/hyundai-inster,,,214,The Electric Car Scheme,149,304
+Hyundai Kona Electric,hyundai-kona-electric,https://evlease.net/evs/hyundai-kona-electric,,,294,Octopus Electric Vehicles,250,464
