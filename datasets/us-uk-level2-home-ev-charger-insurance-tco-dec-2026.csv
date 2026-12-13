@@ -1,0 +1,28 @@
+id,country,model,model_slug,live_model_url,provider,finance_type,currency,monthly_local,down_payment_local,effective_monthly_local,term_months,annual_km,tax_highlight,verified_on
+ecoflow-be-powerpulse-2-wallbox,BE,EcoFlow PowerPulse 11–22 kW Smart EV Wallbox,home-charger,https://evlease.net/evs/home-charger,EcoFlow Netherlands,ev-charger,EUR,799,0,799,0,0,100% business EV charger deductible,2026-12-11
+chg-de-evbase-kit,DE,EVbase Outdoor EV Charging Port Shield & Adapter Kit,home-charger,https://evlease.net/evs/home-charger,EVbase,ev-charger,EUR,46,0,46,0,0,EU delivery available,2026-12-11
+chg-de-hansshow-ev,DE,Hansshow EV Charging Adapter & Cable Kit,home-charger,https://evlease.net/evs/home-charger,Hansshow,ev-charger,EUR,290,0,290,0,0,20% reader savings with code KEVIN71,2026-12-11
+chg-de-wallbox,DE,Wallbox Pulsar Max 11–22 kW,home-charger,https://evlease.net/evs/home-charger,Wallbox,ev-charger,EUR,879,0,879,0,0,Tax-free employer wallbox,2026-12-10
+allpowers-de-r4000-ev-backup,DE,ALLPOWERS R4000 3.6 kWh Portable EV Backup & Solar Station,home-charger,https://evlease.net/evs/home-charger,ALLPOWERS DE,ev-charger,EUR,1199,0,1199,0,0,0% MwSt. solar storage eligible in DE,2026-12-11
+allpowers-es-r4000-ev-backup,ES,ALLPOWERS R4000 3.6 kWh Estación Portátil de Carga VE y Solar,home-charger,https://evlease.net/evs/home-charger,ALLPOWERS ES,ev-charger,EUR,1199,0,1199,0,0,Fast EU warehouse dispatch,2026-12-11
+chg-fr-hansshow-ev,FR,Hansshow EV Charging Adapter & Cable Kit,home-charger,https://evlease.net/evs/home-charger,Hansshow,ev-charger,EUR,290,0,290,0,0,20% reader savings with code KEVIN71,2026-12-11
+chg-fr-wallbox,FR,Wallbox Pulsar Max 7.4–22 kW,home-charger,https://evlease.net/evs/home-charger,Wallbox,ev-charger,EUR,899,0,899,0,0,€500 IRVE tax credit,2026-12-10
+allpowers-fr-r4000-ev-backup,FR,ALLPOWERS R4000 3.6 kWh Station de Secours VE & Solaire,home-charger,https://evlease.net/evs/home-charger,ALLPOWERS FR,ev-charger,EUR,1199,0,1199,0,0,Fast EU warehouse dispatch,2026-12-11
+chg-nl-hansshow-ev,NL,Hansshow EV Charging Adapter & Cable Kit,home-charger,https://evlease.net/evs/home-charger,Hansshow,ev-charger,EUR,290,0,290,0,0,20% reader savings with code KEVIN71,2026-12-11
+ecoflow-nl-powerpulse-2-wallbox,NL,EcoFlow PowerPulse 11–22 kW Smart EV Wallbox,home-charger,https://evlease.net/evs/home-charger,EcoFlow Netherlands,ev-charger,EUR,799,0,799,0,0,21% BTW reclaimable for zakelijke EVs,2026-12-11
+chg-nl-wallbox,NL,Wallbox Pulsar Max 11–22 kW,home-charger,https://evlease.net/evs/home-charger,Wallbox,ev-charger,EUR,899,0,899,0,0,Business VAT reclaimable,2026-12-10
+chg-no-easee,NO,Easee Charge Up 22 kW,home-charger,https://evlease.net/evs/home-charger,Easee,ev-charger,NOK,7990,0,7990,0,0,Load-balanced home/fleet,2026-12-10
+chg-uk-hansshow-ev,UK,Hansshow EV Charging Adapter & Cable Kit,home-charger,https://evlease.net/evs/home-charger,Hansshow,ev-charger,GBP,249,0,249,0,0,20% reader savings with code KEVIN71,2026-12-11
+chg-uk-gozero,UK,Go Zero 7 kW Smart Charger (Installed),home-charger,https://evlease.net/evs/home-charger,Go Zero Charge,ev-charger,GBP,895,0,895,0,0,OZEV grant compatible,2026-12-10
+chg-uk-ohme,UK,Ohme Home Pro 7 kW (Installed),home-charger,https://evlease.net/evs/home-charger,Ohme,ev-charger,GBP,949,0,949,0,0,7p/kWh off-peak charging,2026-12-10
+chg-uk-podpoint,UK,Pod Point Solo 3S 7 kW (Installed),home-charger,https://evlease.net/evs/home-charger,Pod Point,ev-charger,GBP,999,0,999,0,0,OZEV grant compatible,2026-12-10
+chg-us-evbase-kit,US,EVbase J1772/NACS Charging Adapter Organizer & Port Shield,home-charger,https://evlease.net/evs/home-charger,EVbase,ev-charger,USD,50,0,50,0,0,Fits Tesla & Rivian EV charging gear,2026-12-11
+chg-us-megear-skysword,US,Megear Skysword Level 2 EV Charger (NEMA 14-50),home-charger,https://evlease.net/evs/home-charger,Megear,ev-charger,USD,169,0,169,0,0,§30C home EV charger credit eligible,2026-12-11
+chg-us-wenstorm-32a,US,WenStorm Level 2 Portable EV Charger 32A (NEMA 14-50),home-charger,https://evlease.net/evs/home-charger,WenStorm,ev-charger,USD,170,0,170,0,0,§30C home EV charger credit eligible,2026-12-11
+chg-us-mustart-40a,US,Mustart Level 2 40A EV Charger (NEMA 14-50),home-charger,https://evlease.net/evs/home-charger,Mustart Power,ev-charger,USD,199,0,199,0,0,§30C home EV charger credit eligible,2026-12-11
+chg-us-lectron-nexus-mini,US,Lectron NEXUS Mini 40A WiFi Level 2 EV Charger (NEMA 14-50),home-charger,https://evlease.net/evs/home-charger,Lectron,ev-charger,USD,280,0,280,0,0,§30C home EV charger credit eligible,2026-12-11
+chg-us-hansshow-nacs,US,Hansshow NACS to CCS1 Supercharger Adapter & Extension Cable,home-charger,https://evlease.net/evs/home-charger,Hansshow,ev-charger,USD,315,0,315,0,0,20% reader savings with code KEVIN71,2026-12-11
+chg-us-lectron-nexus-pro,US,Lectron NEXUS Pro 48A Home EV Charging Station + Vortex Adapter,home-charger,https://evlease.net/evs/home-charger,Lectron,ev-charger,USD,450,0,450,0,0,§30C 30% home charger tax credit eligible,2026-12-11
+chg-us-chargepoint,US,ChargePoint Home Flex 50A (NACS / J1772),home-charger,https://evlease.net/evs/home-charger,ChargePoint Home Flex,ev-charger,USD,549,0,549,0,0,Utility rebate eligible,2026-12-10
+chg-us-qmerit,US,Qmerit Level 2 EV Charger Install,home-charger,https://evlease.net/evs/home-charger,Qmerit,ev-charger,USD,1199,0,1199,0,0,Up to 30% §30C credit,2026-12-10
+allpowers-us-r4000-ev-backup,US,ALLPOWERS R4000 3.6 kWh Portable EV Emergency Backup Station,home-charger,https://evlease.net/evs/home-charger,ALLPOWERS US,ev-charger,USD,1299,0,1299,0,0,30% §25D residential battery credit eligible,2026-12-11
