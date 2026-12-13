@@ -1,0 +1,2 @@
+offer_id,country,model,model_slug,provider,finance_type,currency,monthly_local,down_payment_local,effective_monthly_local,effective_monthly_usd,term_months,annual_km,tax_highlight,battery_kwh,range_wltp_km,range_epa_miles,source_host,verified_on,evlease_model_url,evlease_country_url
+live-us-oem-kia-ev3,US,Kia EV3,kia-ev3,Kia Finance America (US),private-lease,USD,448,0,448,448,36,16093,Dec 2026 OEM Lease,65,537,296,realcartips.com,2026-12-13,https://evlease.net/evs/kia-ev3,https://evlease.net/countries/us
