@@ -1,0 +1,15 @@
+country,live_country_url,vehicle_offer_count,currency,lowest_effective_monthly,lowest_model,lowest_provider,median_effective_monthly,tax_regime_dec_2026
+US,https://evlease.net/countries/us,73,USD,423,Chevrolet Equinox EV,Autopay,697,"Federal §45W ended Sep 30, 2025; Section 179 (>6,000 lb) & prime refi"
+UK,https://evlease.net/countries/uk,87,GBP,170,BYD Dolphin,loveelectric,424,4% BiK (2026/27) -> 5% (2027/28) · Salary sacrifice
+DE,https://evlease.net/countries/de,297,EUR,125,Dacia Spring,LeasingMarkt.de,387,"0.25% Dienstwagen up to €100,000 list price"
+NL,https://evlease.net/countries/nl,149,EUR,223,Dacia Spring,JustLease,569,"18% bijtelling up to €30,000 / 22% above (2026)"
+FR,https://evlease.net/countries/fr,42,EUR,235,Citroen e-C3,Beev,471,AEN EV abatement & LLD Pro fleet rules
+BE,https://evlease.net/countries/be,35,EUR,312,Renault 5 E-Tech,DirectLease,576,100% corporate deductibility & low VAA/ATN
+CH,https://evlease.net/countries/ch,139,CHF,291,Jeep Avenger Electric,Gowago.ch,559,0.9% monthly private-use company car rate
+NO,https://evlease.net/countries/no,29,NOK,5763,Tesla Model 3,Ayvens (LeasePlan / ALD),7473,VAT exemption threshold & firmabil EV rules
+SE,https://evlease.net/countries/se,28,SEK,3062,MG MG4 Electric,Carla,5823,Reduced förmånsvärde for zero-emission EVs
+DK,https://evlease.net/countries/dk,15,DKK,3533,Tesla Model 3,Ayvens (LeasePlan / ALD),4414,Reduced registration tax for BEVs
+ES,https://evlease.net/countries/es,25,EUR,264,BYD Dolphin,Arval (BNP Paribas),456,MOVES / IRPF 30% efficient company car reduction
+IT,https://evlease.net/countries/it,25,EUR,235,Citroen e-C3,Leasys (Stellantis / Crédit Agricole),403,Fringe benefit 10% table for BEVs (2025/26 reform)
+AT,https://evlease.net/countries/at,26,EUR,381,Skoda Elroq,Porsche Bank Austria,487,0% Sachbezug for zero-emission company cars
+IE,https://evlease.net/countries/ie,25,EUR,295,Renault 5 E-Tech,Ayvens (LeasePlan / ALD),530,"0% BIK on first €35,000 OMV (2026)"
