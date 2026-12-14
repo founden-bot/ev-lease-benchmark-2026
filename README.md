@@ -54,3 +54,10 @@ Updated **2026-12-14** with 44 new comparison, shortlist, and home EV charger be
   - Year-End EV Lease Shortlists (US $0-down & Section 179, UK 4% BiK, DE 0.25% Dienstwagen, NL Dec 31 Bijtelling lock, BE 100% Dec 31 cutoff, CH CHF 450): https://evlease.net/deals
   - Head-to-Head EV Lease Comparisons (Model Y vs IONIQ 5, Model 3 vs BYD Seal, Volvo EX40 vs BMW iX1, Kia EV9 vs Rivian R1S, VW ID.4 vs Skoda Enyaq & more): https://evlease.net/compare
   - Home Level 2 & Type 2 EV Chargers (Lectron, Autel Energy, EVIQO, EVDANCE, VEVOR, Mustart Power, A2Z EV, Juice Technology, EcoFlow, Wallbox, myenergi, Silla): https://evlease.net/ev-chargers
+
+## 2026-2027 Localized EV Tax-Cliff & Home Charger Rebate Guides (38 Reports)
+
+- Full index table: [`2027-ev-tax-cliff-and-home-charger-rebates.md`](./2027-ev-tax-cliff-and-home-charger-rebates.md)
+- Machine-readable datasets: [`datasets/ev-2027-tax-cliff-and-charger-rebates-guides.csv`](./datasets/ev-2027-tax-cliff-and-charger-rebates-guides.csv) | [`datasets/ev-2027-tax-cliff-and-charger-rebates-guides.json`](./datasets/ev-2027-tax-cliff-and-charger-rebates-guides.json)
+- Interactive hub on EVLease.net: [https://evlease.net/guides](https://evlease.net/guides)
+- Covers US IRS Section 30C + 9 state utility EV charger rebate guides, UK 4% BiK salary-sacrifice matchups, Netherlands 2026 (18%) vs 2027 (22%) bijtelling & 3x25A laadpalen, Germany 0.25% Dienstwagen & §14a EnWG wallboxes, Switzerland Juice Booster & Tiefgarage charging, and localized France, Norway, Spain, and Italy EV lease & charger guides.
