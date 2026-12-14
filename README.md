@@ -44,3 +44,13 @@ Cite as: EVLease.net (2026). *EV Lease and Company-Car Tax Benchmark, December 2
 ## License
 
 Data published under CC BY 4.0 with attribution to [EVLease.net](https://evlease.net).
+## December 15-31, 2026 Year-End EV Lease Clearance, Comparisons & Home EV Chargers
+
+Updated **2026-12-14** with 44 new comparison, shortlist, and home EV charger benchmark pages across the US, UK, Germany, Netherlands, Belgium, Switzerland, France, Spain, and Italy:
+
+- Full structured Markdown index (14 regional/tax shortlists, 12 head-to-head EV comparisons, 10 home Level 2 / Type 2 EV charger guides): [`december-2026-ev-lease-clearance-and-chargers.md`](./december-2026-ev-lease-clearance-and-chargers.md)
+- Verified Home Level 2 & Type 2 EV Chargers dataset (72 verified hardware entries across US, UK, DE, NL, BE, FR, ES, IT, CH): [`datasets/december-2026-home-ev-chargers-us-uk-eu-ch.csv`](./datasets/december-2026-home-ev-chargers-us-uk-eu-ch.csv) · [JSON](./datasets/december-2026-home-ev-chargers-us-uk-eu-ch.json)
+- Live comparison hubs on EVLease.net:
+  - Year-End EV Lease Shortlists (US $0-down & Section 179, UK 4% BiK, DE 0.25% Dienstwagen, NL Dec 31 Bijtelling lock, BE 100% Dec 31 cutoff, CH CHF 450): https://evlease.net/deals
+  - Head-to-Head EV Lease Comparisons (Model Y vs IONIQ 5, Model 3 vs BYD Seal, Volvo EX40 vs BMW iX1, Kia EV9 vs Rivian R1S, VW ID.4 vs Skoda Enyaq & more): https://evlease.net/compare
+  - Home Level 2 & Type 2 EV Chargers (Lectron, Autel Energy, EVIQO, EVDANCE, VEVOR, Mustart Power, A2Z EV, Juice Technology, EcoFlow, Wallbox, myenergi, Silla): https://evlease.net/ev-chargers
