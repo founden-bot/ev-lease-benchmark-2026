@@ -1,12 +1,12 @@
-# 2026-2027 Western EV Tax-Cliff, Salary Sacrifice & Home Charger Rebate Guides (38 Localized Reports)
+# 2026-2027 EV tax-cliff, salary sacrifice and home charger rebate guides (38 localized reports)
 
-Published: **December 14, 2026** by **[EVLease.net](https://evlease.net/guides)**.
+Published **14 December 2026** by **[EVLease.net](https://evlease.net/guides)**, updated the same day: the US Section 30C charger credit ended for property placed in service after 30 June 2026, Dutch bijtelling for EVs first registered in 2027 is 20% on the first EUR 30,000 (22% above, 22% on everything from 2028), and Norway's VAT exemption covers NOK 300,000 in 2026 and NOK 150,000 in 2027.
 
-Covers the December 15 to January 31 Western 2027 EV tax transitions and home-charger incentives across **9 paying markets** (US, UK, Netherlands, Germany, Switzerland, France, Norway, Spain, Italy), paired with normalized $0-down effective monthly EV lease rates and UL/CE-certified Level 2 / Type 2 home chargers.
+Each guide quotes its official sources; the lease prices it shows are those read on providers' own pages.
 
 | Market | Type | Guide | Key Benchmark | URL |
 |---|---|---|---|---|
-| US | charger | IRS Section 30C Home EV Charger Tax Credit Guide (2026-2027) | Federal credit: 30% / $1,000 | https://evlease.net/guides/us-section-30c-ev-charger-tax-credit-2026-2027 |
+| US | charger | IRS Section 30C Home EV Charger Tax Credit: Ended June 30, 2026 (2026-2027 Guide) | Federal credit: Ended | https://evlease.net/guides/us-section-30c-ev-charger-tax-credit-2026-2027 |
 | US | charger | California EV Charger Rebates: PG&E, SCE, LADWP & SMUD (2026-2027) | LADWP rebate: Up to $1,000 | https://evlease.net/guides/california-ev-charger-rebates-pge-sce-ladwp-2026-2027 |
 | US | charger | New York EV Charger Rebates: Con Edison SmartCharge & NYSERDA (2026-2027) | ConEd SmartCharge: Up to $500+/yr | https://evlease.net/guides/new-york-ev-charger-rebates-coned-nyserda-2026-2027 |
 | US | charger | New Jersey EV Charger Rebates: Charge Up NJ, PSE&G & JCP&L (2026-2027) | PSE&G make-ready: Up to $1,500 | https://evlease.net/guides/new-jersey-charge-up-nj-ev-charger-rebate-2026-2027 |
@@ -38,7 +38,7 @@ Covers the December 15 to January 31 Western 2027 EV tax transitions and home-ch
 | CH | charger | E-Auto Laden im Schweizer Winter & Skiferien: Wallbox vs. Mobiler Lader | Kältefestigkeit: Bis -30 °C | https://evlease.net/guides/ch-elektroauto-winter-laden-alpen-wallbox-vs-mobile-charger |
 | FR | lease | LLD Pro Voiture Électrique 2026-2027 : Avantage en Nature & Éco-Score (FR) | Taxes CO2 (ex-TVS): 0 € / an | https://evlease.net/guides/fr-lld-pro-voiture-electrique-avantage-en-nature-2026-2027 |
 | FR | charger | Borne de Recharge Maison 7,4 kW vs 11 kW IRVE & Délestage TIC (FR 2026-2027) | Puissance maison: 7,4 kW (Mono) | https://evlease.net/guides/fr-borne-recharge-irve-7kw-11kw-credit-impot-2026-2027 |
-| NO | lease | Elbil Leasing Norge 2026 vs 2027: MVA-Grense, Kampanjerente & Effektiv Pris | MVA-fritak: Inntil 500k kr | https://evlease.net/guides/no-elbil-leasing-mva-2027-grense-norge-2026-2027 |
+| NO | lease | Elbil Leasing Norge 2026 vs 2027: MVA-Grense, Kampanjerente & Effektiv Pris | MVA-fritak 2026: Inntil 300k kr | https://evlease.net/guides/no-elbil-leasing-mva-2027-grense-norge-2026-2027 |
 | NO | charger | Hjemmelader Elbil Norge (2026-2027): IT/TN-Nett, NEK 400 & Vinterlading | Norsk krav: NEK 400 | https://evlease.net/guides/no-hjemmelader-elbil-vinter-norge-2026-2027 |
 | ES | lease | Renting Coche Eléctrico España 2026-2027: Sin Entrada, IRPF y Empresas | Retribución especie: -30 % IRPF | https://evlease.net/guides/es-renting-coche-electrico-plan-moves-deduccion-irpf-2026-2027 |
 | ES | charger | Mejor Cargador Coche Eléctrico Casa España: Wallbox 7,4 kW y Control Dinámico (2026-2027) | Garaje comunitario: Solo avisar | https://evlease.net/guides/es-cargador-coche-electrico-casa-wallbox-potencia-2026-2027 |

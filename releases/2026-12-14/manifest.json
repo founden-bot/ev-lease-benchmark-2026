@@ -1,0 +1,516 @@
+[
+ {
+  "id": "t01-ev-tax-cliff-register-2026-2027",
+  "title": "EV tax cliff register 2026 to 2027: US, NL, NO, BE, UK, DE",
+  "description": "Which EV lease and charger tax rules change at the turn of 2026/2027 in six markets, the date that decides which rule applies, and the source each rule is quoted from (read 14 December 2026).",
+  "method": "Each rule read on its source page on 2026-12-14; no figure is estimated.",
+  "rows": 7,
+  "columns": [
+   "market",
+   "rule",
+   "until_2026",
+   "from_2027",
+   "deadline",
+   "source",
+   "source_address",
+   "read_on",
+   "evlease_page"
+  ],
+  "catalog_generated_at": "2026-12-13T06:38:38.331Z",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "publisher": "EVLease.net",
+  "live_pages": [
+   "https://evlease.net/calculators/nl-bijtelling",
+   "https://evlease.net/calculators/uk-bik",
+   "https://evlease.net/countries/no"
+  ]
+ },
+ {
+  "id": "t02-netherlands-bijtelling-2026-vs-2027-by-ev-model",
+  "title": "Netherlands EV bijtelling 2026 vs 2027 vs 2028 by model",
+  "description": "Gross yearly bijtelling for 100 EV models if first registered in 2026 (18%/22%), 2027 (20%/22%) or 2028 (22%), the five-year net difference at the 36.97% and 49.5% brackets, and the lowest live Dutch lease for each model.",
+  "method": "Reference list price is the catalog's EU list price (catalogueEur), not the Dutch fiscale waarde, which can differ by options and BPM. Rates from ANWB read 2026-12-14.",
+  "rows": 100,
+  "columns": [
+   "model",
+   "reference_list_price_eur",
+   "bijtelling_2026_eur_per_year",
+   "bijtelling_2027_eur_per_year",
+   "bijtelling_2028_eur_per_year",
+   "five_year_net_saving_2026_vs_2027_at_36_97",
+   "five_year_net_saving_2026_vs_2027_at_49_5",
+   "lowest_nl_lease_eur_per_month",
+   "lowest_nl_lease_provider",
+   "lowest_nl_lease_source",
+   "model_page"
+  ],
+  "catalog_generated_at": "2026-12-13T06:38:38.331Z",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "publisher": "EVLease.net",
+  "live_pages": [
+   "https://evlease.net/calculators/nl-bijtelling",
+   "https://evlease.net/countries/nl"
+  ]
+ },
+ {
+  "id": "t03-norway-ev-vat-2026-2027-2028-by-price",
+  "title": "Norway EV VAT (MVA) if registered in 2026, 2027 or 2028, by car price",
+  "description": "VAT payable on a new electric car in Norway at prices from NOK 200,000 to 1,000,000 under the 2026 (NOK 300,000), 2027 (NOK 150,000) and 2028 (no exemption) rules.",
+  "method": "25% VAT on the part of the price above each year's limit (Regjeringen, read 2026-12-14). Arithmetic only.",
+  "rows": 17,
+  "columns": [
+   "price_before_vat_nok",
+   "vat_if_registered_2026_nok",
+   "vat_if_registered_2027_nok",
+   "vat_if_registered_2028_nok",
+   "extra_vat_2027_vs_2026_nok"
+  ],
+  "catalog_generated_at": "2026-12-13T06:38:38.331Z",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "publisher": "EVLease.net",
+  "live_pages": [
+   "https://evlease.net/countries/no"
+  ]
+ },
+ {
+  "id": "t04-uk-ev-bik-2026-27-vs-2027-28-by-model",
+  "title": "UK EV company car tax 2026/27 (4%) vs 2027/28 (5%) by model",
+  "description": "Yearly Benefit-in-Kind value and income tax at 20% and 40% for EVs at their P11D price in the 2026/27 (4%) and 2027/28 (5%) tax years, with the lowest live UK lease or salary sacrifice offer per model.",
+  "method": "P11D from the catalog; rates from HMRC EIM24705 and Finance Act 2023 s11, read 2026-12-14.",
+  "rows": 100,
+  "columns": [
+   "model",
+   "p11d_gbp",
+   "bik_value_2026_27_gbp",
+   "bik_value_2027_28_gbp",
+   "tax_2026_27_basic_20",
+   "tax_2027_28_basic_20",
+   "tax_2026_27_higher_40",
+   "tax_2027_28_higher_40",
+   "lowest_uk_offer_gbp_per_month",
+   "lowest_uk_offer_type",
+   "lowest_uk_offer_provider",
+   "model_page"
+  ],
+  "catalog_generated_at": "2026-12-13T06:38:38.331Z",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "publisher": "EVLease.net",
+  "live_pages": [
+   "https://evlease.net/calculators/uk-bik",
+   "https://evlease.net/salary-sacrifice"
+  ]
+ },
+ {
+  "id": "t05-germany-025-percent-dienstwagen-by-ev-model",
+  "title": "Germany electric company car: 0.25% rule by model with the lowest Gewerbeleasing",
+  "description": "Monthly taxable benefit for 100 EV models under Germany's 0.25% rule (list price up to EUR 100,000; 0.5% above) against the 1% rule for combustion cars, with the lowest live German business lease per model.",
+  "method": "Reference list price is the catalog's EU list price; the German Bruttolistenpreis can differ. Rule as read 2026-12-14.",
+  "rows": 100,
+  "columns": [
+   "model",
+   "reference_list_price_eur",
+   "rule",
+   "monthly_taxable_benefit_eur",
+   "monthly_benefit_at_1pct_combustion_eur",
+   "lowest_de_gewerbeleasing_eur_net_per_month",
+   "leasing_factor",
+   "provider",
+   "source",
+   "model_page"
+  ],
+  "catalog_generated_at": "2026-12-13T06:38:38.331Z",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "publisher": "EVLease.net",
+  "live_pages": [
+   "https://evlease.net/calculators/de-dienstwagen",
+   "https://evlease.net/countries/de"
+  ]
+ },
+ {
+  "id": "t06-belgium-company-ev-deductibility-by-order-year-2026-2031",
+  "title": "Belgium zero-emission company car: deductible share by order year, 2026 to 2031",
+  "description": "The corporate-tax-deductible share of a zero-emission company car's costs by the year it is ordered (100% in 2026, falling to 67.5% in 2031), per EUR 1,000 of yearly cost.",
+  "method": "Rule as published by BNP Paribas Fortis, read 2026-12-14. The order date (signed order or lease contract) decides the rate for the car's whole life.",
+  "rows": 6,
+  "columns": [
+   "car_ordered_in",
+   "zero_emission_company_car_deductible_pct",
+   "deductible_per_eur_1000_of_yearly_cost",
+   "extra_taxable_profit_per_eur_1000_vs_2026_order",
+   "source",
+   "source_address",
+   "read_on",
+   "evlease_page"
+  ],
+  "catalog_generated_at": "2026-12-13T06:38:38.331Z",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "publisher": "EVLease.net",
+  "live_pages": [
+   "https://evlease.net/countries/be",
+   "https://evlease.net/calculators/be-vaa"
+  ]
+ },
+ {
+  "id": "t07-ev-lease-price-spread-shopping-around-by-model-country",
+  "title": "How much shopping around saves on the same EV lease, by model and country",
+  "description": "For every model and country with 3 or more live lease offers: the lowest, median and highest effective monthly price and the saving of the lowest against the median.",
+  "method": "Effective monthly = monthly payment plus any upfront payment spread over the term, as read on each provider page.",
+  "rows": 71,
+  "columns": [
+   "country",
+   "model",
+   "offers",
+   "currency",
+   "lowest",
+   "median",
+   "highest",
+   "saving_lowest_vs_median",
+   "saving_pct",
+   "lowest_provider",
+   "lowest_source",
+   "model_page",
+   "country_page"
+  ],
+  "catalog_generated_at": "2026-12-13T06:38:38.331Z",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "publisher": "EVLease.net",
+  "live_pages": [
+   "https://evlease.net/business-lease",
+   "https://evlease.net/private-lease"
+  ]
+ },
+ {
+  "id": "t08-advertised-vs-effective-ev-lease-cost-upfront-gap",
+  "title": "Advertised vs effective EV lease price: what upfront payments add each month",
+  "description": "By country and lease type: how many live offers ask an upfront payment, its median size, and the median monthly cost it adds once spread over the term.",
+  "method": "Read from each provider page; effective monthly spreads the upfront payment evenly over the term.",
+  "rows": 6,
+  "columns": [
+   "country",
+   "finance_type",
+   "offers",
+   "offers_with_upfront_payment",
+   "share_with_upfront_pct",
+   "median_upfront_local",
+   "median_hidden_monthly_cost_local",
+   "currency",
+   "country_page"
+  ],
+  "catalog_generated_at": "2026-12-13T06:38:38.331Z",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "publisher": "EVLease.net",
+  "live_pages": [
+   "https://evlease.net/methodology",
+   "https://evlease.net/private-lease"
+  ]
+ },
+ {
+  "id": "t09-cheapest-ev-lease-by-brand-and-country",
+  "title": "Cheapest live EV lease by brand and country",
+  "description": "For each car brand in each of 5 markets: the number of live lease offers and the lowest effective monthly price, with its model, provider and source page.",
+  "method": "Lowest effective monthly per brand and country across business, private and salary sacrifice leases.",
+  "rows": 99,
+  "columns": [
+   "brand",
+   "country",
+   "offers",
+   "lowest_effective_monthly",
+   "currency",
+   "lowest_effective_monthly_usd",
+   "model",
+   "provider",
+   "source",
+   "country_page"
+  ],
+  "catalog_generated_at": "2026-12-13T06:38:38.331Z",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "publisher": "EVLease.net",
+  "live_pages": [
+   "https://evlease.net/evs",
+   "https://evlease.net/countries/us"
+  ]
+ },
+ {
+  "id": "t10-ev-lease-cost-per-100km-range-and-per-kwh",
+  "title": "EV lease value index: monthly cost per 100 km of range and per kWh of battery",
+  "description": "Median effective monthly lease price in USD across all markets per model, divided by its WLTP range and usable battery size.",
+  "method": "USD conversion as stored per offer in the catalog; range and battery from ev-database.org via the catalog.",
+  "rows": 98,
+  "columns": [
+   "model",
+   "body",
+   "battery_kwh",
+   "range_wltp_km",
+   "dc_charge_kw",
+   "offers",
+   "median_effective_monthly_usd",
+   "usd_per_month_per_100km_range",
+   "usd_per_month_per_kwh",
+   "model_page"
+  ],
+  "catalog_generated_at": "2026-12-13T06:38:38.331Z",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "publisher": "EVLease.net",
+  "live_pages": [
+   "https://evlease.net/evs",
+   "https://evlease.net/business-lease"
+  ]
+ },
+ {
+  "id": "t11-ev-lease-price-by-term-length-and-country",
+  "title": "EV lease price by contract length and country",
+  "description": "Median and lowest effective monthly price of live EV leases by term (up to 24, 25-36, 37-48, 49+ months) in each market.",
+  "method": "Terms as stated on each provider page.",
+  "rows": 14,
+  "columns": [
+   "country",
+   "term_months",
+   "offers",
+   "currency",
+   "median_effective_monthly",
+   "lowest_effective_monthly",
+   "country_page"
+  ],
+  "catalog_generated_at": "2026-12-13T06:38:38.331Z",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "publisher": "EVLease.net",
+  "live_pages": [
+   "https://evlease.net/private-lease"
+  ]
+ },
+ {
+  "id": "t12-ev-lease-price-by-annual-mileage-and-country",
+  "title": "EV lease price by annual mileage allowance and country",
+  "description": "Median effective monthly price of live EV leases by annual distance allowance in each market (US offers state miles).",
+  "method": "Allowance as stated on each provider page.",
+  "rows": 6,
+  "columns": [
+   "country",
+   "annual_distance_km_or_mi",
+   "offers",
+   "currency",
+   "median_effective_monthly",
+   "country_page"
+  ],
+  "catalog_generated_at": "2026-12-13T06:38:38.331Z",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "publisher": "EVLease.net",
+  "live_pages": [
+   "https://evlease.net/business-lease"
+  ]
+ },
+ {
+  "id": "t13-ev-lease-price-by-body-style-and-country",
+  "title": "EV lease price by body style (SUV, hatchback, sedan ...) and country",
+  "description": "Median and lowest effective monthly price of live EV leases by body style in each market.",
+  "method": "Body style from the model catalog.",
+  "rows": 19,
+  "columns": [
+   "country",
+   "body_style",
+   "offers",
+   "currency",
+   "median_effective_monthly",
+   "lowest_effective_monthly",
+   "country_page"
+  ],
+  "catalog_generated_at": "2026-12-13T06:38:38.331Z",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "publisher": "EVLease.net",
+  "live_pages": [
+   "https://evlease.net/evs"
+  ]
+ },
+ {
+  "id": "t14-chinese-brand-vs-other-ev-lease-prices-by-country",
+  "title": "Chinese-brand EVs (BYD, MG, XPENG ...) vs other EV lease prices by country",
+  "description": "Median effective monthly lease price of Chinese-brand EVs against all other EVs in each market where both are offered, with the cheapest Chinese-brand model.",
+  "method": "Brand from the model catalog; Chinese-brand means a brand headquartered in China.",
+  "rows": 3,
+  "columns": [
+   "country",
+   "chinese_brand_offers",
+   "chinese_brand_median",
+   "other_offers",
+   "other_median",
+   "currency",
+   "cheapest_chinese_brand_model",
+   "cheapest_chinese_brand_monthly",
+   "country_page"
+  ],
+  "catalog_generated_at": "2026-12-13T06:38:38.331Z",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "publisher": "EVLease.net",
+  "live_pages": [
+   "https://evlease.net/evs/byd-dolphin"
+  ]
+ },
+ {
+  "id": "t15-business-vs-private-ev-lease-by-model-country",
+  "title": "Business vs private EV lease: lowest price for the same model and country",
+  "description": "For each model offered both as a business and a private lease in the same market: the lowest effective monthly price of each and the difference.",
+  "method": "Business lease prices are often stated before VAT on provider pages; compare like for like.",
+  "rows": 32,
+  "columns": [
+   "country",
+   "model",
+   "lowest_business_lease",
+   "lowest_private_lease",
+   "difference",
+   "note",
+   "model_page"
+  ],
+  "catalog_generated_at": "2026-12-13T06:38:38.331Z",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "publisher": "EVLease.net",
+  "live_pages": [
+   "https://evlease.net/business-lease",
+   "https://evlease.net/private-lease"
+  ]
+ },
+ {
+  "id": "t16-ev-lease-provider-index",
+  "title": "EV lease and finance provider index: offers, models and prices per provider",
+  "description": "Every provider in the catalog with its markets, lease types, number of live offers and models, median and lowest effective monthly price in USD, and the day its offers were last read.",
+  "method": "One row per provider; USD as stored per offer.",
+  "rows": 91,
+  "columns": [
+   "provider",
+   "countries",
+   "finance_types",
+   "offers",
+   "models",
+   "median_effective_monthly_usd",
+   "lowest_effective_monthly_usd",
+   "last_read",
+   "provider_page"
+  ],
+  "catalog_generated_at": "2026-12-13T06:38:38.331Z",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "publisher": "EVLease.net",
+  "live_pages": [
+   "https://evlease.net/providers"
+  ]
+ },
+ {
+  "id": "t17-ev-model-lease-availability-matrix-5-markets",
+  "title": "Where each EV model can be leased: availability and lowest price across 5 markets",
+  "description": "One row per model, one column per market: the lowest live effective monthly lease price in USD where the model is offered, blank where it is not.",
+  "method": "USD as stored per offer; blank means no live offer read in that market.",
+  "rows": 98,
+  "columns": [
+   "model",
+   "markets_offered",
+   "lowest_usd_ch",
+   "lowest_usd_de",
+   "lowest_usd_nl",
+   "lowest_usd_uk",
+   "lowest_usd_us",
+   "model_page"
+  ],
+  "catalog_generated_at": "2026-12-13T06:38:38.331Z",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "publisher": "EVLease.net",
+  "live_pages": [
+   "https://evlease.net/evs",
+   "https://evlease.net/compare"
+  ]
+ },
+ {
+  "id": "t18-ev-lease-price-by-range-bracket-and-country",
+  "title": "What extra range costs: EV lease price by WLTP range bracket and country",
+  "description": "Median and lowest effective monthly price of live EV leases by WLTP range bracket in each market, with the cheapest model per bracket.",
+  "method": "Range from the model catalog (WLTP).",
+  "rows": 18,
+  "columns": [
+   "country",
+   "wltp_range",
+   "offers",
+   "currency",
+   "median_effective_monthly",
+   "lowest_effective_monthly",
+   "lowest_model",
+   "country_page"
+  ],
+  "catalog_generated_at": "2026-12-13T06:38:38.331Z",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "publisher": "EVLease.net",
+  "live_pages": [
+   "https://evlease.net/evs"
+  ]
+ },
+ {
+  "id": "t19-same-ev-model-lease-price-across-markets-usd",
+  "title": "Where the same EV is cheapest to lease: one model across markets in USD",
+  "description": "For each model leased in 3 or more markets: the cheapest and dearest market by lowest effective monthly price in USD, and the median across markets. Business prices are often before VAT and terms differ, so read it as a market signal, not a quote.",
+  "method": "Lowest offer per market; USD as stored per offer.",
+  "rows": 25,
+  "columns": [
+   "model",
+   "markets",
+   "cheapest_market",
+   "cheapest_usd",
+   "cheapest_local",
+   "cheapest_provider",
+   "dearest_market",
+   "dearest_usd",
+   "median_usd_across_markets",
+   "model_page"
+  ],
+  "catalog_generated_at": "2026-12-13T06:38:38.331Z",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "publisher": "EVLease.net",
+  "live_pages": [
+   "https://evlease.net/compare",
+   "https://evlease.net/evs"
+  ]
+ },
+ {
+  "id": "t20-zero-upfront-ev-leases-10-cheapest-per-country",
+  "title": "Ten cheapest zero-upfront EV leases in each of 5 markets",
+  "description": "Live EV leases that ask no upfront payment, ten cheapest per market, with term, distance allowance, provider and source page.",
+  "method": "Offers whose provider page states no down payment or initial rental.",
+  "rows": 30,
+  "columns": [
+   "country",
+   "rank",
+   "model",
+   "finance_type",
+   "monthly",
+   "currency",
+   "term_months",
+   "annual_distance",
+   "provider",
+   "source",
+   "read_on",
+   "country_page"
+  ],
+  "catalog_generated_at": "2026-12-13T06:38:38.331Z",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "publisher": "EVLease.net",
+  "live_pages": [
+   "https://evlease.net/private-lease",
+   "https://evlease.net/deals"
+  ]
+ }
+]

@@ -1,0 +1,74 @@
+{
+ "meta": {
+  "id": "t12-ev-lease-price-by-annual-mileage-and-country",
+  "title": "EV lease price by annual mileage allowance and country",
+  "description": "Median effective monthly price of live EV leases by annual distance allowance in each market (US offers state miles).",
+  "method": "Allowance as stated on each provider page.",
+  "rows": 6,
+  "columns": [
+   "country",
+   "annual_distance_km_or_mi",
+   "offers",
+   "currency",
+   "median_effective_monthly",
+   "country_page"
+  ],
+  "catalog_generated_at": "2026-12-13T06:38:38.331Z",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "publisher": "EVLease.net",
+  "live_pages": [
+   "https://evlease.net/business-lease"
+  ]
+ },
+ "rows": [
+  {
+   "country": "CH",
+   "annual_distance_km_or_mi": "up to 10,000",
+   "offers": 138,
+   "currency": "CHF",
+   "median_effective_monthly": 559,
+   "country_page": "https://evlease.net/countries/ch"
+  },
+  {
+   "country": "DE",
+   "annual_distance_km_or_mi": "up to 10,000",
+   "offers": 280,
+   "currency": "EUR",
+   "median_effective_monthly": 384,
+   "country_page": "https://evlease.net/countries/de"
+  },
+  {
+   "country": "NL",
+   "annual_distance_km_or_mi": "up to 10,000",
+   "offers": 59,
+   "currency": "EUR",
+   "median_effective_monthly": 614,
+   "country_page": "https://evlease.net/countries/nl"
+  },
+  {
+   "country": "UK",
+   "annual_distance_km_or_mi": "up to 10,000",
+   "offers": 34,
+   "currency": "GBP",
+   "median_effective_monthly": 471,
+   "country_page": "https://evlease.net/countries/uk"
+  },
+  {
+   "country": "US",
+   "annual_distance_km_or_mi": "10,001-15,000",
+   "offers": 1,
+   "currency": "USD",
+   "median_effective_monthly": 582,
+   "country_page": "https://evlease.net/countries/us"
+  },
+  {
+   "country": "US",
+   "annual_distance_km_or_mi": "15,001-20,000",
+   "offers": 22,
+   "currency": "USD",
+   "median_effective_monthly": 668,
+   "country_page": "https://evlease.net/countries/us"
+  }
+ ]
+}

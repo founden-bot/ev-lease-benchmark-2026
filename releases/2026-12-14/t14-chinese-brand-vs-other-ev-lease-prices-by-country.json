@@ -1,0 +1,62 @@
+{
+ "meta": {
+  "id": "t14-chinese-brand-vs-other-ev-lease-prices-by-country",
+  "title": "Chinese-brand EVs (BYD, MG, XPENG ...) vs other EV lease prices by country",
+  "description": "Median effective monthly lease price of Chinese-brand EVs against all other EVs in each market where both are offered, with the cheapest Chinese-brand model.",
+  "method": "Brand from the model catalog; Chinese-brand means a brand headquartered in China.",
+  "rows": 3,
+  "columns": [
+   "country",
+   "chinese_brand_offers",
+   "chinese_brand_median",
+   "other_offers",
+   "other_median",
+   "currency",
+   "cheapest_chinese_brand_model",
+   "cheapest_chinese_brand_monthly",
+   "country_page"
+  ],
+  "catalog_generated_at": "2026-12-13T06:38:38.331Z",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "publisher": "EVLease.net",
+  "live_pages": [
+   "https://evlease.net/evs/byd-dolphin"
+  ]
+ },
+ "rows": [
+  {
+   "country": "CH",
+   "chinese_brand_offers": 38,
+   "chinese_brand_median": 538,
+   "other_offers": 100,
+   "other_median": 562,
+   "currency": "CHF",
+   "cheapest_chinese_brand_model": "BYD Dolphin",
+   "cheapest_chinese_brand_monthly": 322,
+   "country_page": "https://evlease.net/countries/ch"
+  },
+  {
+   "country": "DE",
+   "chinese_brand_offers": 19,
+   "chinese_brand_median": 318,
+   "other_offers": 261,
+   "other_median": 385,
+   "currency": "EUR",
+   "cheapest_chinese_brand_model": "MG MG4 Electric",
+   "cheapest_chinese_brand_monthly": 142,
+   "country_page": "https://evlease.net/countries/de"
+  },
+  {
+   "country": "UK",
+   "chinese_brand_offers": 6,
+   "chinese_brand_median": 454,
+   "other_offers": 28,
+   "other_median": 471,
+   "currency": "GBP",
+   "cheapest_chinese_brand_model": "BYD Dolphin",
+   "cheapest_chinese_brand_monthly": 286,
+   "country_page": "https://evlease.net/countries/uk"
+  }
+ ]
+}

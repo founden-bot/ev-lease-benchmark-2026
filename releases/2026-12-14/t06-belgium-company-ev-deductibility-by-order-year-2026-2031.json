@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "id": "t06-belgium-company-ev-deductibility-by-order-year-2026-2031",
+  "title": "Belgium zero-emission company car: deductible share by order year, 2026 to 2031",
+  "description": "The corporate-tax-deductible share of a zero-emission company car's costs by the year it is ordered (100% in 2026, falling to 67.5% in 2031), per EUR 1,000 of yearly cost.",
+  "method": "Rule as published by BNP Paribas Fortis, read 2026-12-14. The order date (signed order or lease contract) decides the rate for the car's whole life.",
+  "rows": 6,
+  "columns": [
+   "car_ordered_in",
+   "zero_emission_company_car_deductible_pct",
+   "deductible_per_eur_1000_of_yearly_cost",
+   "extra_taxable_profit_per_eur_1000_vs_2026_order",
+   "source",
+   "source_address",
+   "read_on",
+   "evlease_page"
+  ],
+  "catalog_generated_at": "2026-12-13T06:38:38.331Z",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "publisher": "EVLease.net",
+  "live_pages": [
+   "https://evlease.net/countries/be",
+   "https://evlease.net/calculators/be-vaa"
+  ]
+ },
+ "rows": [
+  {
+   "car_ordered_in": "2026",
+   "zero_emission_company_car_deductible_pct": 100.0,
+   "deductible_per_eur_1000_of_yearly_cost": 1000.0,
+   "extra_taxable_profit_per_eur_1000_vs_2026_order": 0.0,
+   "source": "BNP Paribas Fortis, Fiscale aftrekbaarheid bedrijfswagen (zero-emission: 100% ordered 2026, 95% 2027, 90% 2028, 82.5% 2029, 75% 2030, 67.5% 2031)",
+   "source_address": "bnpparibasfortis.be",
+   "read_on": "2026-12-14",
+   "evlease_page": "https://evlease.net/calculators/be-vaa"
+  },
+  {
+   "car_ordered_in": "2027",
+   "zero_emission_company_car_deductible_pct": 95.0,
+   "deductible_per_eur_1000_of_yearly_cost": 950.0,
+   "extra_taxable_profit_per_eur_1000_vs_2026_order": 50.0,
+   "source": "BNP Paribas Fortis, Fiscale aftrekbaarheid bedrijfswagen (zero-emission: 100% ordered 2026, 95% 2027, 90% 2028, 82.5% 2029, 75% 2030, 67.5% 2031)",
+   "source_address": "bnpparibasfortis.be",
+   "read_on": "2026-12-14",
+   "evlease_page": "https://evlease.net/calculators/be-vaa"
+  },
+  {
+   "car_ordered_in": "2028",
+   "zero_emission_company_car_deductible_pct": 90.0,
+   "deductible_per_eur_1000_of_yearly_cost": 900.0,
+   "extra_taxable_profit_per_eur_1000_vs_2026_order": 100.0,
+   "source": "BNP Paribas Fortis, Fiscale aftrekbaarheid bedrijfswagen (zero-emission: 100% ordered 2026, 95% 2027, 90% 2028, 82.5% 2029, 75% 2030, 67.5% 2031)",
+   "source_address": "bnpparibasfortis.be",
+   "read_on": "2026-12-14",
+   "evlease_page": "https://evlease.net/calculators/be-vaa"
+  },
+  {
+   "car_ordered_in": "2029",
+   "zero_emission_company_car_deductible_pct": 82.5,
+   "deductible_per_eur_1000_of_yearly_cost": 825.0,
+   "extra_taxable_profit_per_eur_1000_vs_2026_order": 175.0,
+   "source": "BNP Paribas Fortis, Fiscale aftrekbaarheid bedrijfswagen (zero-emission: 100% ordered 2026, 95% 2027, 90% 2028, 82.5% 2029, 75% 2030, 67.5% 2031)",
+   "source_address": "bnpparibasfortis.be",
+   "read_on": "2026-12-14",
+   "evlease_page": "https://evlease.net/calculators/be-vaa"
+  },
+  {
+   "car_ordered_in": "2030",
+   "zero_emission_company_car_deductible_pct": 75.0,
+   "deductible_per_eur_1000_of_yearly_cost": 750.0,
+   "extra_taxable_profit_per_eur_1000_vs_2026_order": 250.0,
+   "source": "BNP Paribas Fortis, Fiscale aftrekbaarheid bedrijfswagen (zero-emission: 100% ordered 2026, 95% 2027, 90% 2028, 82.5% 2029, 75% 2030, 67.5% 2031)",
+   "source_address": "bnpparibasfortis.be",
+   "read_on": "2026-12-14",
+   "evlease_page": "https://evlease.net/calculators/be-vaa"
+  },
+  {
+   "car_ordered_in": "2031",
+   "zero_emission_company_car_deductible_pct": 67.5,
+   "deductible_per_eur_1000_of_yearly_cost": 675.0,
+   "extra_taxable_profit_per_eur_1000_vs_2026_order": 325.0,
+   "source": "BNP Paribas Fortis, Fiscale aftrekbaarheid bedrijfswagen (zero-emission: 100% ordered 2026, 95% 2027, 90% 2028, 82.5% 2029, 75% 2030, 67.5% 2031)",
+   "source_address": "bnpparibasfortis.be",
+   "read_on": "2026-12-14",
+   "evlease_page": "https://evlease.net/calculators/be-vaa"
+  }
+ ]
+}

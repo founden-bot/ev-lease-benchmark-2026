@@ -1,0 +1,92 @@
+provider,countries,finance_types,offers,models,median_effective_monthly_usd,lowest_effective_monthly_usd,last_read,provider_page
+LeasingMarkt.de,DE,business-lease;private-lease,276,70,414,135,2026-12-13,https://evlease.net/providers/leasingmarkt
+ElektrischeAutoLease.nl,NL,business-lease,59,16,663,516,2026-12-13,https://evlease.net/providers/elektrischeautolease-nl
+Octopus Electric Vehicles,UK,private-lease,34,34,598,255,2026-12-13,https://evlease.net/providers/octopus-ev
+Gowago.ch,CH,private-lease,10,4,492,329,2026-12-10,https://evlease.net/providers/gowago
+FS Car-Point GmbH,CH,private-lease,9,3,570,367,2026-12-10,https://evlease.net/providers/ch-fs-car-point-gmbh
+Auto Kunz AG,CH,private-lease,6,5,584,365,2026-12-10,https://evlease.net/providers/ch-auto-kunz-ag
+Senag Automobile AG,CH,private-lease,5,3,597,471,2026-12-10,https://evlease.net/providers/ch-senag-automobile-ag
+"Etoile Automobile, succursale de Groupe Leuba SA",CH,private-lease,5,2,411,401,2026-12-10,https://evlease.net/providers/ch-etoile-automobile-succursale-de-groupe-leuba-sa
+Auto Bonau,CH,private-lease,4,3,746,412,2026-12-10,https://evlease.net/providers/ch-auto-bonau
+Auto Speer GmbH,CH,private-lease,4,1,362,353,2026-12-10,https://evlease.net/providers/ch-auto-speer-gmbh
+MB Carcenter AG,CH,private-lease,3,1,791,775,2026-12-10,https://evlease.net/providers/ch-mb-carcenter-ag
+Auto-Härti AG,CH,private-lease,3,2,467,461,2026-12-10,https://evlease.net/providers/ch-auto-harti-ag
+Fila Groupe SA,CH,private-lease,3,3,688,576,2026-12-10,https://evlease.net/providers/ch-fila-groupe-sa
+Garage Galliker AG - Bellach,CH,private-lease,3,3,632,550,2026-12-10,https://evlease.net/providers/ch-garage-galliker-ag-bellach
+Automobiles Senn SA - Neuchatel,CH,private-lease,3,3,649,626,2026-12-10,https://evlease.net/providers/ch-automobiles-senn-sa-neuchatel
+Th. Willy AG Auto-Zentrum - Schlieren,CH,private-lease,3,3,520,446,2026-12-10,https://evlease.net/providers/ch-th-willy-ag-auto-zentrum-schlieren
+Auto Welt von Rotz,CH,private-lease,3,3,670,612,2026-12-10,https://evlease.net/providers/ch-auto-welt-von-rotz
+Hammer Auto Center AG,CH,private-lease,3,2,542,525,2026-12-10,https://evlease.net/providers/ch-hammer-auto-center-ag
+Lueg AG Luzern,CH,private-lease,3,2,664,619,2026-12-10,https://evlease.net/providers/ch-lueg-ag-luzern
+Kia Finance America (US),US,private-lease,3,3,481,448,2026-12-13,https://evlease.net/providers/kia-us
+Glasdach,DE,business-lease;private-lease,2,1,466,426,2026-12-10,https://evlease.net/providers/de-glasdach
+ah Auto AG,CH,private-lease,2,2,894,845,2026-12-10,https://evlease.net/providers/ch-ah-auto-ag
+Stevencooper AG,CH,private-lease,2,1,898,822,2026-12-10,https://evlease.net/providers/ch-stevencooper-ag
+Auto Garage Bachs GmbH,CH,private-lease,2,1,502,496,2026-12-10,https://evlease.net/providers/ch-auto-garage-bachs-gmbh
+"Garage de l'étoile, succursale de groupe leuba SA",CH,private-lease,2,2,642,620,2026-12-10,https://evlease.net/providers/ch-garage-de-l-etoile-succursale-de-groupe-leuba-sa
+GoSwap Sàrl,CH,private-lease,2,1,744,592,2026-12-10,https://evlease.net/providers/ch-goswap-sarl
+STEFFEN GARAGE AG,CH,private-lease,2,2,580,521,2026-12-10,https://evlease.net/providers/ch-steffen-garage-ag
+Mercedes-Benz Automobil AG - Zürich Nord,CH,private-lease,2,1,1279,1057,2026-12-10,https://evlease.net/providers/ch-mercedes-benz-automobil-ag-zurich-nord
+J. Windlin AG Kerns,CH,private-lease,2,2,420,416,2026-12-10,https://evlease.net/providers/ch-j-windlin-ag-kerns
+Autocenter Kloten AG,CH,private-lease,2,1,991,985,2026-12-10,https://evlease.net/providers/ch-autocenter-kloten-ag
+Carfinity Group GmbH,CH,private-lease,2,1,778,746,2026-12-10,https://evlease.net/providers/ch-carfinity-group-gmbh
+Hirn Automobile,CH,private-lease,2,1,930,773,2026-12-10,https://evlease.net/providers/ch-hirn-automobile
+Garage Alizé SA,CH,private-lease,2,2,530,427,2026-12-10,https://evlease.net/providers/ch-garage-alize-sa
+Autohaus Küng AG,CH,private-lease,2,2,661,508,2026-12-10,https://evlease.net/providers/ch-autohaus-kung-ag
+Hutter Dynamics AG Schaffhausen,CH,private-lease,2,2,818,436,2026-12-10,https://evlease.net/providers/ch-hutter-dynamics-ag-schaffhausen
+Hyundai Motor Finance (US),US,private-lease,2,2,587,543,2026-12-13,https://evlease.net/providers/hyundai-us
+Toyota Financial Services (US),US,private-lease,2,2,484,479,2026-12-13,https://evlease.net/providers/toyota-us
+Volvo Car Financial Services (US),US,private-lease,2,2,645,611,2026-12-13,https://evlease.net/providers/volvo-us
+Tesla Financial Services (US),US,private-lease,2,2,630,602,2026-12-13,https://evlease.net/providers/tesla-us
+BMW Financial Services (US),US,private-lease,2,2,1252,978,2026-12-13,https://evlease.net/providers/bmw-us
+Rivian Financial Services (US),US,private-lease,2,2,1443,1438,2026-12-13,https://evlease.net/providers/rivian-us
+Bestellung,DE,business-lease,1,1,343,343,2026-12-10,https://evlease.net/providers/de-bestellung
+Gewerbe,DE,business-lease,1,1,441,441,2026-12-10,https://evlease.net/providers/de-gewerbe
+The Hire Guys GmbH,CH,private-lease,1,1,417,417,2026-12-10,https://evlease.net/providers/ch-the-hire-guys-gmbh
+Garage Keigel AG - Basel,CH,private-lease,1,1,770,770,2026-12-10,https://evlease.net/providers/ch-garage-keigel-ag-basel
+Abt Automobile AG Premium Occasion Center,CH,private-lease,1,1,686,686,2026-12-10,https://evlease.net/providers/ch-abt-automobile-ag-premium-occasion-center
+Autohaus Baar AG,CH,private-lease,1,1,357,357,2026-12-10,https://evlease.net/providers/ch-autohaus-baar-ag
+Outrun Motor Company SA,CH,private-lease,1,1,519,519,2026-12-10,https://evlease.net/providers/ch-outrun-motor-company-sa
+Auto-Zentrum West AG,CH,private-lease,1,1,545,545,2026-12-10,https://evlease.net/providers/ch-auto-zentrum-west-ag
+Garage Rotondo AG,CH,private-lease,1,1,727,727,2026-12-10,https://evlease.net/providers/ch-garage-rotondo-ag
+Autowelt 24,CH,private-lease,1,1,616,616,2026-12-10,https://evlease.net/providers/ch-autowelt-24
+Garage Keigel AG - Frenkendorf,CH,private-lease,1,1,339,339,2026-12-10,https://evlease.net/providers/ch-garage-keigel-ag-frenkendorf
+Blacklistcars,CH,private-lease,1,1,759,759,2026-12-10,https://evlease.net/providers/ch-blacklistcars
+Gut Auto AG,CH,private-lease,1,1,538,538,2026-12-10,https://evlease.net/providers/ch-gut-auto-ag
+Binelli Adliswil AG,CH,private-lease,1,1,1332,1332,2026-12-10,https://evlease.net/providers/ch-binelli-adliswil-ag
+Garage Gautschi AG Langenthal,CH,private-lease,1,1,945,945,2026-12-10,https://evlease.net/providers/ch-garage-gautschi-ag-langenthal
+Baldegger Automobile AG Oberuzwil,CH,private-lease,1,1,822,822,2026-12-10,https://evlease.net/providers/ch-baldegger-automobile-ag-oberuzwil
+Sittertal-Garage AG,CH,private-lease,1,1,592,592,2026-12-10,https://evlease.net/providers/ch-sittertal-garage-ag
+Auto Steiner Zürich AG,CH,private-lease,1,1,655,655,2026-12-10,https://evlease.net/providers/ch-auto-steiner-zurich-ag
+PNEU 2000 - CARS GmbH,CH,private-lease,1,1,451,451,2026-12-10,https://evlease.net/providers/ch-pneu-2000-cars-gmbh
+SwissMcars Sarl,CH,private-lease,1,1,686,686,2026-12-10,https://evlease.net/providers/ch-swissmcars-sarl
+GNG AG,CH,private-lease,1,1,697,697,2026-12-10,https://evlease.net/providers/ch-gng-ag
+Allane Schweiz AG,CH,private-lease,1,1,1240,1240,2026-12-10,https://evlease.net/providers/ch-allane-schweiz-ag
+Autocenter Sevi Swiss,CH,private-lease,1,1,779,779,2026-12-10,https://evlease.net/providers/ch-autocenter-sevi-swiss
+Felix Emmenegger AG,CH,private-lease,1,1,1275,1275,2026-12-10,https://evlease.net/providers/ch-felix-emmenegger-ag
+GNG Occassion Center,CH,private-lease,1,1,573,573,2026-12-10,https://evlease.net/providers/ch-gng-occassion-center
+Garage Luterbach GmbH,CH,private-lease,1,1,679,679,2026-12-10,https://evlease.net/providers/ch-garage-luterbach-gmbh
+Tognetti Auto SA,CH,private-lease,1,1,983,983,2026-12-10,https://evlease.net/providers/ch-tognetti-auto-sa
+Facchinetti Automobiles (Gland-Vich) SA,CH,private-lease,1,1,1234,1234,2026-12-10,https://evlease.net/providers/ch-facchinetti-automobiles-gland-vich-sa
+Facchinetti Outlet (Bussigny-Lausanne),CH,private-lease,1,1,492,492,2026-12-10,https://evlease.net/providers/ch-facchinetti-outlet-bussigny-lausanne
+Parisi Automobile AG,CH,private-lease,1,1,677,677,2026-12-10,https://evlease.net/providers/ch-parisi-automobile-ag
+autoarena aargau ag,CH,private-lease,1,1,602,602,2026-12-10,https://evlease.net/providers/ch-autoarena-aargau-ag
+Binelli Automobile AG - Filiale Zürich,CH,private-lease,1,1,1007,1007,2026-12-10,https://evlease.net/providers/ch-binelli-automobile-ag-filiale-zurich
+Garage Stahel AG,CH,private-lease,1,1,364,364,2026-12-10,https://evlease.net/providers/ch-garage-stahel-ag
+Autoviva AG,CH,private-lease,1,1,816,816,2026-12-10,https://evlease.net/providers/ch-autoviva-ag
+Forges SA - Groupe AFH Automobiles,CH,private-lease,1,1,633,633,2026-12-10,https://evlease.net/providers/ch-forges-sa-groupe-afh-automobiles
+Garage Gautschi AG Lyssach,CH,private-lease,1,1,1149,1149,2026-12-10,https://evlease.net/providers/ch-garage-gautschi-ag-lyssach
+Garage R. Udressy SA,CH,private-lease,1,1,766,766,2026-12-10,https://evlease.net/providers/ch-garage-r-udressy-sa
+Garage Wirz AG,CH,private-lease,1,1,632,632,2026-12-10,https://evlease.net/providers/ch-garage-wirz-ag
+AutoNova Payerne SA,CH,private-lease,1,1,689,689,2026-12-10,https://evlease.net/providers/ch-autonova-payerne-sa
+Carvolution Outlet,CH,private-lease,1,1,890,890,2026-12-10,https://evlease.net/providers/ch-carvolution-outlet
+Auto-Center Küng AG,CH,private-lease,1,1,907,907,2026-12-10,https://evlease.net/providers/ch-auto-center-kung-ag
+Ernst Ruckstuhl Automobile AG - Zürich,CH,private-lease,1,1,384,384,2026-12-10,https://evlease.net/providers/ch-ernst-ruckstuhl-automobile-ag-zurich
+Leasehackr Pre-Negotiated,US,private-lease,1,1,582,582,2026-12-10,https://evlease.net/providers/leasehackr-pnd
+Ford Credit (US),US,private-lease,1,1,495,495,2026-12-13,https://evlease.net/providers/ford-us
+Lucid Financial Services (US),US,private-lease,1,1,1040,1040,2026-12-13,https://evlease.net/providers/lucid-us
+GM Financial / Cadillac (US),US,private-lease,1,1,849,849,2026-12-13,https://evlease.net/providers/cadillac-us
+Porsche Financial Services (US),US,private-lease,1,1,1333,1333,2026-12-13,https://evlease.net/providers/porsche-us
+Genesis Finance (US),US,private-lease,1,1,1015,1015,2026-12-13,https://evlease.net/providers/genesis-us
+Mercedes-Benz Financial Services (US),US,private-lease,1,1,1028,1028,2026-12-13,https://evlease.net/providers/mercedes-us
+GM Financial / Chevrolet (US),US,private-lease,1,1,728,728,2026-12-13,https://evlease.net/providers/chevrolet-us

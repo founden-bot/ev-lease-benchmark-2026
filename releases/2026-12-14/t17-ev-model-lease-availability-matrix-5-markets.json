@@ -1,0 +1,1009 @@
+{
+ "meta": {
+  "id": "t17-ev-model-lease-availability-matrix-5-markets",
+  "title": "Where each EV model can be leased: availability and lowest price across 5 markets",
+  "description": "One row per model, one column per market: the lowest live effective monthly lease price in USD where the model is offered, blank where it is not.",
+  "method": "USD as stored per offer; blank means no live offer read in that market.",
+  "rows": 98,
+  "columns": [
+   "model",
+   "markets_offered",
+   "lowest_usd_ch",
+   "lowest_usd_de",
+   "lowest_usd_nl",
+   "lowest_usd_uk",
+   "lowest_usd_us",
+   "model_page"
+  ],
+  "catalog_generated_at": "2026-12-13T06:38:38.331Z",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "publisher": "EVLease.net",
+  "live_pages": [
+   "https://evlease.net/evs",
+   "https://evlease.net/compare"
+  ]
+ },
+ "rows": [
+  {
+   "model": "Hyundai IONIQ 5",
+   "markets_offered": 4,
+   "lowest_usd_ch": 417,
+   "lowest_usd_de": 191,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": 605,
+   "lowest_usd_us": 543,
+   "model_page": "https://evlease.net/evs/hyundai-ioniq-5"
+  },
+  {
+   "model": "Ford Explorer Electric",
+   "markets_offered": 4,
+   "lowest_usd_ch": 826,
+   "lowest_usd_de": 295,
+   "lowest_usd_nl": 680,
+   "lowest_usd_uk": 632,
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/ford-explorer-ev"
+  },
+  {
+   "model": "Volvo EX30",
+   "markets_offered": 4,
+   "lowest_usd_ch": 612,
+   "lowest_usd_de": 307,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": 512,
+   "lowest_usd_us": 611,
+   "model_page": "https://evlease.net/evs/volvo-ex30"
+  },
+  {
+   "model": "Kia EV3",
+   "markets_offered": 4,
+   "lowest_usd_ch": 687,
+   "lowest_usd_de": 327,
+   "lowest_usd_nl": 598,
+   "lowest_usd_uk": "",
+   "lowest_usd_us": 448,
+   "model_page": "https://evlease.net/evs/kia-ev3"
+  },
+  {
+   "model": "Tesla Model 3",
+   "markets_offered": 4,
+   "lowest_usd_ch": 466,
+   "lowest_usd_de": "",
+   "lowest_usd_nl": 598,
+   "lowest_usd_uk": 645,
+   "lowest_usd_us": 602,
+   "model_page": "https://evlease.net/evs/tesla-model-3"
+  },
+  {
+   "model": "Tesla Model Y",
+   "markets_offered": 4,
+   "lowest_usd_ch": 486,
+   "lowest_usd_de": "",
+   "lowest_usd_nl": 714,
+   "lowest_usd_uk": 508,
+   "lowest_usd_us": 657,
+   "model_page": "https://evlease.net/evs/tesla-model-y"
+  },
+  {
+   "model": "Cupra Tavascan",
+   "markets_offered": 3,
+   "lowest_usd_ch": 496,
+   "lowest_usd_de": 241,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": 620,
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/cupra-tavascan"
+  },
+  {
+   "model": "Volkswagen ID.3",
+   "markets_offered": 3,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 244,
+   "lowest_usd_nl": 516,
+   "lowest_usd_uk": 508,
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/volkswagen-id3"
+  },
+  {
+   "model": "Polestar 4",
+   "markets_offered": 3,
+   "lowest_usd_ch": 744,
+   "lowest_usd_de": 416,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": 1139,
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/polestar-4"
+  },
+  {
+   "model": "BMW iX3",
+   "markets_offered": 3,
+   "lowest_usd_ch": 686,
+   "lowest_usd_de": 589,
+   "lowest_usd_nl": 1061,
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/bmw-ix3"
+  },
+  {
+   "model": "Volvo EX40",
+   "markets_offered": 3,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 411,
+   "lowest_usd_nl": 754,
+   "lowest_usd_uk": "",
+   "lowest_usd_us": 679,
+   "model_page": "https://evlease.net/evs/volvo-ex40"
+  },
+  {
+   "model": "BMW iX1",
+   "markets_offered": 3,
+   "lowest_usd_ch": 679,
+   "lowest_usd_de": 392,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": 756,
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/bmw-ix1"
+  },
+  {
+   "model": "BMW i3",
+   "markets_offered": 3,
+   "lowest_usd_ch": 1200,
+   "lowest_usd_de": 725,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": 923,
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/bmw-i3"
+  },
+  {
+   "model": "Toyota bZ4X",
+   "markets_offered": 3,
+   "lowest_usd_ch": 633,
+   "lowest_usd_de": 362,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": 479,
+   "model_page": "https://evlease.net/evs/toyota-bz4x"
+  },
+  {
+   "model": "Porsche Taycan",
+   "markets_offered": 3,
+   "lowest_usd_ch": 1240,
+   "lowest_usd_de": 815,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": 1168,
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/porsche-taycan"
+  },
+  {
+   "model": "Hyundai IONIQ 9",
+   "markets_offered": 3,
+   "lowest_usd_ch": 942,
+   "lowest_usd_de": 742,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": 582,
+   "model_page": "https://evlease.net/evs/hyundai-ioniq-9"
+  },
+  {
+   "model": "BMW i4",
+   "markets_offered": 3,
+   "lowest_usd_ch": 616,
+   "lowest_usd_de": 543,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": 687,
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/bmw-i4"
+  },
+  {
+   "model": "Renault Megane E-Tech",
+   "markets_offered": 3,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 259,
+   "lowest_usd_nl": 585,
+   "lowest_usd_uk": 498,
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/renault-megane-etech"
+  },
+  {
+   "model": "Audi e-tron",
+   "markets_offered": 3,
+   "lowest_usd_ch": 626,
+   "lowest_usd_de": 622,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": 893,
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/audi-e-tron"
+  },
+  {
+   "model": "Ford Mustang Mach-E",
+   "markets_offered": 3,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 467,
+   "lowest_usd_nl": 740,
+   "lowest_usd_uk": "",
+   "lowest_usd_us": 495,
+   "model_page": "https://evlease.net/evs/ford-mustang-mache"
+  },
+  {
+   "model": "Jeep Avenger Electric",
+   "markets_offered": 3,
+   "lowest_usd_ch": 329,
+   "lowest_usd_de": 298,
+   "lowest_usd_nl": 595,
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/jeep-avenger-electric"
+  },
+  {
+   "model": "Nissan Micra Electric",
+   "markets_offered": 3,
+   "lowest_usd_ch": 508,
+   "lowest_usd_de": 230,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": 431,
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/nissan-micra-electric"
+  },
+  {
+   "model": "Polestar 2",
+   "markets_offered": 3,
+   "lowest_usd_ch": 822,
+   "lowest_usd_de": "",
+   "lowest_usd_nl": 592,
+   "lowest_usd_uk": 592,
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/polestar-2"
+  },
+  {
+   "model": "Cupra Born",
+   "markets_offered": 3,
+   "lowest_usd_ch": 416,
+   "lowest_usd_de": "",
+   "lowest_usd_nl": 653,
+   "lowest_usd_uk": 549,
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/cupra-born"
+  },
+  {
+   "model": "Kia EV6",
+   "markets_offered": 3,
+   "lowest_usd_ch": 845,
+   "lowest_usd_de": "",
+   "lowest_usd_nl": 594,
+   "lowest_usd_uk": "",
+   "lowest_usd_us": 481,
+   "model_page": "https://evlease.net/evs/kia-ev6"
+  },
+  {
+   "model": "XPENG G6",
+   "markets_offered": 2,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 340,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": 632,
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/xpeng-g6"
+  },
+  {
+   "model": "Volkswagen ID.4",
+   "markets_offered": 2,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 253,
+   "lowest_usd_nl": 667,
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/volkswagen-id4"
+  },
+  {
+   "model": "Lucid Air",
+   "markets_offered": 2,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 462,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": 1040,
+   "model_page": "https://evlease.net/evs/lucid-air"
+  },
+  {
+   "model": "Fiat 500e",
+   "markets_offered": 2,
+   "lowest_usd_ch": 329,
+   "lowest_usd_de": 298,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/fiat-500e"
+  },
+  {
+   "model": "Mazda 6e",
+   "markets_offered": 2,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 332,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": 673,
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/mazda-6e"
+  },
+  {
+   "model": "MG MG4 Electric",
+   "markets_offered": 2,
+   "lowest_usd_ch": 446,
+   "lowest_usd_de": 153,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/mg-mg4-electric"
+  },
+  {
+   "model": "BMW i5",
+   "markets_offered": 2,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 486,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": 978,
+   "model_page": "https://evlease.net/evs/bmw-i5"
+  },
+  {
+   "model": "Hyundai IONIQ 6",
+   "markets_offered": 2,
+   "lowest_usd_ch": 564,
+   "lowest_usd_de": 485,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/hyundai-ioniq-6"
+  },
+  {
+   "model": "Audi Q4 e-tron",
+   "markets_offered": 2,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 390,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": 673,
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/audi-q4-etron"
+  },
+  {
+   "model": "Hyundai Inster",
+   "markets_offered": 2,
+   "lowest_usd_ch": 353,
+   "lowest_usd_de": 161,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/hyundai-inster"
+  },
+  {
+   "model": "Fiat 600e",
+   "markets_offered": 2,
+   "lowest_usd_ch": 576,
+   "lowest_usd_de": 288,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/fiat-600e"
+  },
+  {
+   "model": "MG MGS5 EV",
+   "markets_offered": 2,
+   "lowest_usd_ch": 520,
+   "lowest_usd_de": 289,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/mg-s5-ev"
+  },
+  {
+   "model": "Leapmotor B10",
+   "markets_offered": 2,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 272,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": 417,
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/leapmotor-b10"
+  },
+  {
+   "model": "Alpine A290",
+   "markets_offered": 2,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 295,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": 538,
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/alpine-a290"
+  },
+  {
+   "model": "Toyota C-HR+",
+   "markets_offered": 2,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 288,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": 488,
+   "model_page": "https://evlease.net/evs/toyota-c-hr"
+  },
+  {
+   "model": "Kia EV9",
+   "markets_offered": 2,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 679,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": 592,
+   "model_page": "https://evlease.net/evs/kia-ev9"
+  },
+  {
+   "model": "Porsche Macan Electric",
+   "markets_offered": 2,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 852,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": 1333,
+   "model_page": "https://evlease.net/evs/porsche-macan-electric"
+  },
+  {
+   "model": "Peugeot E-208",
+   "markets_offered": 2,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 253,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": 471,
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/peugeot-e-208"
+  },
+  {
+   "model": "Kia EV5",
+   "markets_offered": 2,
+   "lowest_usd_ch": 632,
+   "lowest_usd_de": 411,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/kia-ev5"
+  },
+  {
+   "model": "BMW i7",
+   "markets_offered": 2,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 725,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": 1525,
+   "model_page": "https://evlease.net/evs/bmw-i7"
+  },
+  {
+   "model": "Volkswagen ID. Buzz",
+   "markets_offered": 2,
+   "lowest_usd_ch": 800,
+   "lowest_usd_de": 388,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/volkswagen-id-buzz"
+  },
+  {
+   "model": "Peugeot E-2008",
+   "markets_offered": 2,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 271,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": 404,
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/peugeot-e-2008"
+  },
+  {
+   "model": "Dacia Spring",
+   "markets_offered": 2,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 135,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": 255,
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/dacia-spring"
+  },
+  {
+   "model": "Fiat Grande Panda Electric",
+   "markets_offered": 2,
+   "lowest_usd_ch": 339,
+   "lowest_usd_de": 207,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/fiat-grande-panda"
+  },
+  {
+   "model": "Alfa Romeo Junior Elettrica",
+   "markets_offered": 2,
+   "lowest_usd_ch": 525,
+   "lowest_usd_de": 338,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/alfa-romeo-junior-elettrica"
+  },
+  {
+   "model": "Polestar 3",
+   "markets_offered": 2,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 703,
+   "lowest_usd_nl": 976,
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/polestar-3"
+  },
+  {
+   "model": "BMW iX",
+   "markets_offered": 2,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 634,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": 756,
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/bmw-ix"
+  },
+  {
+   "model": "BYD Seal",
+   "markets_offered": 2,
+   "lowest_usd_ch": 641,
+   "lowest_usd_de": "",
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": 606,
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/byd-seal"
+  },
+  {
+   "model": "BYD Sealion 7",
+   "markets_offered": 2,
+   "lowest_usd_ch": 663,
+   "lowest_usd_de": "",
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": 632,
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/byd-sealion-7"
+  },
+  {
+   "model": "BYD Atto 3",
+   "markets_offered": 2,
+   "lowest_usd_ch": 564,
+   "lowest_usd_de": "",
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": 549,
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/byd-atto-3"
+  },
+  {
+   "model": "BYD Dolphin",
+   "markets_offered": 2,
+   "lowest_usd_ch": 364,
+   "lowest_usd_de": "",
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": 363,
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/byd-dolphin"
+  },
+  {
+   "model": "Genesis Gv70",
+   "markets_offered": 2,
+   "lowest_usd_ch": 759,
+   "lowest_usd_de": "",
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": 1015,
+   "model_page": "https://evlease.net/evs/genesis-gv70"
+  },
+  {
+   "model": "Mercedes-Benz EQE",
+   "markets_offered": 2,
+   "lowest_usd_ch": 1057,
+   "lowest_usd_de": "",
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": 1028,
+   "model_page": "https://evlease.net/evs/mercedes-eqe"
+  },
+  {
+   "model": "Citroen e-C3",
+   "markets_offered": 2,
+   "lowest_usd_ch": 365,
+   "lowest_usd_de": "",
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": 376,
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/citroen-e-c3"
+  },
+  {
+   "model": "Skoda Elroq",
+   "markets_offered": 2,
+   "lowest_usd_ch": 689,
+   "lowest_usd_de": "",
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": 592,
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/skoda-elroq"
+  },
+  {
+   "model": "Volkswagen ID. Tiguan",
+   "markets_offered": 1,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 380,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/volkswagen-id-tiguan"
+  },
+  {
+   "model": "Audi A6 e-tron",
+   "markets_offered": 1,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 462,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/audi-a6-etron"
+  },
+  {
+   "model": "Mercedes-Benz C 400",
+   "markets_offered": 1,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 836,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/mercedes-benz-c-400"
+  },
+  {
+   "model": "Audi Q6 e-tron",
+   "markets_offered": 1,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 471,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/audi-q6-etron"
+  },
+  {
+   "model": "Cupra Raval",
+   "markets_offered": 1,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 271,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/cupra-raval"
+  },
+  {
+   "model": "Volkswagen ID.Cross",
+   "markets_offered": 1,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 298,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/volkswagen-id-cross"
+  },
+  {
+   "model": "XPENG G9",
+   "markets_offered": 1,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 491,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/xpeng-g9"
+  },
+  {
+   "model": "Kia PV5",
+   "markets_offered": 1,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 308,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/kia-pv5"
+  },
+  {
+   "model": "Hyundai IONIQ 3",
+   "markets_offered": 1,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 211,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/hyundai-ioniq-3"
+  },
+  {
+   "model": "Kia EV4",
+   "markets_offered": 1,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 282,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/kia-ev4"
+  },
+  {
+   "model": "Audi A2 e-tron",
+   "markets_offered": 1,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 343,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/audi-a2-e-tron"
+  },
+  {
+   "model": "Leapmotor C10",
+   "markets_offered": 1,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 332,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/leapmotor-c10"
+  },
+  {
+   "model": "Kia EV2",
+   "markets_offered": 1,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 286,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/kia-ev2"
+  },
+  {
+   "model": "Alpine A390",
+   "markets_offered": 1,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 477,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/alpine-a390"
+  },
+  {
+   "model": "Peugeot E-3008",
+   "markets_offered": 1,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 325,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/peugeot-e-3008"
+  },
+  {
+   "model": "Volkswagen ID.7",
+   "markets_offered": 1,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 402,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/volkswagen-id7"
+  },
+  {
+   "model": "Hyundai STARIA",
+   "markets_offered": 1,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 441,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/hyundai-staria"
+  },
+  {
+   "model": "Peugeot E-5008",
+   "markets_offered": 1,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 415,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/peugeot-e-5008"
+  },
+  {
+   "model": "Škoda Peaq",
+   "markets_offered": 1,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 377,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/skoda-peaq"
+  },
+  {
+   "model": "Opel Grandland Electric",
+   "markets_offered": 1,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 253,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/opel-grandland-electric"
+  },
+  {
+   "model": "Audi S6 e-tron",
+   "markets_offered": 1,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 594,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/audi-s6-e-tron"
+  },
+  {
+   "model": "Opel Corsa Electric",
+   "markets_offered": 1,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 332,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/opel-corsa-electric"
+  },
+  {
+   "model": "Hyundai Kona Electric",
+   "markets_offered": 1,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": 270,
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/hyundai-kona-electric"
+  },
+  {
+   "model": "Opel Mokka Electric",
+   "markets_offered": 1,
+   "lowest_usd_ch": 357,
+   "lowest_usd_de": "",
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/opel-mokka-electric"
+  },
+  {
+   "model": "Smart #5",
+   "markets_offered": 1,
+   "lowest_usd_ch": 521,
+   "lowest_usd_de": "",
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/smart-5"
+  },
+  {
+   "model": "BYD Atto 2",
+   "markets_offered": 1,
+   "lowest_usd_ch": 521,
+   "lowest_usd_de": "",
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/byd-atto-2"
+  },
+  {
+   "model": "Toyota Urban Cruiser",
+   "markets_offered": 1,
+   "lowest_usd_ch": 632,
+   "lowest_usd_de": "",
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/toyota-urban-cruiser"
+  },
+  {
+   "model": "Smart #3",
+   "markets_offered": 1,
+   "lowest_usd_ch": 619,
+   "lowest_usd_de": "",
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/smart-3"
+  },
+  {
+   "model": "MINI Cooper Electric",
+   "markets_offered": 1,
+   "lowest_usd_ch": 492,
+   "lowest_usd_de": "",
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/mini-cooper-electric"
+  },
+  {
+   "model": "VW Id 7",
+   "markets_offered": 1,
+   "lowest_usd_ch": 602,
+   "lowest_usd_de": "",
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/vw-id-7"
+  },
+  {
+   "model": "Nissan Ariya",
+   "markets_offered": 1,
+   "lowest_usd_ch": 638,
+   "lowest_usd_de": "",
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/nissan-ariya"
+  },
+  {
+   "model": "Skoda Enyaq",
+   "markets_offered": 1,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": "",
+   "lowest_usd_nl": 624,
+   "lowest_usd_uk": "",
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/skoda-enyaq"
+  },
+  {
+   "model": "Renault Scenic E-Tech",
+   "markets_offered": 1,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": "",
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": 632,
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/renault-scenic-etech"
+  },
+  {
+   "model": "Renault 5 E-Tech",
+   "markets_offered": 1,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": "",
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": 465,
+   "lowest_usd_us": "",
+   "model_page": "https://evlease.net/evs/renault-5-etech"
+  },
+  {
+   "model": "Cadillac Lyriq",
+   "markets_offered": 1,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": "",
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": 849,
+   "model_page": "https://evlease.net/evs/cadillac-lyriq"
+  },
+  {
+   "model": "Rivian R1S",
+   "markets_offered": 1,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": "",
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": 1448,
+   "model_page": "https://evlease.net/evs/rivian-r1s"
+  },
+  {
+   "model": "Chevrolet Equinox EV",
+   "markets_offered": 1,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": "",
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": 728,
+   "model_page": "https://evlease.net/evs/chevrolet-equinox-ev"
+  },
+  {
+   "model": "Rivian R1T",
+   "markets_offered": 1,
+   "lowest_usd_ch": "",
+   "lowest_usd_de": "",
+   "lowest_usd_nl": "",
+   "lowest_usd_uk": "",
+   "lowest_usd_us": 1438,
+   "model_page": "https://evlease.net/evs/rivian-r1t"
+  }
+ ]
+}

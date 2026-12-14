@@ -1,24 +1,24 @@
 # December 15-31, 2026 EV Lease Clearance, Tax Cutoffs & Home EV Charger Index
 
-Verified open benchmark published by [EVLease.net](https://evlease.net/) (CC BY 4.0, updated **2026-12-14**, 1,207 live offers across 100 electric vehicles and 14 Western markets). Every monthly lease figure amortizes upfront down payments, initial rentals, or Swiss Sonderzahlung across the contract term.
+Open index published by [EVLease.net](https://evlease.net/) (CC BY 4.0, updated **2026-12-14**). Every figure below is a price read on the provider's or marketplace's own page, with upfront payments, initial rentals or Swiss Sonderzahlung spread across the term. The full tables, each row with its source page, are in [`releases/2026-12-14`](./releases/2026-12-14/) (Zenodo DOI 10.5281/zenodo.25200385).
 
 ## Year-End Dec 2026 & Jan 2027 EV Lease & Tax Shortlists (14)
 
 | Market | Shortlist & Tax Cutoff | Verified Entry Benchmark | Live Comparison Page |
 |---|---|---|---|
-| **United States** | Dec 15-31 OEM Clearance Leases ($0-down normalized) | Kia EV3 from $448/mo, Equinox EV $476/mo | https://evlease.net/deals/us-ev-lease-deals-december-2026 |
+| **United States** | Dec 15-31 OEM Clearance Leases ($0-down normalized) | Kia EV3 from $448/mo, Toyota bZ4X $479/mo | https://evlease.net/deals/us-ev-lease-deals-december-2026 |
 | **United States** | True $0-Down US EV Leases (no cap-cost risk) | Kia EV3 $448/mo, bZ4X $479/mo, EV6 $481/mo | https://evlease.net/deals/us-zero-down-ev-lease-deals-december-2026 |
 | **United States** | Section 179 Heavy EV SUVs >6,000 lb GVWR (Dec 31 delivery) | Rivian R1S/R1T, Kia EV9, IONIQ 9, BMW iX, Lyriq | https://evlease.net/deals/us-section-179-heavy-ev-suv-leases-2026 |
 | **US & Europe** | Best 3-Row Family EV SUV Leases | IONIQ 9 ~$582/mo, Kia EV9 ~$592/mo | https://evlease.net/deals/us-3-row-ev-suv-lease-deals-december-2026 |
-| **United States** | Verified US EV Leases Under $500/Mo Effective | 6 models $448-$495/mo effective ($0 down) | https://evlease.net/deals/us-ev-lease-deals-under-500-december-2026 |
-| **United Kingdom** | 4% BiK EV Salary Sacrifice Under £350/Mo Net | BYD Dolphin £170, Renault 5 £198, MG4 £214, iX1 £303 | https://evlease.net/deals/uk-ev-salary-sacrifice-deals-under-350-december-2026 |
+| **United States** | Verified US EV Leases Under $500/Mo Effective | 5 models $448-$495/mo effective ($0 down) | https://evlease.net/deals/us-ev-lease-deals-under-500-december-2026 |
+| **United Kingdom** | 4% BiK EV Salary Sacrifice Under £350/Mo Net | No salary-sacrifice price read on a provider's page yet | https://evlease.net/deals/uk-ev-salary-sacrifice-deals-under-350-december-2026 |
 | **United Kingdom** | 4% BiK Company Car & BCH Leases (2026/27 Tax Year) | 100% corp-tax rental relief + 4% BiK | https://evlease.net/deals/uk-4-percent-bik-company-ev-leases-2026-27 |
 | **United Kingdom** | Live Octopus Electric Vehicles PCH & Salary Sacrifice | Dacia Spring £201/mo eff., Kona £294, Scenic £313 | https://evlease.net/deals/uk-octopus-ev-deals-december-2026 |
 | **Germany** | 0.25% Dienstwagen EV Leases (<= EUR 100k list price) | IONIQ 5 €177/mo, ID.4 €234/mo, i4, Q6 e-tron | https://evlease.net/deals/germany-025-percent-dienstwagen-ev-leases-december-2026 |
 | **Germany** | Cheapest Verified German EV Leases Under €250/Mo | Dacia Spring €125, MG4 €142, Inster €149, IONIQ 5 €177 | https://evlease.net/deals/germany-cheapest-ev-lease-deals-under-250-december-2026 |
-| **Netherlands** | Dec 31 Bijtelling Lock (18% up to €30k / 22% above, 60 mo) | Renault 5 €290, MG4 €301, Model 3 €429, Elroq €441 | https://evlease.net/deals/netherlands-18-percent-bijtelling-ev-leases-december-2026 |
-| **Netherlands** | Cheapest Keurmerk Private EV Leases Under €400/Mo | Dacia Spring €223, e-C3 €260, Dolphin €287 | https://evlease.net/deals/netherlands-private-ev-lease-under-350-december-2026 |
-| **Belgium** | Dec 31 Order Cutoff: 100% Corporate Deductibility (vs 95% 2027) | Renault 5 €312, Model 3 €459, Elroq €475, EX30 €496 | https://evlease.net/deals/belgium-100-percent-deductible-company-ev-leases-2026 |
+| **Netherlands** | Dec 31 Bijtelling Lock (18% up to €30k / 22% above, 60 mo) | VW ID.3 €478, Megane E-Tech €542, Polestar 2 €548 (ex. VAT) | https://evlease.net/deals/netherlands-18-percent-bijtelling-ev-leases-december-2026 |
+| **Netherlands** | Cheapest Keurmerk Private EV Leases Under €400/Mo | No private-lease price read on a provider's page yet | https://evlease.net/deals/netherlands-private-ev-lease-under-350-december-2026 |
+| **Belgium** | Dec 31 Order Cutoff: 100% Corporate Deductibility (vs 95% 2027) | No Belgian lease price read on a provider's page yet | https://evlease.net/deals/belgium-100-percent-deductible-company-ev-leases-2026 |
 | **Switzerland** | Swiss EV Leases Under CHF 450/Mo (Sonderzahlung amortized) | Fiat 500e CHF 291, IONIQ 5 CHF 369, Model 3 CHF 412 | https://evlease.net/deals/switzerland-ev-lease-deals-december-2026 |
 
 Browse all 14 shortlists at https://evlease.net/deals.

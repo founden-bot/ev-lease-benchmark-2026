@@ -1,0 +1,72 @@
+country,model,offers,currency,lowest,median,highest,saving_lowest_vs_median,saving_pct,lowest_provider,lowest_source,model_page,country_page
+DE,MG MG4 Electric,3,EUR,142,282,335,140,49.6,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/mg-mg4/13317244,https://evlease.net/evs/mg-mg4-electric,https://evlease.net/countries/de
+CH,BMW i4,4,CHF,545,992,1179,447,45.1,Autowelt 24,https://gowago.ch/de/explore/bmw/i4,https://evlease.net/evs/bmw-i4,https://evlease.net/countries/ch
+DE,Volkswagen ID.4,6,EUR,234,395,563,161,40.8,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/volkswagen-id-4/13433547,https://evlease.net/evs/volkswagen-id4,https://evlease.net/countries/de
+DE,Cupra Tavascan,9,EUR,223,360,411,137,38.1,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/cupra-tavascan/13409962,https://evlease.net/evs/cupra-tavascan,https://evlease.net/countries/de
+CH,Tesla Model 3,6,CHF,412,657,716,245,37.3,Gowago.ch,https://gowago.ch/de/explore/tesla/model-3,https://evlease.net/evs/tesla-model-3,https://evlease.net/countries/ch
+DE,Kia PV5,7,EUR,285,435,517,150,34.5,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/kia-pv5/12150323,https://evlease.net/evs/kia-pv5,https://evlease.net/countries/de
+CH,Tesla Model Y,14,CHF,430,646,943,216,33.4,Gowago.ch,https://gowago.ch/de/explore/tesla/model-y,https://evlease.net/evs/tesla-model-y,https://evlease.net/countries/ch
+CH,VW Id 7,3,CHF,533,768,788,235,30.6,autoarena aargau ag,https://gowago.ch/de/explore/vw/id-7,https://evlease.net/evs/vw-id-7,https://evlease.net/countries/ch
+DE,Hyundai IONIQ 5,9,EUR,177,254,409,77,30.3,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/hyundai-ioniq_5/13334344,https://evlease.net/evs/hyundai-ioniq-5,https://evlease.net/countries/de
+DE,Volkswagen ID. Buzz,4,EUR,359,491,670,132,26.9,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/volkswagen-id-buzz-cargo/12696156,https://evlease.net/evs/volkswagen-id-buzz,https://evlease.net/countries/de
+DE,Audi Q6 e-tron,14,EUR,436,578,690,142,24.6,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/audi-q6-e-tron/13140071,https://evlease.net/evs/audi-q6-etron,https://evlease.net/countries/de
+CH,Smart #5,4,CHF,461,608,749,147,24.2,Auto Kunz AG,https://gowago.ch/de/explore/smart/smart-5,https://evlease.net/evs/smart-5,https://evlease.net/countries/ch
+CH,Genesis Gv70,3,CHF,672,872,882,200,22.9,Blacklistcars,https://gowago.ch/de/explore/genesis/gv70,https://evlease.net/evs/genesis-gv70,https://evlease.net/countries/ch
+DE,Hyundai IONIQ 6,3,EUR,449,579,689,130,22.5,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/hyundai-ioniq-6/13414361,https://evlease.net/evs/hyundai-ioniq-6,https://evlease.net/countries/de
+DE,Toyota C-HR+,6,EUR,267,344,469,77,22.4,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/toyota-c-hr/13362793,https://evlease.net/evs/toyota-c-hr,https://evlease.net/countries/de
+DE,Hyundai IONIQ 3,15,EUR,195,251,329,56,22.3,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/hyundai-ioniq-3/13363346,https://evlease.net/evs/hyundai-ioniq-3,https://evlease.net/countries/de
+CH,Fiat 500e,5,CHF,291,365,559,74,20.3,Gowago.ch,https://gowago.ch/de/explore/fiat/500,https://evlease.net/evs/fiat-500e,https://evlease.net/countries/ch
+DE,Opel Grandland Electric,3,EUR,234,289,375,55,19.0,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/opel-grandland/12209131,https://evlease.net/evs/opel-grandland-electric,https://evlease.net/countries/de
+DE,Audi Q4 e-tron,10,EUR,361,444,547,83,18.7,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/audi-q4-e-tron/13103078,https://evlease.net/evs/audi-q4-etron,https://evlease.net/countries/de
+CH,Kia EV5,3,CHF,559,684,963,125,18.3,Auto Kunz AG,https://gowago.ch/de/explore/kia/ev5,https://evlease.net/evs/kia-ev5,https://evlease.net/countries/ch
+DE,Volkswagen ID.3,7,EUR,226,274,549,48,17.5,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/volkswagen-id-3/13433977,https://evlease.net/evs/volkswagen-id3,https://evlease.net/countries/de
+DE,Alfa Romeo Junior Elettrica,3,EUR,313,373,380,60,16.1,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/alfa-romeo-junior/13288979,https://evlease.net/evs/alfa-romeo-junior-elettrica,https://evlease.net/countries/de
+DE,Kia EV3,5,EUR,303,361,453,58,16.1,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/kia-ev3/13065874,https://evlease.net/evs/kia-ev3,https://evlease.net/countries/de
+DE,Porsche Taycan,3,EUR,755,899,1045,144,16.0,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/porsche-taycan/13449694,https://evlease.net/evs/porsche-taycan,https://evlease.net/countries/de
+DE,Peugeot E-208,3,EUR,234,278,316,44,15.8,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/peugeot-208/12185189,https://evlease.net/evs/peugeot-e-208,https://evlease.net/countries/de
+CH,Volkswagen ID. Buzz,5,CHF,708,836,1017,128,15.3,Auto Kunz AG,https://gowago.ch/de/explore/vw/id-buzz,https://evlease.net/evs/volkswagen-id-buzz,https://evlease.net/countries/ch
+DE,Mazda 6e,8,EUR,307,360,384,53,14.7,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/mazda-6e/11808836,https://evlease.net/evs/mazda-6e,https://evlease.net/countries/de
+DE,Audi A6 e-tron,24,EUR,428,500,699,72,14.4,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/audi-a6-e-tron/13140074,https://evlease.net/evs/audi-a6-etron,https://evlease.net/countries/de
+NL,Tesla Model 3,5,EUR,554,645,792,91,14.1,ElektrischeAutoLease.nl,https://www.elektrischeautolease.nl/tesla/model-3/basic/,https://evlease.net/evs/tesla-model-3,https://evlease.net/countries/nl
+DE,Alpine A290,3,EUR,273,316,325,43,13.6,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/alpine-a290/13191261,https://evlease.net/evs/alpine-a290,https://evlease.net/countries/de
+CH,Cupra Tavascan,5,CHF,439,507,617,68,13.4,Auto Garage Bachs GmbH,https://gowago.ch/de/explore/cupra/tavascan,https://evlease.net/evs/cupra-tavascan,https://evlease.net/countries/ch
+DE,XPENG G6,6,EUR,315,360,515,45,12.5,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/xpeng-g6/13349206,https://evlease.net/evs/xpeng-g6,https://evlease.net/countries/de
+DE,Cupra Raval,6,EUR,251,286,352,35,12.2,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/cupra-raval/13378795,https://evlease.net/evs/cupra-raval,https://evlease.net/countries/de
+DE,Kia EV4,5,EUR,261,297,399,36,12.1,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/kia-ev4/12579775,https://evlease.net/evs/kia-ev4,https://evlease.net/countries/de
+DE,BMW i5,5,EUR,450,509,701,59,11.6,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/bmw-i5/13341809,https://evlease.net/evs/bmw-i5,https://evlease.net/countries/de
+DE,Hyundai STARIA,4,EUR,408,460,520,52,11.3,Gewerbe,https://www.leasingmarkt.de/leasing/pkw/hyundai-staria/13155065,https://evlease.net/evs/hyundai-staria,https://evlease.net/countries/de
+DE,Volkswagen ID.7,11,EUR,372,418,549,46,11.0,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/volkswagen-id-7/13291728,https://evlease.net/evs/volkswagen-id7,https://evlease.net/countries/de
+CH,Hyundai IONIQ 5,5,CHF,369,413,599,44,10.7,The Hire Guys GmbH,https://gowago.ch/de/explore/hyundai/ioniq-5,https://evlease.net/evs/hyundai-ioniq-5,https://evlease.net/countries/ch
+CH,Hyundai Inster,10,CHF,312,348,429,36,10.3,Auto Speer GmbH,https://gowago.ch/de/explore/hyundai/inster,https://evlease.net/evs/hyundai-inster,https://evlease.net/countries/ch
+DE,Audi A2 e-tron,4,EUR,318,353,499,35,9.9,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/audi-a2-e-tron/13172862,https://evlease.net/evs/audi-a2-e-tron,https://evlease.net/countries/de
+DE,Leapmotor B10,3,EUR,252,276,285,24,8.7,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/leapmotor-b10/12777287,https://evlease.net/evs/leapmotor-b10,https://evlease.net/countries/de
+DE,Polestar 4,6,EUR,385,421,511,36,8.6,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/polestar-4-suv/13154491,https://evlease.net/evs/polestar-4,https://evlease.net/countries/de
+DE,Ford Explorer Electric,5,EUR,273,298,336,25,8.4,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/ford-explorer/12003987,https://evlease.net/evs/ford-explorer-ev,https://evlease.net/countries/de
+CH,BYD Sealion 7,7,CHF,587,639,686,52,8.1,"Garage de l'étoile, succursale de groupe leuba SA",https://gowago.ch/de/explore/byd/sealion-7,https://evlease.net/evs/byd-sealion-7,https://evlease.net/countries/ch
+NL,Volkswagen ID.4,4,EUR,618,668,809,50,7.5,ElektrischeAutoLease.nl,https://www.elektrischeautolease.nl/volkswagen/id4/pure/,https://evlease.net/evs/volkswagen-id4,https://evlease.net/countries/nl
+DE,Audi S6 e-tron,4,EUR,550,594,831,44,7.4,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/audi-s6-e-tron/13294098,https://evlease.net/evs/audi-s6-e-tron,https://evlease.net/countries/de
+DE,BMW i7,3,EUR,671,722,1176,51,7.1,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/bmw-i7/13409667,https://evlease.net/evs/bmw-i7,https://evlease.net/countries/de
+NL,Ford Mustang Mach-E,4,EUR,685,726,892,41,5.6,ElektrischeAutoLease.nl,https://www.elektrischeautolease.nl/ford/mustang-mach-e/sr-rwd/,https://evlease.net/evs/ford-mustang-mache,https://evlease.net/countries/nl
+DE,Hyundai Kona Electric,3,EUR,250,264,288,14,5.3,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/hyundai-kona-elektro/13417753,https://evlease.net/evs/hyundai-kona-electric,https://evlease.net/countries/de
+NL,Volkswagen ID.3,4,EUR,478,504,585,26,5.2,ElektrischeAutoLease.nl,https://www.elektrischeautolease.nl/volkswagen/id3/pure/,https://evlease.net/evs/volkswagen-id3,https://evlease.net/countries/nl
+CH,BYD Atto 3,10,CHF,499,526,678,27,5.1,FS Car-Point GmbH,https://gowago.ch/de/explore/byd/atto-3,https://evlease.net/evs/byd-atto-3,https://evlease.net/countries/ch
+NL,Renault Megane E-Tech,8,EUR,542,571,668,29,5.1,ElektrischeAutoLease.nl,https://www.elektrischeautolease.nl/renault/megane/noir-etoile/202288/,https://evlease.net/evs/renault-megane-etech,https://evlease.net/countries/nl
+NL,Polestar 2,6,EUR,548,576,614,28,4.9,ElektrischeAutoLease.nl,https://www.elektrischeautolease.nl/polestar/2/void/202260/,https://evlease.net/evs/polestar-2,https://evlease.net/countries/nl
+DE,Volkswagen ID. Tiguan,3,EUR,352,369,479,17,4.6,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/volkswagen-id-tiguan/13348813,https://evlease.net/evs/volkswagen-id-tiguan,https://evlease.net/countries/de
+NL,Skoda Enyaq,6,EUR,578,606,670,28,4.6,ElektrischeAutoLease.nl,https://www.elektrischeautolease.nl/skoda/enyaq/brilliant-silver/2022107/,https://evlease.net/evs/skoda-enyaq,https://evlease.net/countries/nl
+DE,Leapmotor C10,3,EUR,307,318,387,11,3.5,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/leapmotor-c10/13437438,https://evlease.net/evs/leapmotor-c10,https://evlease.net/countries/de
+DE,Škoda Peaq,3,EUR,349,361,603,12,3.3,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/skoda-peaq/13345052,https://evlease.net/evs/skoda-peaq,https://evlease.net/countries/de
+CH,MG MG4 Electric,4,CHF,395,408,420,13,3.2,Th. Willy AG Auto-Zentrum - Schlieren,https://gowago.ch/de/explore/mg/mg4,https://evlease.net/evs/mg-mg4-electric,https://evlease.net/countries/ch
+DE,Volkswagen ID.Cross,3,EUR,276,283,328,7,2.5,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/volkswagen-id-cross/13410772,https://evlease.net/evs/volkswagen-id-cross,https://evlease.net/countries/de
+NL,Ford Explorer Electric,4,EUR,630,644,788,14,2.2,ElektrischeAutoLease.nl,https://www.elektrischeautolease.nl/ford/explorer/standard-range-rwd/,https://evlease.net/evs/ford-explorer-ev,https://evlease.net/countries/nl
+CH,BYD Seal,4,CHF,567,579,637,12,2.1,Auto Kunz AG,https://gowago.ch/de/explore/byd/seal,https://evlease.net/evs/byd-seal,https://evlease.net/countries/ch
+CH,BYD Dolphin,4,CHF,322,328,386,6,1.8,Garage Stahel AG,https://gowago.ch/de/explore/byd/dolphin-surf,https://evlease.net/evs/byd-dolphin,https://evlease.net/countries/ch
+CH,Polestar 4,3,CHF,658,661,863,3,0.5,Auto Bonau,https://gowago.ch/de/explore/polestar/polestar-4,https://evlease.net/evs/polestar-4,https://evlease.net/countries/ch
+DE,Volvo EX40,3,EUR,381,383,449,2,0.5,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/volvo-ex40/13376721,https://evlease.net/evs/volvo-ex40,https://evlease.net/countries/de
+DE,BMW iX1,3,EUR,363,363,432,0,0.0,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/bmw-ix1/13305852,https://evlease.net/evs/bmw-ix1,https://evlease.net/countries/de
+DE,BMW iX3,3,EUR,545,545,739,0,0.0,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/bmw-ix3/12996845,https://evlease.net/evs/bmw-ix3,https://evlease.net/countries/de
+DE,Lucid Air,3,EUR,428,428,509,0,0.0,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/lucid-air/13262606,https://evlease.net/evs/lucid-air,https://evlease.net/countries/de
+DE,XPENG G9,3,EUR,455,455,517,0,0.0,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/xpeng-g9/13358549,https://evlease.net/evs/xpeng-g9,https://evlease.net/countries/de
+NL,Kia EV3,3,EUR,554,554,610,0,0.0,ElektrischeAutoLease.nl,https://www.elektrischeautolease.nl/kia/ev3/standard-range/,https://evlease.net/evs/kia-ev3,https://evlease.net/countries/nl
+NL,Kia EV6,3,EUR,550,550,617,0,0.0,ElektrischeAutoLease.nl,https://www.elektrischeautolease.nl/kia/ev6/aurora-black-pearl/202241/,https://evlease.net/evs/kia-ev6,https://evlease.net/countries/nl
+NL,Tesla Model Y,3,EUR,661,661,811,0,0.0,ElektrischeAutoLease.nl,https://www.elektrischeautolease.nl/tesla/model-y/long-range-dual-motor/,https://evlease.net/evs/tesla-model-y,https://evlease.net/countries/nl

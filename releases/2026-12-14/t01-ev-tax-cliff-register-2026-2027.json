@@ -1,0 +1,108 @@
+{
+ "meta": {
+  "id": "t01-ev-tax-cliff-register-2026-2027",
+  "title": "EV tax cliff register 2026 to 2027: US, NL, NO, BE, UK, DE",
+  "description": "Which EV lease and charger tax rules change at the turn of 2026/2027 in six markets, the date that decides which rule applies, and the source each rule is quoted from (read 14 December 2026).",
+  "method": "Each rule read on its source page on 2026-12-14; no figure is estimated.",
+  "rows": 7,
+  "columns": [
+   "market",
+   "rule",
+   "until_2026",
+   "from_2027",
+   "deadline",
+   "source",
+   "source_address",
+   "read_on",
+   "evlease_page"
+  ],
+  "catalog_generated_at": "2026-12-13T06:38:38.331Z",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "publisher": "EVLease.net",
+  "live_pages": [
+   "https://evlease.net/calculators/nl-bijtelling",
+   "https://evlease.net/calculators/uk-bik",
+   "https://evlease.net/countries/no"
+  ]
+ },
+ "rows": [
+  {
+   "market": "US",
+   "rule": "IRS Section 30C home EV charger credit",
+   "until_2026": "30% of a home charger and installation, up to $1,000, eligible census tracts",
+   "from_2027": "No credit: ends for property placed in service after 2026-06-30",
+   "deadline": "2026-06-30 (passed)",
+   "source": "IRS, Alternative Fuel Vehicle Refueling Property Credit: individuals, property placed in service from January 1, 2023, to June 30, 2026",
+   "source_address": "irs.gov/credits-deductions/alternative-fuel-vehicle-refueling-property-credit",
+   "read_on": "2026-12-14",
+   "evlease_page": "https://evlease.net/ev-chargers"
+  },
+  {
+   "market": "US",
+   "rule": "IRC 45W commercial clean vehicle credit (the $7,500 lease pass-through)",
+   "until_2026": "No credit for vehicles acquired after 2025-09-30",
+   "from_2027": "No credit",
+   "deadline": "2025-09-30 (passed)",
+   "source": "IRS, Commercial Clean Vehicle Credit; Public Law 119-21",
+   "source_address": "irs.gov/credits-deductions/commercial-clean-vehicle-credit",
+   "read_on": "2026-12-14",
+   "evlease_page": "https://evlease.net/countries/us"
+  },
+  {
+   "market": "NL",
+   "rule": "Bijtelling on a zero-emission company car (60-month lock from first registration)",
+   "until_2026": "First registered in 2026: 18% on the first EUR 30,000 of catalogue value, 22% above",
+   "from_2027": "First registered in 2027: 20% on the first EUR 30,000, 22% above; from 2028: 22% on the full value",
+   "deadline": "2026-12-31 (registration date)",
+   "source": "ANWB, Bijtelling elektrische auto: 18% in 2026, 20% in 2027, 22% from 2028, capped at EUR 30,000, valid 60 months",
+   "source_address": "anwb.nl/auto/autobelastingen/bijtelling-elektrische-auto",
+   "read_on": "2026-12-14",
+   "evlease_page": "https://evlease.net/calculators/nl-bijtelling"
+  },
+  {
+   "market": "NO",
+   "rule": "VAT (MVA) exemption on new electric cars",
+   "until_2026": "Registered in 2026: 25% VAT only on the price above NOK 300,000",
+   "from_2027": "Registered in 2027: VAT above NOK 150,000; from 2028: full VAT",
+   "deadline": "2026-12-31 (registration date)",
+   "source": "Regjeringen: ESA approved the exemption for 2027 with a NOK 150,000 limit; Storting asked for NOK 0 from 2028-01-01",
+   "source_address": "regjeringen.no/no/aktuelt/esa-har-godkjent-merverdiavgiftsfritaket-for-elbiler-ut-2027/id3192554/",
+   "read_on": "2026-12-14",
+   "evlease_page": "https://evlease.net/countries/no"
+  },
+  {
+   "market": "BE",
+   "rule": "Corporate tax deductibility of a zero-emission company car (rate fixed at the order date)",
+   "until_2026": "Ordered in 2026: 100% deductible",
+   "from_2027": "Ordered in 2027: 95%; 2028: 90%; 2029: 82.5%; 2030: 75%; from 2031: 67.5%",
+   "deadline": "2026-12-31 (order date)",
+   "source": "BNP Paribas Fortis, Tax deductibility of company cars: what's changing in 2027 and beyond",
+   "source_address": "bnpparibasfortis.be/en/public/article/company-car-tax-deductibility-changes",
+   "read_on": "2026-12-14",
+   "evlease_page": "https://evlease.net/countries/be"
+  },
+  {
+   "market": "UK",
+   "rule": "Company car Benefit-in-Kind appropriate percentage, 0 g/km cars",
+   "until_2026": "2026/27 tax year: 4%",
+   "from_2027": "2027/28 tax year (from 2027-04-06): 5%",
+   "deadline": "2027-04-05 (tax year end)",
+   "source": "HMRC Employment Income Manual EIM24705 ready reckoner (2026 to 2027: 4%); Finance Act 2023 s11 (2027 to 2028: 5%)",
+   "source_address": "gov.uk/hmrc-internal-manuals/employment-income-manual/eim24705",
+   "read_on": "2026-12-14",
+   "evlease_page": "https://evlease.net/calculators/uk-bik"
+  },
+  {
+   "market": "DE",
+   "rule": "Private use of an electric company car (geldwerter Vorteil)",
+   "until_2026": "0.25% of gross list price a month for EVs up to EUR 100,000 list price acquired from 2025-07-01 (0.5% above)",
+   "from_2027": "Unchanged: 0.25% applies to EVs acquired until 2030-12-31",
+   "deadline": "2030-12-31 (acquisition date)",
+   "source": "Investitionssofortprogramm (Bundesrat 2025-07-11), as summarised by auto motor und sport and IHK: limit raised from EUR 70,000 to EUR 100,000",
+   "source_address": "auto-motor-und-sport.de/verkehr/wichtige-gesetze-der-e-dienstwagen-darf-jetzt-100-000-euro-kosten/",
+   "read_on": "2026-12-14",
+   "evlease_page": "https://evlease.net/calculators/de-dienstwagen"
+  }
+ ]
+}

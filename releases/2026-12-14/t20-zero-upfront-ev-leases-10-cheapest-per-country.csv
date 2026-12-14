@@ -1,0 +1,31 @@
+country,rank,model,finance_type,monthly,currency,term_months,annual_distance,provider,source,read_on,country_page
+DE,1,Dacia Spring,business-lease,125,EUR,48,10000,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/dacia-spring/13438405,2026-12-10,https://evlease.net/countries/de
+DE,2,MG MG4 Electric,business-lease,142,EUR,48,5000,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/mg-mg4/13317244,2026-12-10,https://evlease.net/countries/de
+DE,3,Hyundai Inster,business-lease,149,EUR,48,5000,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/hyundai-inster/13441906,2026-12-10,https://evlease.net/countries/de
+DE,4,Hyundai IONIQ 5,business-lease,177,EUR,48,5000,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/hyundai-ioniq_5/13334344,2026-12-13,https://evlease.net/countries/de
+DE,5,Fiat Grande Panda Electric,business-lease,192,EUR,36,5000,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/fiat-grande-panda/13342500,2026-12-10,https://evlease.net/countries/de
+DE,6,Hyundai IONIQ 3,business-lease,195,EUR,48,5000,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/hyundai-ioniq-3/13363346,2026-12-10,https://evlease.net/countries/de
+DE,7,Hyundai IONIQ 3,business-lease,197,EUR,48,5000,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/hyundai-ioniq-3/13437556,2026-12-10,https://evlease.net/countries/de
+DE,8,Hyundai IONIQ 5,private-lease,211,EUR,48,5000,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/hyundai-ioniq_5/13334344,2026-12-13,https://evlease.net/countries/de
+DE,9,Nissan Micra Electric,business-lease,213,EUR,60,10000,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/nissan-micra/12818760,2026-12-10,https://evlease.net/countries/de
+DE,10,Hyundai IONIQ 3,business-lease,222,EUR,48,5000,LeasingMarkt.de,https://www.leasingmarkt.de/leasing/pkw/hyundai-ioniq-3/13437602,2026-12-10,https://evlease.net/countries/de
+NL,1,Volkswagen ID.3,business-lease,478,EUR,60,10000,ElektrischeAutoLease.nl,https://www.elektrischeautolease.nl/volkswagen/id3/pure/,2026-12-10,https://evlease.net/countries/nl
+NL,2,Volkswagen ID.3,business-lease,478,EUR,60,10000,ElektrischeAutoLease.nl,https://www.elektrischeautolease.nl/volkswagen/id3/pure/,2026-12-13,https://evlease.net/countries/nl
+NL,3,Volkswagen ID.3,business-lease,531,EUR,60,10000,ElektrischeAutoLease.nl,https://www.elektrischeautolease.nl/volkswagen/id3/pro/,2026-12-10,https://evlease.net/countries/nl
+NL,4,Renault Megane E-Tech,business-lease,542,EUR,60,10000,ElektrischeAutoLease.nl,https://www.elektrischeautolease.nl/renault/megane/noir-etoile/202288/,2026-12-10,https://evlease.net/countries/nl
+NL,5,Renault Megane E-Tech,business-lease,542,EUR,60,10000,ElektrischeAutoLease.nl,https://www.elektrischeautolease.nl/renault/megane/noir-etoile/202288/,2026-12-13,https://evlease.net/countries/nl
+NL,6,Polestar 2,business-lease,548,EUR,60,10000,ElektrischeAutoLease.nl,https://www.elektrischeautolease.nl/polestar/2/void/202260/,2026-12-10,https://evlease.net/countries/nl
+NL,7,Polestar 2,business-lease,548,EUR,60,10000,ElektrischeAutoLease.nl,https://www.elektrischeautolease.nl/polestar/2/void/202260/,2026-12-13,https://evlease.net/countries/nl
+NL,8,Kia EV6,business-lease,550,EUR,60,10000,ElektrischeAutoLease.nl,https://www.elektrischeautolease.nl/kia/ev6/aurora-black-pearl/202241/,2026-12-10,https://evlease.net/countries/nl
+NL,9,Kia EV6,business-lease,550,EUR,60,10000,ElektrischeAutoLease.nl,https://www.elektrischeautolease.nl/kia/ev6/aurora-black-pearl/202241/,2026-12-13,https://evlease.net/countries/nl
+NL,10,Jeep Avenger Electric,business-lease,551,EUR,60,10000,ElektrischeAutoLease.nl,https://www.elektrischeautolease.nl/jeep/avenger-electric/basic/,2026-12-10,https://evlease.net/countries/nl
+US,1,Kia EV3,private-lease,448,USD,36,16093,Kia Finance America (US),https://www.realcartips.com/news/1415-electric-plug-in-hybrid-lease-deals.shtml,2026-12-13,https://evlease.net/countries/us
+US,2,Toyota bZ4X,private-lease,479,USD,39,16093,Toyota Financial Services (US),https://www.realcartips.com/news/1415-electric-plug-in-hybrid-lease-deals.shtml,2026-12-13,https://evlease.net/countries/us
+US,3,Kia EV6,private-lease,481,USD,36,16093,Kia Finance America (US),https://www.realcartips.com/news/1415-electric-plug-in-hybrid-lease-deals.shtml,2026-12-13,https://evlease.net/countries/us
+US,4,Toyota C-HR+,private-lease,488,USD,39,16093,Toyota Financial Services (US),https://www.realcartips.com/news/1415-electric-plug-in-hybrid-lease-deals.shtml,2026-12-13,https://evlease.net/countries/us
+US,5,Ford Mustang Mach-E,private-lease,495,USD,48,16093,Ford Credit (US),https://www.realcartips.com/news/1415-electric-plug-in-hybrid-lease-deals.shtml,2026-12-13,https://evlease.net/countries/us
+US,6,Hyundai IONIQ 5,private-lease,543,USD,24,16093,Hyundai Motor Finance (US),https://www.realcartips.com/news/1415-electric-plug-in-hybrid-lease-deals.shtml,2026-12-13,https://evlease.net/countries/us
+US,7,Kia EV9,private-lease,592,USD,36,16093,Kia Finance America (US),https://www.realcartips.com/news/1415-electric-plug-in-hybrid-lease-deals.shtml,2026-12-13,https://evlease.net/countries/us
+US,8,Tesla Model 3,private-lease,602,USD,36,16093,Tesla Financial Services (US),https://www.realcartips.com/news/1415-electric-plug-in-hybrid-lease-deals.shtml,2026-12-13,https://evlease.net/countries/us
+US,9,Volvo EX30,private-lease,611,USD,36,16093,Volvo Car Financial Services (US),https://www.realcartips.com/news/1415-electric-plug-in-hybrid-lease-deals.shtml,2026-12-13,https://evlease.net/countries/us
+US,10,Hyundai IONIQ 9,private-lease,631,USD,36,16093,Hyundai Motor Finance (US),https://www.realcartips.com/news/1415-electric-plug-in-hybrid-lease-deals.shtml,2026-12-13,https://evlease.net/countries/us

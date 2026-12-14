@@ -9,10 +9,10 @@
       "url": "https://evlease.net/guides/us-section-30c-ev-charger-tax-credit-2026-2027",
       "country": "US",
       "category": "charger",
-      "title": "IRS Section 30C Home EV Charger Tax Credit Guide (2026-2027)",
-      "kicker": "US Federal Tax Credit · IRS Form 8911",
-      "headline_metric": "Federal credit: 30% / $1,000",
-      "secondary_metric": "Location rule: Census tract",
+      "title": "IRS Section 30C Home EV Charger Tax Credit: Ended June 30, 2026 (2026-2027 Guide)",
+      "kicker": "US Federal Tax Credit · Ended June 30, 2026",
+      "headline_metric": "Federal credit: Ended",
+      "secondary_metric": "Jan-Jun 2026 installs: 30% / $1,000",
       "official_sources": "https://www.irs.gov/credits-deductions/alternative-fuel-vehicle-refueling-property-credit | https://experience.arcgis.com/experience/3f67d5e82dc64d1589714d5499196d4f"
     },
     {
@@ -188,7 +188,7 @@
       "title": "Bijtelling Elektrische Auto 2026 vs 2027: Zakelijke Lease Deadline (NL)",
       "kicker": "Nederland · Bijtelling 2026 vs 2027",
       "headline_metric": "2026 bijtelling: 18% / €30k",
-      "secondary_metric": "2027 bijtelling: 22% volledig",
+      "secondary_metric": "2027 bijtelling: 20% / €30k",
       "official_sources": "https://www.belastingdienst.nl/wps/wcm/connect/nl/auto-en-vervoer/content/bijtelling-privegebruik-auto | https://www.rvo.nl/onderwerpen/elektrisch-rijden"
     },
     {
@@ -363,7 +363,7 @@
       "category": "lease",
       "title": "Elbil Leasing Norge 2026 vs 2027: MVA-Grense, Kampanjerente & Effektiv Pris",
       "kicker": "Norge · Elbil-Leasing & MVA",
-      "headline_metric": "MVA-fritak: Inntil 500k kr",
+      "headline_metric": "MVA-fritak 2026: Inntil 300k kr",
       "secondary_metric": "Effektiv pris: Inkl. startleie",
       "official_sources": "https://www.skatteetaten.no/person/avgifter/bil/ | https://elbil.no/"
     },

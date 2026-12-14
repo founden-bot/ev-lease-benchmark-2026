@@ -1,0 +1,144 @@
+{
+ "meta": {
+  "id": "t03-norway-ev-vat-2026-2027-2028-by-price",
+  "title": "Norway EV VAT (MVA) if registered in 2026, 2027 or 2028, by car price",
+  "description": "VAT payable on a new electric car in Norway at prices from NOK 200,000 to 1,000,000 under the 2026 (NOK 300,000), 2027 (NOK 150,000) and 2028 (no exemption) rules.",
+  "method": "25% VAT on the part of the price above each year's limit (Regjeringen, read 2026-12-14). Arithmetic only.",
+  "rows": 17,
+  "columns": [
+   "price_before_vat_nok",
+   "vat_if_registered_2026_nok",
+   "vat_if_registered_2027_nok",
+   "vat_if_registered_2028_nok",
+   "extra_vat_2027_vs_2026_nok"
+  ],
+  "catalog_generated_at": "2026-12-13T06:38:38.331Z",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "publisher": "EVLease.net",
+  "live_pages": [
+   "https://evlease.net/countries/no"
+  ]
+ },
+ "rows": [
+  {
+   "price_before_vat_nok": 200000,
+   "vat_if_registered_2026_nok": 0,
+   "vat_if_registered_2027_nok": 12500,
+   "vat_if_registered_2028_nok": 50000,
+   "extra_vat_2027_vs_2026_nok": 12500
+  },
+  {
+   "price_before_vat_nok": 250000,
+   "vat_if_registered_2026_nok": 0,
+   "vat_if_registered_2027_nok": 25000,
+   "vat_if_registered_2028_nok": 62500,
+   "extra_vat_2027_vs_2026_nok": 25000
+  },
+  {
+   "price_before_vat_nok": 300000,
+   "vat_if_registered_2026_nok": 0,
+   "vat_if_registered_2027_nok": 37500,
+   "vat_if_registered_2028_nok": 75000,
+   "extra_vat_2027_vs_2026_nok": 37500
+  },
+  {
+   "price_before_vat_nok": 350000,
+   "vat_if_registered_2026_nok": 12500,
+   "vat_if_registered_2027_nok": 50000,
+   "vat_if_registered_2028_nok": 87500,
+   "extra_vat_2027_vs_2026_nok": 37500
+  },
+  {
+   "price_before_vat_nok": 400000,
+   "vat_if_registered_2026_nok": 25000,
+   "vat_if_registered_2027_nok": 62500,
+   "vat_if_registered_2028_nok": 100000,
+   "extra_vat_2027_vs_2026_nok": 37500
+  },
+  {
+   "price_before_vat_nok": 450000,
+   "vat_if_registered_2026_nok": 37500,
+   "vat_if_registered_2027_nok": 75000,
+   "vat_if_registered_2028_nok": 112500,
+   "extra_vat_2027_vs_2026_nok": 37500
+  },
+  {
+   "price_before_vat_nok": 500000,
+   "vat_if_registered_2026_nok": 50000,
+   "vat_if_registered_2027_nok": 87500,
+   "vat_if_registered_2028_nok": 125000,
+   "extra_vat_2027_vs_2026_nok": 37500
+  },
+  {
+   "price_before_vat_nok": 550000,
+   "vat_if_registered_2026_nok": 62500,
+   "vat_if_registered_2027_nok": 100000,
+   "vat_if_registered_2028_nok": 137500,
+   "extra_vat_2027_vs_2026_nok": 37500
+  },
+  {
+   "price_before_vat_nok": 600000,
+   "vat_if_registered_2026_nok": 75000,
+   "vat_if_registered_2027_nok": 112500,
+   "vat_if_registered_2028_nok": 150000,
+   "extra_vat_2027_vs_2026_nok": 37500
+  },
+  {
+   "price_before_vat_nok": 650000,
+   "vat_if_registered_2026_nok": 87500,
+   "vat_if_registered_2027_nok": 125000,
+   "vat_if_registered_2028_nok": 162500,
+   "extra_vat_2027_vs_2026_nok": 37500
+  },
+  {
+   "price_before_vat_nok": 700000,
+   "vat_if_registered_2026_nok": 100000,
+   "vat_if_registered_2027_nok": 137500,
+   "vat_if_registered_2028_nok": 175000,
+   "extra_vat_2027_vs_2026_nok": 37500
+  },
+  {
+   "price_before_vat_nok": 750000,
+   "vat_if_registered_2026_nok": 112500,
+   "vat_if_registered_2027_nok": 150000,
+   "vat_if_registered_2028_nok": 187500,
+   "extra_vat_2027_vs_2026_nok": 37500
+  },
+  {
+   "price_before_vat_nok": 800000,
+   "vat_if_registered_2026_nok": 125000,
+   "vat_if_registered_2027_nok": 162500,
+   "vat_if_registered_2028_nok": 200000,
+   "extra_vat_2027_vs_2026_nok": 37500
+  },
+  {
+   "price_before_vat_nok": 850000,
+   "vat_if_registered_2026_nok": 137500,
+   "vat_if_registered_2027_nok": 175000,
+   "vat_if_registered_2028_nok": 212500,
+   "extra_vat_2027_vs_2026_nok": 37500
+  },
+  {
+   "price_before_vat_nok": 900000,
+   "vat_if_registered_2026_nok": 150000,
+   "vat_if_registered_2027_nok": 187500,
+   "vat_if_registered_2028_nok": 225000,
+   "extra_vat_2027_vs_2026_nok": 37500
+  },
+  {
+   "price_before_vat_nok": 950000,
+   "vat_if_registered_2026_nok": 162500,
+   "vat_if_registered_2027_nok": 200000,
+   "vat_if_registered_2028_nok": 237500,
+   "extra_vat_2027_vs_2026_nok": 37500
+  },
+  {
+   "price_before_vat_nok": 1000000,
+   "vat_if_registered_2026_nok": 175000,
+   "vat_if_registered_2027_nok": 212500,
+   "vat_if_registered_2028_nok": 250000,
+   "extra_vat_2027_vs_2026_nok": 37500
+  }
+ ]
+}

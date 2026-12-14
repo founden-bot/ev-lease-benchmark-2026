@@ -1,0 +1,19 @@
+country,wltp_range,offers,currency,median_effective_monthly,lowest_effective_monthly,lowest_model,country_page
+CH,300-449 km,33,CHF,420,291,Jeep Avenger Electric,https://evlease.net/countries/ch
+CH,450-599 km,86,CHF,636,368,Cupra Born,https://evlease.net/countries/ch
+CH,600 km and over,8,CHF,976,499,Hyundai IONIQ 6,https://evlease.net/countries/ch
+CH,under 300 km,11,CHF,330,291,Fiat 500e,https://evlease.net/countries/ch
+DE,300-449 km,59,EUR,285,142,MG MG4 Electric,https://evlease.net/countries/de
+DE,450-599 km,166,EUR,384,177,Hyundai IONIQ 5,https://evlease.net/countries/de
+DE,600 km and over,52,EUR,502,372,Volkswagen ID.7,https://evlease.net/countries/de
+DE,under 300 km,3,EUR,276,125,Dacia Spring,https://evlease.net/countries/de
+NL,300-449 km,2,EUR,551,551,Jeep Avenger Electric,https://evlease.net/countries/nl
+NL,450-599 km,55,EUR,614,478,Volkswagen ID.3,https://evlease.net/countries/nl
+NL,600 km and over,2,EUR,982,982,BMW iX3,https://evlease.net/countries/nl
+UK,300-449 km,8,GBP,368,318,Peugeot E-2008,https://evlease.net/countries/uk
+UK,450-599 km,21,GBP,498,392,Renault Megane E-Tech,https://evlease.net/countries/uk
+UK,600 km and over,2,GBP,634,541,BMW i4,https://evlease.net/countries/uk
+UK,under 300 km,3,GBP,286,201,Dacia Spring,https://evlease.net/countries/uk
+US,300-449 km,3,USD,1438,611,Volvo EX30,https://evlease.net/countries/us
+US,450-599 km,18,USD,616,448,Kia EV3,https://evlease.net/countries/us
+US,600 km and over,2,USD,1282,1040,Lucid Air,https://evlease.net/countries/us

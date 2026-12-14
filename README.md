@@ -1,63 +1,93 @@
-# EV Lease & Company-Car Tax Benchmark Dataset (December 2026)
+# EV lease prices and EV tax-cliff benchmarks (December 2026)
 
-Open machine-readable dataset of **2026/27 electric vehicle lease benchmarks, company-car tax rules, and model specifications** across **14 Western markets** (US, UK, Netherlands, Germany, France, Belgium, Norway, Sweden, Denmark, Spain, Italy, Austria, Switzerland, Ireland).
+Open data from **[EVLease.net](https://evlease.net)**, free under CC BY 4.0. Every lease price here was read on the provider's or marketplace's own page and links to it; every tax rule is quoted from its source with the day it was read.
 
-Maintained by **[EVLease.net](https://evlease.net)**: compare all 1022+ live offers with amortized upfront deposits and interactive local tax calculators at [https://evlease.net](https://evlease.net).
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25200385.svg)](https://doi.org/10.5281/zenodo.25200385)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25129955.svg)](https://doi.org/10.5281/zenodo.25129955)
+Cite as: EVLease.net (2026). *Open EV lease and tax-cliff benchmarks, 14 December 2026* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25200385
 
-Cite as: EVLease.net (2026). *EV Lease and Company-Car Tax Benchmark, December 2026* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25129955
+## Latest release: 14 December 2026 (20 tables)
 
-## What is inside
+In [`releases/2026-12-14`](./releases/2026-12-14/), each table as CSV and JSON, with [`README.md`](./releases/2026-12-14/README.md) on how every figure is made. Lease prices: 534 offers read in Germany (280), Switzerland (138), the Netherlands (59), the United Kingdom (34) and the United States (23). Tax rules: US, NL, NO, BE, UK, DE.
 
-- `countries-ev-tax-2026.csv` / `.json`: Official 2026/27 EV benefit-in-kind and lease tax rules across 14 Western countries (NL 18%/22% bijtelling, UK 4% BiK salary sacrifice, DE 0.25% Dienstwagen up to €100k, US no federal EV credit since 30 Sep 2025, BE 100% deductibility, AT 0% Sachbezug, NO 0% MVA) with official government sources and lowest tracked monthly lease rates.
-- `ev-models-lease-benchmarks-2026.csv` / `.json`: 100 electric vehicles with WLTP range, battery kWh, DC peak charging speed, EU catalogue & UK P11D prices, and lowest tracked effective monthly lease cost.
+| Table | Rows | What it answers |
+|---|---|---|
+| [`t01-ev-tax-cliff-register-2026-2027`](./releases/2026-12-14/t01-ev-tax-cliff-register-2026-2027.csv) | 7 | EV tax cliff register 2026 to 2027: US, NL, NO, BE, UK, DE |
+| [`t02-netherlands-bijtelling-2026-vs-2027-by-ev-model`](./releases/2026-12-14/t02-netherlands-bijtelling-2026-vs-2027-by-ev-model.csv) | 100 | Netherlands EV bijtelling 2026 vs 2027 vs 2028 by model |
+| [`t03-norway-ev-vat-2026-2027-2028-by-price`](./releases/2026-12-14/t03-norway-ev-vat-2026-2027-2028-by-price.csv) | 17 | Norway EV VAT (MVA) if registered in 2026, 2027 or 2028, by car price |
+| [`t04-uk-ev-bik-2026-27-vs-2027-28-by-model`](./releases/2026-12-14/t04-uk-ev-bik-2026-27-vs-2027-28-by-model.csv) | 100 | UK EV company car tax 2026/27 (4%) vs 2027/28 (5%) by model |
+| [`t05-germany-025-percent-dienstwagen-by-ev-model`](./releases/2026-12-14/t05-germany-025-percent-dienstwagen-by-ev-model.csv) | 100 | Germany electric company car: 0.25% rule by model with the lowest Gewerbeleasing |
+| [`t06-belgium-company-ev-deductibility-by-order-year-2026-2031`](./releases/2026-12-14/t06-belgium-company-ev-deductibility-by-order-year-2026-2031.csv) | 6 | Belgium zero-emission company car: deductible share by order year, 2026 to 2031 |
+| [`t07-ev-lease-price-spread-shopping-around-by-model-country`](./releases/2026-12-14/t07-ev-lease-price-spread-shopping-around-by-model-country.csv) | 71 | How much shopping around saves on the same EV lease, by model and country |
+| [`t08-advertised-vs-effective-ev-lease-cost-upfront-gap`](./releases/2026-12-14/t08-advertised-vs-effective-ev-lease-cost-upfront-gap.csv) | 6 | Advertised vs effective EV lease price: what upfront payments add each month |
+| [`t09-cheapest-ev-lease-by-brand-and-country`](./releases/2026-12-14/t09-cheapest-ev-lease-by-brand-and-country.csv) | 99 | Cheapest live EV lease by brand and country |
+| [`t10-ev-lease-cost-per-100km-range-and-per-kwh`](./releases/2026-12-14/t10-ev-lease-cost-per-100km-range-and-per-kwh.csv) | 98 | EV lease value index: monthly cost per 100 km of range and per kWh of battery |
+| [`t11-ev-lease-price-by-term-length-and-country`](./releases/2026-12-14/t11-ev-lease-price-by-term-length-and-country.csv) | 14 | EV lease price by contract length and country |
+| [`t12-ev-lease-price-by-annual-mileage-and-country`](./releases/2026-12-14/t12-ev-lease-price-by-annual-mileage-and-country.csv) | 6 | EV lease price by annual mileage allowance and country |
+| [`t13-ev-lease-price-by-body-style-and-country`](./releases/2026-12-14/t13-ev-lease-price-by-body-style-and-country.csv) | 19 | EV lease price by body style (SUV, hatchback, sedan ...) and country |
+| [`t14-chinese-brand-vs-other-ev-lease-prices-by-country`](./releases/2026-12-14/t14-chinese-brand-vs-other-ev-lease-prices-by-country.csv) | 3 | Chinese-brand EVs (BYD, MG, XPENG ...) vs other EV lease prices by country |
+| [`t15-business-vs-private-ev-lease-by-model-country`](./releases/2026-12-14/t15-business-vs-private-ev-lease-by-model-country.csv) | 32 | Business vs private EV lease: lowest price for the same model and country |
+| [`t16-ev-lease-provider-index`](./releases/2026-12-14/t16-ev-lease-provider-index.csv) | 91 | EV lease and finance provider index: offers, models and prices per provider |
+| [`t17-ev-model-lease-availability-matrix-5-markets`](./releases/2026-12-14/t17-ev-model-lease-availability-matrix-5-markets.csv) | 98 | Where each EV model can be leased: availability and lowest price across 5 markets |
+| [`t18-ev-lease-price-by-range-bracket-and-country`](./releases/2026-12-14/t18-ev-lease-price-by-range-bracket-and-country.csv) | 18 | What extra range costs: EV lease price by WLTP range bracket and country |
+| [`t19-same-ev-model-lease-price-across-markets-usd`](./releases/2026-12-14/t19-same-ev-model-lease-price-across-markets-usd.csv) | 25 | Where the same EV is cheapest to lease: one model across markets in USD |
+| [`t20-zero-upfront-ev-leases-10-cheapest-per-country`](./releases/2026-12-14/t20-zero-upfront-ev-leases-10-cheapest-per-country.csv) | 30 | Ten cheapest zero-upfront EV leases in each of 5 markets |
 
-## Highlights (December 2026)
+## The 2026/2027 tax cliffs in one look
 
-| Country | Key 2026/27 EV Tax Rule | Lowest Tracked Monthly EV Offer | Live Hub |
+| Market | Until the end of 2026 | From 2027 | What decides |
 |---|---|---|---|
-| Netherlands (NL) | 18% bijtelling up to €30k (2026) | Dacia Spring, €223/mo (JustLease) | [Compare NL](https://evlease.net/countries/nl) |
-| United Kingdom (UK) | 4% BiK (2026/27) · Salary Sacrifice | BYD Dolphin, £170/mo (loveelectric) | [Compare UK](https://evlease.net/countries/uk) |
-| Germany (DE) | 0.25% Dienstwagen rule up to €100k | Dacia Spring, €125/mo (LeasingMarkt.de) | [Compare DE](https://evlease.net/countries/de) |
-| France (FR) | 70% AEN abatement · Zero CO2 TVS | Citroen e-C3, €235/mo (Beev) | [Compare FR](https://evlease.net/countries/fr) |
-| Belgium (BE) | 100% corporate deductibility (2026) · 4% VAA | Renault 5 E-Tech, €312/mo (DirectLease) | [Compare BE](https://evlease.net/countries/be) |
-| United States (US) | No federal EV credit since 30 Sep 2025 · EV loan refinance | Chevrolet Equinox EV, $423/mo (Autopay) | [Compare US](https://evlease.net/countries/us) |
-| Norway (NO) | 0% MVA up to NOK 500k | Tesla Model 3, 5,763 NOK/mo (Ayvens (LeasePlan / ALD)) | [Compare NO](https://evlease.net/countries/no) |
-| Sweden (SE) | 50% förmånsvärde reduction (up to 350k SEK) | MG MG4 Electric, 3,062 SEK/mo (Carla) | [Compare SE](https://evlease.net/countries/se) |
-| Denmark (DK) | Reduced BEV registration tax | Tesla Model 3, 3,533 DKK/mo (Ayvens (LeasePlan / ALD)) | [Compare DK](https://evlease.net/countries/dk) |
-| Spain (ES) | 30% IRPF benefit-in-kind reduction | BYD Dolphin, €264/mo (Arval (BNP Paribas)) | [Compare ES](https://evlease.net/countries/es) |
-| Italy (IT) | 10% EV fringe benefit (vs 50% ICE) | Citroen e-C3, €235/mo (Leasys (Stellantis / Crédit Agricole)) | [Compare IT](https://evlease.net/countries/it) |
-| Austria (AT) | 0% Sachbezug · Full VAT deduction ≤ €40k | Skoda Elroq, €381/mo (Porsche Bank Austria) | [Compare AT](https://evlease.net/countries/at) |
-| Switzerland (CH) | Cantonal EV tax discounts · 0.9%/mo private share | Jeep Avenger Electric, CHF 291/mo (Gowago.ch) | [Compare CH](https://evlease.net/countries/ch) |
-| Ireland (IE) | BIK OMV relief + 0%–22.5% banded rate | Renault 5 E-Tech, €295/mo (Ayvens (LeasePlan / ALD)) | [Compare IE](https://evlease.net/countries/ie) |
+| US | Section 30C home charger credit ended for property placed in service after 30 June 2026; 45W lease pass-through ended for vehicles acquired after 30 September 2025 | No federal EV or home-charger credit | Placed-in-service date |
+| Netherlands | 18% bijtelling on the first EUR 30,000 (22% above) | 20% on the first EUR 30,000 (22% above); 22% on everything from 2028 | First registration date, fixed for 60 months |
+| Norway | VAT only on the price above NOK 300,000 | VAT above NOK 150,000; full VAT from 2028 | Registration date |
+| Belgium | 100% deductible (zero-emission company car) | 95% (2027), 90% (2028), 82.5% (2029), 75% (2030), 67.5% (2031) | Order date |
+| United Kingdom | 4% BiK in 2026/27 | 5% in 2027/28 (from 6 April 2027) | Tax year |
+| Germany | 0.25% of list price for EVs up to EUR 100,000 | Unchanged for EVs acquired until 31 December 2030 | Acquisition date |
 
-## Live Tools & Guides
+Sources and read days are in [`t01-ev-tax-cliff-register-2026-2027`](./releases/2026-12-14/t01-ev-tax-cliff-register-2026-2027.csv).
 
-- [Business EV Lease Comparison](https://evlease.net/business-lease)
-- [UK 4% BiK Salary Sacrifice Comparison](https://evlease.net/salary-sacrifice)
-- [Private EV Lease Comparison](https://evlease.net/private-lease)
-- [US & UK EV Auto Loans & Refinancing](https://evlease.net/ev-loans)
-- [Home EV Chargers & NACS Adapters](https://evlease.net/ev-chargers)
-- [Machine-Readable Catalog (llms.txt)](https://evlease.net/llms.txt)
+## Other files
+
+- `countries-ev-tax-2026.csv` / `.json`: the company-car and lease tax rules of 14 European and North American markets, each with its official source, and the lowest lease price read per market (blank where none has been read yet).
+- `ev-models-lease-benchmarks-2026.csv` / `.json`: 100 electric cars with range, battery, charging speed, EU list price and UK P11D, and the lowest lease price read for each.
+- [`2027-ev-tax-cliff-and-home-charger-rebates.md`](./2027-ev-tax-cliff-and-home-charger-rebates.md) and `datasets/ev-2027-tax-cliff-and-charger-rebates-guides.*`: 38 localized tax-cliff and home-charger rebate guides with their official sources.
+- [`december-2026-ev-lease-clearance-and-chargers.md`](./december-2026-ev-lease-clearance-and-chargers.md) and `datasets/december-2026-home-ev-chargers-us-uk-eu-ch.*`: December shortlists and home charger prices.
+
+## Correction, 14 December 2026
+
+EVLease.net's catalog also held offers no provider published: monthly prices generated from a car's list price times a fixed factor, shown under real lessors' names, and car-rental rows whose only source was a homepage. Datasets published here on 12 and 13 December 2026 that contained such rows, or figures computed from them, are withdrawn and removed from this repository (their earlier versions stay in its history; their Zenodo and Internet Archive records carry the same notice):
+
+- `france-belgium-corporate-ev-lease-index-dec-2026`
+- `germany-025-dienstwagen-gewerbeleasing-dec-2026`
+- `hyundai-kia-egmp-ev-lease-clearance-dec-2026`
+- `luxury-ev-suv-lease-benchmark-dec-2026`
+- `netherlands-18-percent-bijtelling-zakelijke-lease-dec-2026`
+- `nordic-no-se-dk-winter-ev-lease-index-dec-2026`
+- `switzerland-austria-dach-ev-lease-index-dec-2026`
+- `tesla-model-y-model-3-global-lease-index-dec-2026`
+- `uk-4-percent-bik-executive-ev-fleet-dec-2026`
+- `uk-business-private-ev-lease-zero-deposit-dec-2026`
+- `uk-ev-salary-sacrifice-4-bik-dec-2026`
+- `uk-octopus-ev-sub-350-pch-clearance-dec-2026`
+- `us-ev-lease-effective-monthly-cost-dec-2026`
+- `us-oem-december-lease-cash-clearance-2026`
+- `us-post-45w-tax-credit-passthrough-30c-dec-2026`
+- `us-section-179-heavy-ev-suv-truck-dec-2026`
+- `us-uk-ev-auto-refi-lease-buyout-apr-index-dec-2026`
+- `us-uk-top30-ev-models-year-end-clearance-dec-2026`
+- `us-zero-down-ev-deals-refinance-dec-2026`
+- `western-14-country-ev-lease-tax-index-dec-2026`
+
+The release of 14 December 2026 leaves every such row out. `countries-ev-tax-2026` and `ev-models-lease-benchmarks-2026` were rebuilt the same day from read prices only, and the Dutch, Norwegian and US Section 30C rules above were corrected.
+
+## Live comparison
+
+- [EV lease deals by country and model](https://evlease.net)
+- [Business EV leases](https://evlease.net/business-lease)
+- [Calculators: NL bijtelling, UK BiK, German Dienstwagen, Belgian VAA](https://evlease.net/calculators)
+- [Home EV chargers](https://evlease.net/ev-chargers)
+- [Tax-cliff guides](https://evlease.net/guides)
 
 ## License
 
-Data published under CC BY 4.0 with attribution to [EVLease.net](https://evlease.net).
-## December 15-31, 2026 Year-End EV Lease Clearance, Comparisons & Home EV Chargers
-
-Updated **2026-12-14** with 44 new comparison, shortlist, and home EV charger benchmark pages across the US, UK, Germany, Netherlands, Belgium, Switzerland, France, Spain, and Italy:
-
-- Full structured Markdown index (14 regional/tax shortlists, 12 head-to-head EV comparisons, 10 home Level 2 / Type 2 EV charger guides): [`december-2026-ev-lease-clearance-and-chargers.md`](./december-2026-ev-lease-clearance-and-chargers.md)
-- Verified Home Level 2 & Type 2 EV Chargers dataset (72 verified hardware entries across US, UK, DE, NL, BE, FR, ES, IT, CH): [`datasets/december-2026-home-ev-chargers-us-uk-eu-ch.csv`](./datasets/december-2026-home-ev-chargers-us-uk-eu-ch.csv) · [JSON](./datasets/december-2026-home-ev-chargers-us-uk-eu-ch.json)
-- Live comparison hubs on EVLease.net:
-  - Year-End EV Lease Shortlists (US $0-down & Section 179, UK 4% BiK, DE 0.25% Dienstwagen, NL Dec 31 Bijtelling lock, BE 100% Dec 31 cutoff, CH CHF 450): https://evlease.net/deals
-  - Head-to-Head EV Lease Comparisons (Model Y vs IONIQ 5, Model 3 vs BYD Seal, Volvo EX40 vs BMW iX1, Kia EV9 vs Rivian R1S, VW ID.4 vs Skoda Enyaq & more): https://evlease.net/compare
-  - Home Level 2 & Type 2 EV Chargers (Lectron, Autel Energy, EVIQO, EVDANCE, VEVOR, Mustart Power, A2Z EV, Juice Technology, EcoFlow, Wallbox, myenergi, Silla): https://evlease.net/ev-chargers
-
-## 2026-2027 Localized EV Tax-Cliff & Home Charger Rebate Guides (38 Reports)
-
-- Full index table: [`2027-ev-tax-cliff-and-home-charger-rebates.md`](./2027-ev-tax-cliff-and-home-charger-rebates.md)
-- Machine-readable datasets: [`datasets/ev-2027-tax-cliff-and-charger-rebates-guides.csv`](./datasets/ev-2027-tax-cliff-and-charger-rebates-guides.csv) | [`datasets/ev-2027-tax-cliff-and-charger-rebates-guides.json`](./datasets/ev-2027-tax-cliff-and-charger-rebates-guides.json)
-- Interactive hub on EVLease.net: [https://evlease.net/guides](https://evlease.net/guides)
-- Covers US IRS Section 30C + 9 state utility EV charger rebate guides, UK 4% BiK salary-sacrifice matchups, Netherlands 2026 (18%) vs 2027 (22%) bijtelling & 3x25A laadpalen, Germany 0.25% Dienstwagen & §14a EnWG wallboxes, Switzerland Juice Booster & Tiefgarage charging, and localized France, Norway, Spain, and Italy EV lease & charger guides.
+CC BY 4.0, with attribution to [EVLease.net](https://evlease.net).

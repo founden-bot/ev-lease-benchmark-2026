@@ -1,0 +1,316 @@
+{
+ "meta": {
+  "id": "t15-business-vs-private-ev-lease-by-model-country",
+  "title": "Business vs private EV lease: lowest price for the same model and country",
+  "description": "For each model offered both as a business and a private lease in the same market: the lowest effective monthly price of each and the difference.",
+  "method": "Business lease prices are often stated before VAT on provider pages; compare like for like.",
+  "rows": 32,
+  "columns": [
+   "country",
+   "model",
+   "lowest_business_lease",
+   "lowest_private_lease",
+   "difference",
+   "note",
+   "model_page"
+  ],
+  "catalog_generated_at": "2026-12-13T06:38:38.331Z",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "publisher": "EVLease.net",
+  "live_pages": [
+   "https://evlease.net/business-lease",
+   "https://evlease.net/private-lease"
+  ]
+ },
+ "rows": [
+  {
+   "country": "DE",
+   "model": "Alfa Romeo Junior Elettrica",
+   "lowest_business_lease": 313,
+   "lowest_private_lease": 373,
+   "difference": 60,
+   "note": "business prices are often quoted before VAT",
+   "model_page": "https://evlease.net/evs/alfa-romeo-junior-elettrica"
+  },
+  {
+   "country": "DE",
+   "model": "Alpine A290",
+   "lowest_business_lease": 273,
+   "lowest_private_lease": 325,
+   "difference": 52,
+   "note": "business prices are often quoted before VAT",
+   "model_page": "https://evlease.net/evs/alpine-a290"
+  },
+  {
+   "country": "DE",
+   "model": "Audi e-tron",
+   "lowest_business_lease": 576,
+   "lowest_private_lease": 685,
+   "difference": 109,
+   "note": "business prices are often quoted before VAT",
+   "model_page": "https://evlease.net/evs/audi-e-tron"
+  },
+  {
+   "country": "DE",
+   "model": "Audi Q4 e-tron",
+   "lowest_business_lease": 361,
+   "lowest_private_lease": 444,
+   "difference": 83,
+   "note": "business prices are often quoted before VAT",
+   "model_page": "https://evlease.net/evs/audi-q4-etron"
+  },
+  {
+   "country": "DE",
+   "model": "BMW iX1",
+   "lowest_business_lease": 363,
+   "lowest_private_lease": 432,
+   "difference": 69,
+   "note": "business prices are often quoted before VAT",
+   "model_page": "https://evlease.net/evs/bmw-ix1"
+  },
+  {
+   "country": "DE",
+   "model": "Cupra Raval",
+   "lowest_business_lease": 251,
+   "lowest_private_lease": 309,
+   "difference": 58,
+   "note": "business prices are often quoted before VAT",
+   "model_page": "https://evlease.net/evs/cupra-raval"
+  },
+  {
+   "country": "DE",
+   "model": "Cupra Tavascan",
+   "lowest_business_lease": 223,
+   "lowest_private_lease": 290,
+   "difference": 67,
+   "note": "business prices are often quoted before VAT",
+   "model_page": "https://evlease.net/evs/cupra-tavascan"
+  },
+  {
+   "country": "DE",
+   "model": "Fiat 500e",
+   "lowest_business_lease": 276,
+   "lowest_private_lease": 329,
+   "difference": 53,
+   "note": "business prices are often quoted before VAT",
+   "model_page": "https://evlease.net/evs/fiat-500e"
+  },
+  {
+   "country": "DE",
+   "model": "Fiat 600e",
+   "lowest_business_lease": 267,
+   "lowest_private_lease": 318,
+   "difference": 51,
+   "note": "business prices are often quoted before VAT",
+   "model_page": "https://evlease.net/evs/fiat-600e"
+  },
+  {
+   "country": "DE",
+   "model": "Fiat Grande Panda Electric",
+   "lowest_business_lease": 192,
+   "lowest_private_lease": 228,
+   "difference": 36,
+   "note": "business prices are often quoted before VAT",
+   "model_page": "https://evlease.net/evs/fiat-grande-panda"
+  },
+  {
+   "country": "DE",
+   "model": "Hyundai IONIQ 3",
+   "lowest_business_lease": 195,
+   "lowest_private_lease": 264,
+   "difference": 69,
+   "note": "business prices are often quoted before VAT",
+   "model_page": "https://evlease.net/evs/hyundai-ioniq-3"
+  },
+  {
+   "country": "DE",
+   "model": "Hyundai IONIQ 5",
+   "lowest_business_lease": 177,
+   "lowest_private_lease": 211,
+   "difference": 34,
+   "note": "business prices are often quoted before VAT",
+   "model_page": "https://evlease.net/evs/hyundai-ioniq-5"
+  },
+  {
+   "country": "DE",
+   "model": "Hyundai IONIQ 6",
+   "lowest_business_lease": 449,
+   "lowest_private_lease": 689,
+   "difference": 240,
+   "note": "business prices are often quoted before VAT",
+   "model_page": "https://evlease.net/evs/hyundai-ioniq-6"
+  },
+  {
+   "country": "DE",
+   "model": "Kia EV2",
+   "lowest_business_lease": 265,
+   "lowest_private_lease": 315,
+   "difference": 50,
+   "note": "business prices are often quoted before VAT",
+   "model_page": "https://evlease.net/evs/kia-ev2"
+  },
+  {
+   "country": "DE",
+   "model": "Kia EV3",
+   "lowest_business_lease": 303,
+   "lowest_private_lease": 360,
+   "difference": 57,
+   "note": "business prices are often quoted before VAT",
+   "model_page": "https://evlease.net/evs/kia-ev3"
+  },
+  {
+   "country": "DE",
+   "model": "Kia EV4",
+   "lowest_business_lease": 261,
+   "lowest_private_lease": 311,
+   "difference": 50,
+   "note": "business prices are often quoted before VAT",
+   "model_page": "https://evlease.net/evs/kia-ev4"
+  },
+  {
+   "country": "DE",
+   "model": "Kia EV5",
+   "lowest_business_lease": 381,
+   "lowest_private_lease": 454,
+   "difference": 73,
+   "note": "business prices are often quoted before VAT",
+   "model_page": "https://evlease.net/evs/kia-ev5"
+  },
+  {
+   "country": "DE",
+   "model": "Kia PV5",
+   "lowest_business_lease": 285,
+   "lowest_private_lease": 479,
+   "difference": 194,
+   "note": "business prices are often quoted before VAT",
+   "model_page": "https://evlease.net/evs/kia-pv5"
+  },
+  {
+   "country": "DE",
+   "model": "Lucid Air",
+   "lowest_business_lease": 428,
+   "lowest_private_lease": 509,
+   "difference": 81,
+   "note": "business prices are often quoted before VAT",
+   "model_page": "https://evlease.net/evs/lucid-air"
+  },
+  {
+   "country": "DE",
+   "model": "Mazda 6e",
+   "lowest_business_lease": 307,
+   "lowest_private_lease": 365,
+   "difference": 58,
+   "note": "business prices are often quoted before VAT",
+   "model_page": "https://evlease.net/evs/mazda-6e"
+  },
+  {
+   "country": "DE",
+   "model": "MG MG4 Electric",
+   "lowest_business_lease": 142,
+   "lowest_private_lease": 335,
+   "difference": 193,
+   "note": "business prices are often quoted before VAT",
+   "model_page": "https://evlease.net/evs/mg-mg4-electric"
+  },
+  {
+   "country": "DE",
+   "model": "Opel Corsa Electric",
+   "lowest_business_lease": 307,
+   "lowest_private_lease": 366,
+   "difference": 59,
+   "note": "business prices are often quoted before VAT",
+   "model_page": "https://evlease.net/evs/opel-corsa-electric"
+  },
+  {
+   "country": "DE",
+   "model": "Peugeot E-2008",
+   "lowest_business_lease": 251,
+   "lowest_private_lease": 299,
+   "difference": 48,
+   "note": "business prices are often quoted before VAT",
+   "model_page": "https://evlease.net/evs/peugeot-e-2008"
+  },
+  {
+   "country": "DE",
+   "model": "Peugeot E-208",
+   "lowest_business_lease": 234,
+   "lowest_private_lease": 278,
+   "difference": 44,
+   "note": "business prices are often quoted before VAT",
+   "model_page": "https://evlease.net/evs/peugeot-e-208"
+  },
+  {
+   "country": "DE",
+   "model": "Polestar 4",
+   "lowest_business_lease": 385,
+   "lowest_private_lease": 511,
+   "difference": 126,
+   "note": "business prices are often quoted before VAT",
+   "model_page": "https://evlease.net/evs/polestar-4"
+  },
+  {
+   "country": "DE",
+   "model": "Porsche Taycan",
+   "lowest_business_lease": 755,
+   "lowest_private_lease": 899,
+   "difference": 144,
+   "note": "business prices are often quoted before VAT",
+   "model_page": "https://evlease.net/evs/porsche-taycan"
+  },
+  {
+   "country": "DE",
+   "model": "Toyota C-HR+",
+   "lowest_business_lease": 267,
+   "lowest_private_lease": 318,
+   "difference": 51,
+   "note": "business prices are often quoted before VAT",
+   "model_page": "https://evlease.net/evs/toyota-c-hr"
+  },
+  {
+   "country": "DE",
+   "model": "Volkswagen ID. Buzz",
+   "lowest_business_lease": 359,
+   "lowest_private_lease": 670,
+   "difference": 311,
+   "note": "business prices are often quoted before VAT",
+   "model_page": "https://evlease.net/evs/volkswagen-id-buzz"
+  },
+  {
+   "country": "DE",
+   "model": "Volkswagen ID.Cross",
+   "lowest_business_lease": 276,
+   "lowest_private_lease": 328,
+   "difference": 52,
+   "note": "business prices are often quoted before VAT",
+   "model_page": "https://evlease.net/evs/volkswagen-id-cross"
+  },
+  {
+   "country": "DE",
+   "model": "Volkswagen ID.3",
+   "lowest_business_lease": 226,
+   "lowest_private_lease": 549,
+   "difference": 323,
+   "note": "business prices are often quoted before VAT",
+   "model_page": "https://evlease.net/evs/volkswagen-id3"
+  },
+  {
+   "country": "DE",
+   "model": "Volkswagen ID.4",
+   "lowest_business_lease": 234,
+   "lowest_private_lease": 563,
+   "difference": 329,
+   "note": "business prices are often quoted before VAT",
+   "model_page": "https://evlease.net/evs/volkswagen-id4"
+  },
+  {
+   "country": "DE",
+   "model": "XPENG G6",
+   "lowest_business_lease": 315,
+   "lowest_private_lease": 375,
+   "difference": 60,
+   "note": "business prices are often quoted before VAT",
+   "model_page": "https://evlease.net/evs/xpeng-g6"
+  }
+ ]
+}
