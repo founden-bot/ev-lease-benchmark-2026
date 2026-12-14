@@ -1,4 +1,2 @@
-country,chinese_brand_offers,chinese_brand_median,other_offers,other_median,currency,cheapest_chinese_brand_model,cheapest_chinese_brand_monthly,country_page
-CH,38,538,100,562,CHF,BYD Dolphin,322,https://evlease.net/countries/ch
-DE,19,318,261,385,EUR,MG MG4 Electric,142,https://evlease.net/countries/de
-UK,6,454,28,471,GBP,BYD Dolphin,286,https://evlease.net/countries/uk
+status,correction,corrected_tables
+superseded,The original five-market tables mixed earlier observations with newer ones. Some missing initial payments were treated as zero and some first rentals were counted twice. The revised data leaves incomplete payment schedules blank.,https://github.com/founden-bot/ev-lease-benchmark-2026/tree/main/releases/2026-12-14-v2/

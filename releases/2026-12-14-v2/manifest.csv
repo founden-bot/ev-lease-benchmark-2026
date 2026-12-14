@@ -1,0 +1,26 @@
+file,question,rows,basis,comparison
+01-disclosure.csv,Which markets disclose enough information for a payment comparison?,16,observations.csv,https://evlease.net/business-lease https://evlease.net/private-lease https://evlease.net/salary-sacrifice
+02-advertised.csv,How do advertised amounts vary on each pricing basis?,18,observations.csv,https://evlease.net/business-lease https://evlease.net/private-lease https://evlease.net/salary-sacrifice
+03-initial-cash.csv,How much cash is quoted up front by contract length?,12,observations.csv,https://evlease.net/private-lease
+04-payment-gap.csv,How much does allocating the initial amount change each monthly figure?,187,observations.csv,https://evlease.net/private-lease
+05-term.csv,What monthly payments are observable at each term?,12,observations.csv,https://evlease.net/private-lease
+06-distance.csv,What annual allowances accompany each payment band?,9,observations.csv,https://evlease.net/private-lease
+07-committed-payments.csv,What is the full stream of quoted payments for each model and term?,103,observations.csv,https://evlease.net/private-lease
+08-matched-spread.csv,"How wide is the spread within model, term and mileage?",29,observations.csv,https://evlease.net/private-lease
+09-ranking.csv,Which deals move when upfront costs enter the monthly comparison?,182,observations.csv,https://evlease.net/private-lease
+10-allowance-cost.csv,"How much is paid per 1,000 km of annual allowance?",187,observations.csv,https://evlease.net/private-lease
+11-provider-coverage.csv,"How many models does each source cover, and where are upfront costs missing?",85,observations.csv,https://evlease.net/business-lease https://evlease.net/private-lease https://evlease.net/salary-sacrifice
+12-product-availability.csv,Where does the same model appear across markets and contract types?,223,observations.csv,https://evlease.net/business-lease https://evlease.net/private-lease https://evlease.net/salary-sacrifice
+13-uk-initial-rent.csv,What does the UK initial rental replace?,21,observations.csv,https://evlease.net/private-lease
+14-us-drive-off.csv,Which US amounts are standardized and which disclose an initial payment?,23,observations.csv,https://evlease.net/private-lease
+15-de-prices.csv,What do private and business advertisers quote for each model in Germany?,107,observations.csv,https://evlease.net/business-lease https://evlease.net/private-lease
+16-expiring.csv,Which offers carry a dated expiry at the snapshot?,11,observations.csv,https://evlease.net/business-lease https://evlease.net/private-lease
+17-charger-prices.csv,What is advertised for home charging hardware before installation checks?,6,observations.csv,https://evlease.net/ev-chargers
+18-nl-bijtelling.csv,How does first admission year change a Dutch BEV taxable addition?,35,illustration from cited policy,https://evlease.net/business-lease
+19-uk-bik.csv,What does a one-point rate change add to the UK taxable company-car benefit?,35,illustration from cited policy,https://evlease.net/salary-sacrifice
+20-be-deductibility.csv,What share of qualifying Belgian business EV costs remains deductible by acquisition year?,6,illustration from cited policy,https://evlease.net/business-lease
+21-no-vat-proposal.csv,How would the proposed Norwegian exemption threshold affect a battery car purchase?,31,illustration from cited policy,https://evlease.net/private-lease
+22-de-private-use.csv,Where does the German private-use valuation change for newly acquired pure electric company cars?,25,illustration from cited policy,https://evlease.net/business-lease
+23-home-incentives.csv,Where is a home charging incentive available and which costs count?,7,"program rules, conditions and limits",https://evlease.net/ev-chargers
+24-rebate-ceilings.csv,How much of a sample invoice could a program cover in isolation?,52,"hypothetical invoices under table 23, zero other aid",https://evlease.net/ev-chargers
+25-lease-bundles.csv,How does equipment bundled into a lease affect eligibility?,4,source-specific checks,https://evlease.net/ev-chargers

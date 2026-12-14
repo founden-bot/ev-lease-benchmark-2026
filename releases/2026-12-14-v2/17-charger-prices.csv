@@ -1,0 +1,7 @@
+listing,market,model,variant,provider,currency,pricing,advertised,source,read_at,comparison
+chg-it-silla-homer,IT,Silla Homer,,Silla Industries,EUR,IVA compresa,399,https://silla.industries/shop/,2026-12-14T19:13:16.668Z,https://evlease.net/ev-chargers
+chg-it-silla-prism-v2g,IT,Silla Prism V2G bidirezionale,,Silla Industries,EUR,From,990,https://silla.industries/shop/,2026-12-14T19:13:16.668Z,https://evlease.net/ev-chargers
+chg-nl-myenergi-zappi,NL,zappi laadpaal op zonne-energie,,myenergi zappi,EUR,From,999,https://www.myenergi.com/nl/product/zappi-laadpaal/,2026-12-14T19:13:12.755Z,https://evlease.net/ev-chargers
+chg-uk-myenergi-zappi,UK,zappi EV Charger,,myenergi zappi,GBP,From,779,https://www.myenergi.com/product/zappi-ev-charger/,2026-12-14T19:13:13.780Z,https://evlease.net/ev-chargers
+chg-us-evdance-flux-pro-40a,US,EVDANCE Level 2 EV Charger NEMA 14-50 NACS Wall-mounted Plug In - 40A | ETL Certification,,EVDANCE,USD,One-time,339.95,https://www.evdances.com/products/evdance-flux-pro-home-level-2-nacs-tesla-ev-charging-station-wifi-enabled-etl-certified,2026-12-14T19:13:11.713Z,https://evlease.net/ev-chargers
+chg-us-wenstorm-32a,US,WenStorm Level 2 Portable EV Charger 32A NEMA 14-50 with 25FT Cable,,WenStorm,USD,From,219.99,https://www.wenstormcharge.com/products/level-2-portable-ev-charger-32a-nema-14-50-j1772-nacs,2026-12-14T19:13:10.409Z,https://evlease.net/ev-chargers

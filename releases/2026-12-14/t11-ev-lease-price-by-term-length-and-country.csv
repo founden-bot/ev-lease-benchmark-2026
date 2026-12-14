@@ -1,15 +1,2 @@
-country,term_months,offers,currency,median_effective_monthly,lowest_effective_monthly,country_page
-CH,25-36,12,CHF,607,365,https://evlease.net/countries/ch
-CH,37-48,9,CHF,524,369,https://evlease.net/countries/ch
-CH,49+,110,CHF,548,291,https://evlease.net/countries/ch
-CH,up to 24,7,CHF,689,408,https://evlease.net/countries/ch
-DE,25-36,42,EUR,454,192,https://evlease.net/countries/de
-DE,37-48,183,EUR,384,125,https://evlease.net/countries/de
-DE,49+,41,EUR,316,213,https://evlease.net/countries/de
-DE,up to 24,14,EUR,494,234,https://evlease.net/countries/de
-NL,49+,59,EUR,614,478,https://evlease.net/countries/nl
-UK,25-36,11,GBP,508,400,https://evlease.net/countries/uk
-UK,37-48,23,GBP,466,201,https://evlease.net/countries/uk
-US,25-36,16,USD,668,448,https://evlease.net/countries/us
-US,37-48,5,USD,495,479,https://evlease.net/countries/us
-US,up to 24,2,USD,696,543,https://evlease.net/countries/us
+status,correction,corrected_tables
+superseded,The original five-market tables mixed earlier observations with newer ones. Some missing initial payments were treated as zero and some first rentals were counted twice. The revised data leaves incomplete payment schedules blank.,https://github.com/founden-bot/ev-lease-benchmark-2026/tree/main/releases/2026-12-14-v2/

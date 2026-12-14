@@ -1,7 +1,2 @@
-country,finance_type,offers,offers_with_upfront_payment,share_with_upfront_pct,median_upfront_local,median_hidden_monthly_cost_local,currency,country_page
-CH,private-lease,138,138,100.0,5512,102,CHF,https://evlease.net/countries/ch
-DE,business-lease,236,0,0.0,0,0,EUR,https://evlease.net/countries/de
-DE,private-lease,44,0,0.0,0,0,EUR,https://evlease.net/countries/de
-NL,business-lease,59,0,0.0,0,0,EUR,https://evlease.net/countries/nl
-UK,private-lease,34,34,100.0,1317,29,GBP,https://evlease.net/countries/uk
-US,private-lease,23,1,4.3,4054,113,USD,https://evlease.net/countries/us
+status,correction,corrected_tables
+superseded,The original five-market tables mixed earlier observations with newer ones. Some missing initial payments were treated as zero and some first rentals were counted twice. The revised data leaves incomplete payment schedules blank.,https://github.com/founden-bot/ev-lease-benchmark-2026/tree/main/releases/2026-12-14-v2/

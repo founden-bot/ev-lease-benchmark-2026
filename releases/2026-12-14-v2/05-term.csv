@@ -1,0 +1,13 @@
+market,product,currency,pricing,upfront_basis,months,listings,models,measure,minimum,median,maximum,example_low,example_high,comparison
+CH,private-lease,CHF,CHF lease,additional,24,8,6,effective_monthly,407.54,741.09,1399.04,gowago-ch-3300A6D3,gowago-ch-ZFKDPPPHV0D7,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,36,11,9,effective_monthly,377.58,574.19,945.5,gowago-ch-CHN90T68JA0R,gowago-ch-XSGDPBYTXHCT,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,48,9,6,effective_monthly,369.27,537.02,935.15,gowago-ch-JJX16W5TDVE2,gowago-ch-VV7GBJS8S2BS,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,60,108,42,effective_monthly,212.85,587.00,1325.62,gowago-ch-XP9WE2BH6N3Q,gowago-ch-BD1F42C5,https://evlease.net/private-lease
+DK,private-lease,DKK,Private lease,additional,36,22,11,effective_monthly,3638.89,4900.00,8866.67,live-dk-51218,live-dk-51449,https://evlease.net/private-lease
+ES,private-lease,EUR,IVA incluido,additional,60,1,1,effective_monthly,449,449.00,449,live-es-rentingfinders-ev3-earth,live-es-rentingfinders-ev3-earth,https://evlease.net/private-lease
+FR,private-lease,EUR,Requires CEE grant,first_included,37,1,1,effective_monthly,238.38,238.38,238.38,live-fr-renault-5-evolution,live-fr-renault-5-evolution,https://evlease.net/private-lease
+IT,private-lease,EUR,IVA inclusa,additional,36,1,1,effective_monthly,491.92,491.92,491.92,live-it-leasys-c3,live-it-leasys-c3,https://evlease.net/private-lease
+NO,private-lease,NOK,Private lease,additional,36,4,4,effective_monthly,7200.89,11673.96,13038.53,live-no-bilia-ix1,live-no-bilia-ix3,https://evlease.net/private-lease
+UK,private-lease,GBP,incl. VAT,first_included,36,12,12,effective_monthly,389.5,495.06,896.17,live-octo-pch-renault-megane-etech,live-octo-pch-porsche-taycan,https://evlease.net/private-lease
+UK,private-lease,GBP,incl. VAT,first_included,48,9,9,effective_monthly,238.54,457.29,488.54,live-octo-pch-dacia-spring,live-octo-pch-xpeng-g6,https://evlease.net/private-lease
+US,private-lease,USD,Pre-tax,first_included,36,1,1,effective_monthly,588,588.00,588,live-lh-473080,live-lh-473080,https://evlease.net/private-lease

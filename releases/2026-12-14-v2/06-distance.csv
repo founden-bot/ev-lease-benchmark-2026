@@ -1,0 +1,10 @@
+market,product,currency,pricing,upfront_basis,km_per_year,listings,models,measure,minimum,median,maximum,example_low,example_high,comparison
+CH,private-lease,CHF,CHF lease,additional,10000,136,45,effective_monthly,212.85,585.25,1399.04,gowago-ch-XP9WE2BH6N3Q,gowago-ch-ZFKDPPPHV0D7,https://evlease.net/private-lease
+DK,private-lease,DKK,Private lease,additional,15000,22,11,effective_monthly,3638.89,4900.00,8866.67,live-dk-51218,live-dk-51449,https://evlease.net/private-lease
+ES,private-lease,EUR,IVA incluido,additional,10000,1,1,effective_monthly,449,449.00,449,live-es-rentingfinders-ev3-earth,live-es-rentingfinders-ev3-earth,https://evlease.net/private-lease
+FR,private-lease,EUR,Requires CEE grant,first_included,9730,1,1,effective_monthly,238.38,238.38,238.38,live-fr-renault-5-evolution,live-fr-renault-5-evolution,https://evlease.net/private-lease
+IT,private-lease,EUR,IVA inclusa,additional,10000,1,1,effective_monthly,491.92,491.92,491.92,live-it-leasys-c3,live-it-leasys-c3,https://evlease.net/private-lease
+NO,private-lease,NOK,Private lease,additional,10000,1,1,effective_monthly,7200.89,7200.89,7200.89,live-no-bilia-ix1,live-no-bilia-ix1,https://evlease.net/private-lease
+NO,private-lease,NOK,Private lease,additional,15000,3,3,effective_monthly,11383.83,11964.08,13038.53,live-no-bilia-i5,live-no-bilia-ix3,https://evlease.net/private-lease
+UK,private-lease,GBP,incl. VAT,first_included,8047,21,21,effective_monthly,238.54,457.29,896.17,live-octo-pch-dacia-spring,live-octo-pch-porsche-taycan,https://evlease.net/private-lease
+US,private-lease,USD,Pre-tax,first_included,12070,1,1,effective_monthly,588,588.00,588,live-lh-473080,live-lh-473080,https://evlease.net/private-lease

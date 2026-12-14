@@ -1,0 +1,104 @@
+market,product,currency,pricing,upfront_basis,model,months,listings,models,measure,minimum,median,maximum,example_low,example_high,comparison
+CH,private-lease,CHF,CHF lease,additional,Alfa Romeo Junior Elettrica,60,2,1,payment_sum,27127,27742.00,28357,gowago-ch-A5BCE21D,gowago-ch-RKAMA0ACAJ0V,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Audi Q4 e-tron,24,1,1,payment_sum,15258,15258.00,15258,gowago-ch-KQBM9F3YKDVH,gowago-ch-KQBM9F3YKDVH,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Audi Q4 e-tron,36,1,1,payment_sum,16948,16948.00,16948,gowago-ch-Y8QDEF6MVG18,gowago-ch-Y8QDEF6MVG18,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Audi Q4 e-tron,48,1,1,payment_sum,25777,25777.00,25777,gowago-ch-BFFKHYK7V4NY,gowago-ch-BFFKHYK7V4NY,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,BMW i3,60,1,1,payment_sum,63547,63547.00,63547,gowago-ch-JDJCF0Y7HHN1,gowago-ch-JDJCF0Y7HHN1,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,BMW i4,60,2,1,payment_sum,33127,51727.00,70327,gowago-ch-1J74JG1PPKB7,gowago-ch-VBH7G7ZW2ZYK,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,BMW iX3,36,1,1,payment_sum,20671,20671.00,20671,gowago-ch-DCPT2GBK9NE5,gowago-ch-DCPT2GBK9NE5,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,BMW iX3,60,1,1,payment_sum,67642,67642.00,67642,gowago-ch-XD533ZR611Q6,gowago-ch-XD533ZR611Q6,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,BYD Atto 2,60,2,1,payment_sum,27832,28274.50,28717,gowago-ch-BSSCKBA845H9,gowago-ch-PQZRAG36D6VP,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,BYD Atto 3,60,4,1,payment_sum,29572,31633.50,33225,gowago-ch-45AM9RJWKB58,gowago-ch-4NV3342293Z0,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,BYD Seal,60,12,1,payment_sum,33695,35466.00,38211,gowago-ch-GDH0QC0D8XTH,gowago-ch-WAMWRKK5DCKS,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,BYD Sealion 7,60,12,1,payment_sum,35557,38212.00,44955,gowago-ch-THX1QDZ5J5NM,gowago-ch-2WHSSR9HKY64,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Cupra Born,60,1,1,payment_sum,21667,21667.00,21667,gowago-ch-76D0S5NEHFV5,gowago-ch-76D0S5NEHFV5,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Cupra Tavascan,60,4,1,payment_sum,26676,32102.00,36877,gowago-ch-M97ANVYMQVBM,gowago-ch-NNBP80J9Y2KG,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Dacia Spring,60,1,1,payment_sum,12771,12771.00,12771,gowago-ch-XP9WE2BH6N3Q,gowago-ch-XP9WE2BH6N3Q,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Fiat Grande Panda Electric,60,3,1,payment_sum,18307,18877.00,23016,gowago-ch-8319D313,gowago-ch-5F4B10C4,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Ford Explorer Electric,60,1,1,payment_sum,43687,43687.00,43687,gowago-ch-GJ0WBRAXT5E8,gowago-ch-GJ0WBRAXT5E8,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Ford Mustang Mach-E,36,1,1,payment_sum,16254,16254.00,16254,gowago-ch-8FDB1044,gowago-ch-8FDB1044,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Ford Mustang Mach-E,60,1,1,payment_sum,42021,42021.00,42021,gowago-ch-QENRE1PEHAK7,gowago-ch-QENRE1PEHAK7,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Genesis Gv70,36,1,1,payment_sum,34038,34038.00,34038,gowago-ch-XSGDPBYTXHCT,gowago-ch-XSGDPBYTXHCT,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Genesis Gv70,60,1,1,payment_sum,52326,52326.00,52326,gowago-ch-FRRK6GJ5PD5Z,gowago-ch-FRRK6GJ5PD5Z,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Hyundai IONIQ 5,24,2,1,payment_sum,9781,11903.00,14025,gowago-ch-3300A6D3,gowago-ch-31419800,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Hyundai IONIQ 5,48,2,1,payment_sum,17725,18782.50,19840,gowago-ch-JJX16W5TDVE2,gowago-ch-6E65A5EC,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Hyundai IONIQ 5,60,2,1,payment_sum,33441,37799.00,42157,gowago-ch-CM21VV2WNYTN,gowago-ch-8146D837,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Hyundai IONIQ 6,60,1,1,payment_sum,29932,29932.00,29932,gowago-ch-H3N5ABNKTH7T,gowago-ch-H3N5ABNKTH7T,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Hyundai IONIQ 9,60,1,1,payment_sum,50962,50962.00,50962,gowago-ch-AKWR537VYRG1,gowago-ch-AKWR537VYRG1,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Hyundai Inster,60,7,1,payment_sum,18824,19417.00,22695,gowago-ch-VJTK071QT0GY,gowago-ch-ADNEM91F5MTP,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Jeep Avenger Electric,36,1,1,payment_sum,16717,16717.00,16717,gowago-ch-7992C81E,gowago-ch-7992C81E,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Jeep Avenger Electric,60,1,1,payment_sum,17040,17040.00,17040,gowago-ch-YJDA1VTR91DY,gowago-ch-YJDA1VTR91DY,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Kia EV3,60,1,1,payment_sum,35842,35842.00,35842,gowago-ch-3GB2F9RSNYZP,gowago-ch-3GB2F9RSNYZP,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Kia EV4,60,1,1,payment_sum,22207,22207.00,22207,gowago-ch-GJ44M2KRKQ1T,gowago-ch-GJ44M2KRKQ1T,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Kia EV5,60,1,1,payment_sum,41212,41212.00,41212,gowago-ch-1MESZCFRK830,gowago-ch-1MESZCFRK830,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Kia PV5,60,1,1,payment_sum,34725,34725.00,34725,gowago-ch-GV6RV7X7Y1ED,gowago-ch-GV6RV7X7Y1ED,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,MG MG4 Electric,60,4,1,payment_sum,23166,24442.00,24592,gowago-ch-M9ZZ7CNPBK7A,gowago-ch-DH31R01ERVBW,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Mercedes-Benz EQE,48,1,1,payment_sum,44887,44887.00,44887,gowago-ch-VV7GBJS8S2BS,gowago-ch-VV7GBJS8S2BS,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Mercedes-Benz EQE,60,1,1,payment_sum,79537,79537.00,79537,gowago-ch-BD1F42C5,gowago-ch-BD1F42C5,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Nissan Ariya,36,1,1,payment_sum,18750,18750.00,18750,gowago-ch-D0740E21,gowago-ch-D0740E21,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Nissan Ariya,60,1,1,payment_sum,41430,41430.00,41430,gowago-ch-1BE72BCF,gowago-ch-1BE72BCF,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Nissan Micra Electric,60,2,1,payment_sum,26130,26565.00,27000,gowago-ch-8N3W4C1011F6,gowago-ch-XTC7EEN3TY7H,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Opel Grandland Electric,48,1,1,payment_sum,27540,27540.00,27540,gowago-ch-BJAGCHCGQA85,gowago-ch-BJAGCHCGQA85,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Opel Grandland Electric,60,1,1,payment_sum,27172,27172.00,27172,gowago-ch-T9N9DEZPF68V,gowago-ch-T9N9DEZPF68V,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Opel Mokka Electric,60,1,1,payment_sum,18772,18772.00,18772,gowago-ch-J4SB0TQFBF45,gowago-ch-J4SB0TQFBF45,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Peugeot E-3008,60,1,1,payment_sum,32040,32040.00,32040,gowago-ch-1AVTMPF4WW6P,gowago-ch-1AVTMPF4WW6P,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Polestar 2,60,2,1,payment_sum,33560,38501.50,43443,gowago-ch-DKJXYEW9APCJ,gowago-ch-MBKR4X4NEH0A,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Polestar 4,48,2,1,payment_sum,31519,31591.00,31663,gowago-ch-1AMDC2PKPJRC,gowago-ch-PH9XSCW6KGVX,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Polestar 4,60,4,1,payment_sum,44797,52139.00,57151,gowago-ch-3E15Y44A4KC3,gowago-ch-69W05ANRWAQ7,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Porsche Taycan,24,1,1,payment_sum,33577,33577.00,33577,gowago-ch-ZFKDPPPHV0D7,gowago-ch-ZFKDPPPHV0D7,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Porsche Taycan,60,1,1,payment_sum,65512,65512.00,65512,gowago-ch-209G49EWBQB4,gowago-ch-209G49EWBQB4,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Skoda Elroq,60,1,1,payment_sum,48412,48412.00,48412,gowago-ch-HH5K4B2XBJSX,gowago-ch-HH5K4B2XBJSX,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Skoda Enyaq,36,2,1,payment_sum,13593,17156.00,20719,gowago-ch-CHN90T68JA0R,gowago-ch-EGANF77S0EZ0,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Smart #3,60,2,1,payment_sum,35272,37739.50,40207,gowago-ch-A128198A,gowago-ch-7T754YF56EKH,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Smart #5,60,5,1,payment_sum,26465,27275.00,44497,gowago-ch-6VBWGQK87XQJ,gowago-ch-0AA09FD8EHVJ,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Tesla Model 3,24,1,1,payment_sum,16531,16531.00,16531,gowago-ch-RKRETWYSNADP,gowago-ch-RKRETWYSNADP,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Tesla Model 3,36,2,1,payment_sum,23746,24763.00,25780,gowago-ch-SAF50A9AAD0R,gowago-ch-803J93M133GX,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Tesla Model 3,60,3,1,payment_sum,24628,24780.00,38100,gowago-ch-C7F172JEC87E,gowago-ch-S5JMQJZ4SMZ8,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Tesla Model Y,24,1,1,payment_sum,19041,19041.00,19041,gowago-ch-PM4FTSC03FSK,gowago-ch-PM4FTSC03FSK,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Tesla Model Y,36,1,1,payment_sum,21858,21858.00,21858,gowago-ch-8HA0DCR0Q8VW,gowago-ch-8HA0DCR0Q8VW,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Tesla Model Y,48,2,1,payment_sum,22024,23589.50,25155,gowago-ch-TKVCJTVGNZN4,gowago-ch-ZQD95R5PVMMM,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Tesla Model Y,60,9,1,payment_sum,24000,41977.00,51787,gowago-ch-WZHEM4AGRD5G,gowago-ch-QCMAPEW4H0SB,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Volkswagen ID.3,60,2,1,payment_sum,32464,35713.00,38962,gowago-ch-05F451A6,gowago-ch-67TS5B0SCCTJ,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Volkswagen ID.4,24,2,1,payment_sum,19798,19808.50,19819,gowago-ch-3VAX4REANPDK,gowago-ch-GPJ9P853WQTN,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Volkswagen ID.7,60,3,1,payment_sum,32887,46339.00,46912,gowago-ch-EWBXX49VR9B4,gowago-ch-N1HM6NKP0GVV,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,Volvo EX30,60,1,1,payment_sum,36387,36387.00,36387,gowago-ch-V2MVCSCGS225,gowago-ch-V2MVCSCGS225,https://evlease.net/private-lease
+DK,private-lease,DKK,Private lease,additional,Fiat Grande Panda Electric,36,1,1,payment_sum,135600,135600.00,135600,live-dk-56993,live-dk-56993,https://evlease.net/private-lease
+DK,private-lease,DKK,Private lease,additional,Kia EV2,36,1,1,payment_sum,133800,133800.00,133800,live-dk-55343,live-dk-55343,https://evlease.net/private-lease
+DK,private-lease,DKK,Private lease,additional,Kia EV5,36,1,1,payment_sum,196400,196400.00,196400,live-dk-55277,live-dk-55277,https://evlease.net/private-lease
+DK,private-lease,DKK,Private lease,additional,Kia EV6,36,1,1,payment_sum,170400,170400.00,170400,live-dk-57026,live-dk-57026,https://evlease.net/private-lease
+DK,private-lease,DKK,Private lease,additional,Kia PV5,36,1,1,payment_sum,205000,205000.00,205000,live-dk-55310,live-dk-55310,https://evlease.net/private-lease
+DK,private-lease,DKK,Private lease,additional,Leapmotor B10,36,1,1,payment_sum,180200,180200.00,180200,live-dk-56960,live-dk-56960,https://evlease.net/private-lease
+DK,private-lease,DKK,Private lease,additional,Opel Mokka Electric,36,1,1,payment_sum,131000,131000.00,131000,live-dk-55376,live-dk-55376,https://evlease.net/private-lease
+DK,private-lease,DKK,Private lease,additional,Polestar 2,36,1,1,payment_sum,152600,152600.00,152600,live-dk-51548,live-dk-51548,https://evlease.net/private-lease
+DK,private-lease,DKK,Private lease,additional,Renault Megane E-Tech,36,1,1,payment_sum,131000,131000.00,131000,live-dk-51218,live-dk-51218,https://evlease.net/private-lease
+DK,private-lease,DKK,Private lease,additional,Tesla Model 3,36,4,1,payment_sum,154600,164400.00,180600,live-dk-56861,live-dk-50954,https://evlease.net/private-lease
+DK,private-lease,DKK,Private lease,additional,Tesla Model Y,36,9,1,payment_sum,152600,214800.00,319200,live-dk-27591,live-dk-51449,https://evlease.net/private-lease
+ES,private-lease,EUR,IVA incluido,additional,Kia EV3,60,1,1,payment_sum,26940,26940.00,26940,live-es-rentingfinders-ev3-earth,live-es-rentingfinders-ev3-earth,https://evlease.net/private-lease
+FR,private-lease,EUR,Requires CEE grant,first_included,Renault 5 E-Tech,37,1,1,payment_sum,8820,8820.00,8820,live-fr-renault-5-evolution,live-fr-renault-5-evolution,https://evlease.net/private-lease
+IT,private-lease,EUR,IVA inclusa,additional,Citroen e-C3,36,1,1,payment_sum,17709,17709.00,17709,live-it-leasys-c3,live-it-leasys-c3,https://evlease.net/private-lease
+NO,private-lease,NOK,Private lease,additional,BMW i5,36,1,1,payment_sum,409818,409818.00,409818,live-no-bilia-i5,live-no-bilia-i5,https://evlease.net/private-lease
+NO,private-lease,NOK,Private lease,additional,BMW iX,36,1,1,payment_sum,430707,430707.00,430707,live-no-bilia-ix,live-no-bilia-ix,https://evlease.net/private-lease
+NO,private-lease,NOK,Private lease,additional,BMW iX1,36,1,1,payment_sum,259232,259232.00,259232,live-no-bilia-ix1,live-no-bilia-ix1,https://evlease.net/private-lease
+NO,private-lease,NOK,Private lease,additional,BMW iX3,36,1,1,payment_sum,469387,469387.00,469387,live-no-bilia-ix3,live-no-bilia-ix3,https://evlease.net/private-lease
+UK,private-lease,GBP,incl. VAT,first_included,Audi Q4 e-tron,36,1,1,payment_sum,18962,18962.00,18962,live-octo-pch-audi-q4-etron,live-octo-pch-audi-q4-etron,https://evlease.net/private-lease
+UK,private-lease,GBP,incl. VAT,first_included,BMW i4,36,1,1,payment_sum,18962,18962.00,18962,live-octo-pch-bmw-i4,live-octo-pch-bmw-i4,https://evlease.net/private-lease
+UK,private-lease,GBP,incl. VAT,first_included,BMW iX1,36,1,1,payment_sum,20862,20862.00,20862,live-octo-pch-bmw-ix1,live-octo-pch-bmw-ix1,https://evlease.net/private-lease
+UK,private-lease,GBP,incl. VAT,first_included,BYD Atto 3,36,1,1,payment_sum,15162,15162.00,15162,live-octo-pch-byd-atto-3,live-octo-pch-byd-atto-3,https://evlease.net/private-lease
+UK,private-lease,GBP,incl. VAT,first_included,BYD Seal,48,1,1,payment_sum,22450,22450.00,22450,live-octo-pch-byd-seal,live-octo-pch-byd-seal,https://evlease.net/private-lease
+UK,private-lease,GBP,incl. VAT,first_included,BYD Sealion 7,48,1,1,payment_sum,23450,23450.00,23450,live-octo-pch-byd-sealion-7,live-octo-pch-byd-sealion-7,https://evlease.net/private-lease
+UK,private-lease,GBP,incl. VAT,first_included,Cupra Born,36,1,1,payment_sum,15162,15162.00,15162,live-octo-pch-cupra-born,live-octo-pch-cupra-born,https://evlease.net/private-lease
+UK,private-lease,GBP,incl. VAT,first_included,Dacia Spring,48,1,1,payment_sum,11450,11450.00,11450,live-octo-pch-dacia-spring,live-octo-pch-dacia-spring,https://evlease.net/private-lease
+UK,private-lease,GBP,incl. VAT,first_included,Ford Explorer Electric,36,1,1,payment_sum,17822,17822.00,17822,live-octo-pch-ford-explorer-ev,live-octo-pch-ford-explorer-ev,https://evlease.net/private-lease
+UK,private-lease,GBP,incl. VAT,first_included,Leapmotor B10,48,1,1,payment_sum,15950,15950.00,15950,live-octo-pch-leapmotor-b10,live-octo-pch-leapmotor-b10,https://evlease.net/private-lease
+UK,private-lease,GBP,incl. VAT,first_included,Nissan Micra Electric,48,1,1,payment_sum,15950,15950.00,15950,live-octo-pch-nissan-micra-electric,live-octo-pch-nissan-micra-electric,https://evlease.net/private-lease
+UK,private-lease,GBP,incl. VAT,first_included,Polestar 2,48,1,1,payment_sum,21950,21950.00,21950,live-octo-pch-polestar-2,live-octo-pch-polestar-2,https://evlease.net/private-lease
+UK,private-lease,GBP,incl. VAT,first_included,Porsche Taycan,36,1,1,payment_sum,32262,32262.00,32262,live-octo-pch-porsche-taycan,live-octo-pch-porsche-taycan,https://evlease.net/private-lease
+UK,private-lease,GBP,incl. VAT,first_included,Renault Megane E-Tech,36,1,1,payment_sum,14022,14022.00,14022,live-octo-pch-renault-megane-etech,live-octo-pch-renault-megane-etech,https://evlease.net/private-lease
+UK,private-lease,GBP,incl. VAT,first_included,Renault Scenic E-Tech,36,1,1,payment_sum,17822,17822.00,17822,live-octo-pch-renault-scenic-etech,live-octo-pch-renault-scenic-etech,https://evlease.net/private-lease
+UK,private-lease,GBP,incl. VAT,first_included,Skoda Elroq,48,1,1,payment_sum,21950,21950.00,21950,live-octo-pch-skoda-elroq,live-octo-pch-skoda-elroq,https://evlease.net/private-lease
+UK,private-lease,GBP,incl. VAT,first_included,Tesla Model 3,36,1,1,payment_sum,20102,20102.00,20102,live-octo-pch-tesla-model-3,live-octo-pch-tesla-model-3,https://evlease.net/private-lease
+UK,private-lease,GBP,incl. VAT,first_included,Tesla Model Y,36,1,1,payment_sum,14022,14022.00,14022,live-octo-pch-tesla-model-y,live-octo-pch-tesla-model-y,https://evlease.net/private-lease
+UK,private-lease,GBP,incl. VAT,first_included,Volkswagen ID.3,36,1,1,payment_sum,14022,14022.00,14022,live-octo-pch-volkswagen-id3,live-octo-pch-volkswagen-id3,https://evlease.net/private-lease
+UK,private-lease,GBP,incl. VAT,first_included,Volvo EX30,48,1,1,payment_sum,18950,18950.00,18950,live-octo-pch-volvo-ex30,live-octo-pch-volvo-ex30,https://evlease.net/private-lease
+UK,private-lease,GBP,incl. VAT,first_included,XPENG G6,48,1,1,payment_sum,23450,23450.00,23450,live-octo-pch-xpeng-g6,live-octo-pch-xpeng-g6,https://evlease.net/private-lease
+US,private-lease,USD,Pre-tax,first_included,Hyundai IONIQ 9,36,1,1,payment_sum,21168,21168.00,21168,live-lh-473080,live-lh-473080,https://evlease.net/private-lease

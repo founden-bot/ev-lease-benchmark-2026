@@ -1,0 +1,17 @@
+market,product,currency,listings,months_given,km_given,initial_amount_given,effective_possible,explicit_zero_initial,comparison
+AT,private-lease,EUR,1,0,0,0,0,0,https://evlease.net/private-lease
+BE,business-lease,EUR,3,3,0,0,0,0,https://evlease.net/business-lease
+CH,private-lease,CHF,136,136,136,136,136,0,https://evlease.net/private-lease
+DE,business-lease,EUR,169,169,169,0,0,0,https://evlease.net/business-lease
+DE,private-lease,EUR,89,89,89,0,0,0,https://evlease.net/private-lease
+DK,private-lease,DKK,22,22,22,22,22,0,https://evlease.net/private-lease
+ES,private-lease,EUR,1,1,1,1,1,1,https://evlease.net/private-lease
+FR,private-lease,EUR,1,1,1,1,1,0,https://evlease.net/private-lease
+IE,business-lease,EUR,2,2,2,0,0,0,https://evlease.net/business-lease
+IT,private-lease,EUR,1,1,1,1,1,0,https://evlease.net/private-lease
+NL,business-lease,EUR,92,0,0,0,0,0,https://evlease.net/business-lease
+NO,private-lease,NOK,4,4,4,4,4,0,https://evlease.net/private-lease
+SE,private-lease,SEK,2,2,2,0,0,0,https://evlease.net/private-lease
+UK,private-lease,GBP,21,21,21,21,21,0,https://evlease.net/private-lease
+UK,salary-sacrifice,GBP,78,0,0,0,0,0,https://evlease.net/salary-sacrifice
+US,private-lease,USD,23,9,1,1,1,0,https://evlease.net/private-lease

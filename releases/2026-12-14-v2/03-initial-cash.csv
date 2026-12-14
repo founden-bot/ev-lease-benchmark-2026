@@ -1,0 +1,13 @@
+market,product,currency,pricing,upfront_basis,months,listings,models,measure,minimum,median,maximum,example_low,example_high,comparison
+CH,private-lease,CHF,CHF lease,additional,24,8,6,upfront,3037,4341.00,8377,gowago-ch-3300A6D3,gowago-ch-ZFKDPPPHV0D7,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,36,11,9,upfront,3441,4627.00,7326,gowago-ch-CHN90T68JA0R,gowago-ch-XSGDPBYTXHCT,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,48,9,6,upfront,3997,5377.00,8167,gowago-ch-JJX16W5TDVE2,gowago-ch-VV7GBJS8S2BS,https://evlease.net/private-lease
+CH,private-lease,CHF,CHF lease,additional,60,108,42,upfront,2211,6059.50,12877,gowago-ch-XP9WE2BH6N3Q,gowago-ch-BD1F42C5,https://evlease.net/private-lease
+DK,private-lease,DKK,Private lease,additional,36,22,11,upfront,5000,15000.00,30000,live-dk-27591,live-dk-57026,https://evlease.net/private-lease
+ES,private-lease,EUR,IVA incluido,additional,60,1,1,upfront,0,0.00,0,live-es-rentingfinders-ev3-earth,live-es-rentingfinders-ev3-earth,https://evlease.net/private-lease
+FR,private-lease,EUR,Requires CEE grant,first_included,37,1,1,upfront,2700,2700.00,2700,live-fr-renault-5-evolution,live-fr-renault-5-evolution,https://evlease.net/private-lease
+IT,private-lease,EUR,IVA inclusa,additional,36,1,1,upfront,7197,7197.00,7197,live-it-leasys-c3,live-it-leasys-c3,https://evlease.net/private-lease
+NO,private-lease,NOK,Private lease,additional,36,4,4,upfront,133592,172960.50,217747,live-no-bilia-ix1,live-no-bilia-ix3,https://evlease.net/private-lease
+UK,private-lease,GBP,incl. VAT,first_included,36,12,12,upfront,1107,1407.00,2547,live-octo-pch-renault-megane-etech,live-octo-pch-porsche-taycan,https://evlease.net/private-lease
+UK,private-lease,GBP,incl. VAT,first_included,48,9,9,upfront,687,1317.00,1407,live-octo-pch-dacia-spring,live-octo-pch-xpeng-g6,https://evlease.net/private-lease
+US,private-lease,USD,Pre-tax,first_included,36,1,1,upfront,4753,4753.00,4753,live-lh-473080,live-lh-473080,https://evlease.net/private-lease

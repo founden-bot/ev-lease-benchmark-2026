@@ -1,0 +1,86 @@
+market,provider,product,listings,models,missing_initial_amount,dated_expiries,comparison
+AT,Ford Österreich,private-lease,1,1,1,0,https://evlease.net/private-lease
+BE,Renault,business-lease,3,1,3,3,https://evlease.net/business-lease
+CH,Abt Automobile AG Premium Occasion Center,private-lease,1,1,0,0,https://evlease.net/private-lease
+CH,Allane Schweiz AG,private-lease,1,1,0,0,https://evlease.net/private-lease
+CH,Auto Bonau,private-lease,4,3,0,0,https://evlease.net/private-lease
+CH,Auto Garage Bachs GmbH,private-lease,3,3,0,0,https://evlease.net/private-lease
+CH,Auto Kunz AG,private-lease,4,2,0,0,https://evlease.net/private-lease
+CH,Auto Speer GmbH,private-lease,4,1,0,0,https://evlease.net/private-lease
+CH,Auto Steiner Zürich AG,private-lease,2,1,0,0,https://evlease.net/private-lease
+CH,Auto Welt von Rotz,private-lease,2,2,0,0,https://evlease.net/private-lease
+CH,Auto-Center Küng AG,private-lease,1,1,0,0,https://evlease.net/private-lease
+CH,Auto-Härti AG,private-lease,3,2,0,0,https://evlease.net/private-lease
+CH,Auto-Zentrum West AG,private-lease,1,1,0,0,https://evlease.net/private-lease
+CH,Autocenter Kloten AG,private-lease,2,1,0,0,https://evlease.net/private-lease
+CH,Autocenter Sevi Swiss,private-lease,1,1,0,0,https://evlease.net/private-lease
+CH,Autohaus Baar AG,private-lease,1,1,0,0,https://evlease.net/private-lease
+CH,Autohaus Küng AG,private-lease,3,2,0,0,https://evlease.net/private-lease
+CH,Automobiles Senn SA - Neuchatel,private-lease,3,3,0,0,https://evlease.net/private-lease
+CH,Autowelt 24,private-lease,1,1,0,0,https://evlease.net/private-lease
+CH,Baldegger Automobile AG Oberuzwil,private-lease,2,2,0,0,https://evlease.net/private-lease
+CH,Binelli Adliswil AG,private-lease,1,1,0,0,https://evlease.net/private-lease
+CH,Carfinity Group GmbH,private-lease,2,1,0,0,https://evlease.net/private-lease
+CH,Carvolution Outlet,private-lease,3,2,0,0,https://evlease.net/private-lease
+CH,"Etoile Automobile, succursale de Groupe Leuba SA",private-lease,3,2,0,0,https://evlease.net/private-lease
+CH,FS Car-Point GmbH,private-lease,13,3,0,0,https://evlease.net/private-lease
+CH,Felix Emmenegger AG,private-lease,1,1,0,0,https://evlease.net/private-lease
+CH,Fila Groupe SA,private-lease,2,1,0,0,https://evlease.net/private-lease
+CH,GNG AG,private-lease,1,1,0,0,https://evlease.net/private-lease
+CH,GNG Occassion Center,private-lease,1,1,0,0,https://evlease.net/private-lease
+CH,Garage Alizé SA,private-lease,1,1,0,0,https://evlease.net/private-lease
+CH,Garage Galliker AG - Bellach,private-lease,3,3,0,0,https://evlease.net/private-lease
+CH,Garage Gautschi AG Langenthal,private-lease,1,1,0,0,https://evlease.net/private-lease
+CH,Garage Keigel AG - Basel,private-lease,1,1,0,0,https://evlease.net/private-lease
+CH,Garage Keigel AG - Frenkendorf,private-lease,1,1,0,0,https://evlease.net/private-lease
+CH,Garage Rotondo AG,private-lease,1,1,0,0,https://evlease.net/private-lease
+CH,"Garage de l'étoile, succursale de groupe leuba SA",private-lease,2,2,0,0,https://evlease.net/private-lease
+CH,GoSwap Sàrl,private-lease,2,1,0,0,https://evlease.net/private-lease
+CH,Gowago.ch,private-lease,22,14,0,0,https://evlease.net/private-lease
+CH,Gut Auto AG,private-lease,1,1,0,0,https://evlease.net/private-lease
+CH,Hammer Auto Center AG,private-lease,4,2,0,0,https://evlease.net/private-lease
+CH,Hirn Automobile,private-lease,1,1,0,0,https://evlease.net/private-lease
+CH,Hutter Dynamics AG Schaffhausen,private-lease,2,2,0,0,https://evlease.net/private-lease
+CH,J. Windlin AG Kerns,private-lease,2,2,0,0,https://evlease.net/private-lease
+CH,Lueg AG Luzern,private-lease,2,2,0,0,https://evlease.net/private-lease
+CH,MB Carcenter AG,private-lease,2,1,0,0,https://evlease.net/private-lease
+CH,Mercedes-Benz Automobil AG - Zürich Nord,private-lease,3,2,0,0,https://evlease.net/private-lease
+CH,Outrun Motor Company SA,private-lease,1,1,0,0,https://evlease.net/private-lease
+CH,PNEU 2000 - CARS GmbH,private-lease,1,1,0,0,https://evlease.net/private-lease
+CH,Parisi Automobile AG,private-lease,1,1,0,0,https://evlease.net/private-lease
+CH,STEFFEN GARAGE AG,private-lease,2,2,0,0,https://evlease.net/private-lease
+CH,Seefeld-Garage AG,private-lease,2,1,0,0,https://evlease.net/private-lease
+CH,Senag Automobile AG,private-lease,5,3,0,0,https://evlease.net/private-lease
+CH,Stevencooper AG,private-lease,1,1,0,0,https://evlease.net/private-lease
+CH,SwissMcars Sarl,private-lease,1,1,0,0,https://evlease.net/private-lease
+CH,Th. Willy AG Auto-Zentrum - Schlieren,private-lease,1,1,0,0,https://evlease.net/private-lease
+CH,The Hire Guys GmbH,private-lease,1,1,0,0,https://evlease.net/private-lease
+CH,ah Auto AG,private-lease,1,1,0,0,https://evlease.net/private-lease
+CH,autoarena aargau ag,private-lease,2,2,0,0,https://evlease.net/private-lease
+DE,LeasingMarkt.de,business-lease,169,59,169,0,https://evlease.net/business-lease
+DE,LeasingMarkt.de,private-lease,89,48,89,0,https://evlease.net/private-lease
+DK,GoMore Leasing,private-lease,22,11,0,0,https://evlease.net/private-lease
+ES,Renting Finders,private-lease,1,1,0,0,https://evlease.net/private-lease
+FR,Renault,private-lease,1,1,0,1,https://evlease.net/private-lease
+IE,Ayvens (LeasePlan / ALD),business-lease,2,2,2,0,https://evlease.net/business-lease
+IT,Leasys (Stellantis / Crédit Agricole),private-lease,1,1,0,0,https://evlease.net/private-lease
+NL,ElektrischeAutoLease.nl,business-lease,92,17,92,0,https://evlease.net/business-lease
+NO,Bilia Norge,private-lease,4,4,0,4,https://evlease.net/private-lease
+SE,Renault,private-lease,2,2,2,2,https://evlease.net/private-lease
+UK,Octopus Electric Vehicles,private-lease,21,21,0,0,https://evlease.net/private-lease
+UK,Octopus Electric Vehicles,salary-sacrifice,78,78,78,0,https://evlease.net/salary-sacrifice
+US,BMW Financial Services (US),private-lease,2,2,2,0,https://evlease.net/private-lease
+US,Ford Credit (US),private-lease,1,1,1,0,https://evlease.net/private-lease
+US,GM Financial / Cadillac (US),private-lease,1,1,1,0,https://evlease.net/private-lease
+US,GM Financial / Chevrolet (US),private-lease,1,1,1,0,https://evlease.net/private-lease
+US,Genesis Finance (US),private-lease,1,1,1,0,https://evlease.net/private-lease
+US,Hyundai Motor Finance (US),private-lease,2,2,2,0,https://evlease.net/private-lease
+US,Kia Finance America (US),private-lease,3,3,3,0,https://evlease.net/private-lease
+US,Leasehackr Pre-Negotiated,private-lease,1,1,0,1,https://evlease.net/private-lease
+US,Lucid Financial Services (US),private-lease,1,1,1,0,https://evlease.net/private-lease
+US,Mercedes-Benz Financial Services (US),private-lease,1,1,1,0,https://evlease.net/private-lease
+US,Porsche Financial Services (US),private-lease,1,1,1,0,https://evlease.net/private-lease
+US,Rivian Financial Services (US),private-lease,2,2,2,0,https://evlease.net/private-lease
+US,Tesla Financial Services (US),private-lease,2,2,2,0,https://evlease.net/private-lease
+US,Toyota Financial Services (US),private-lease,2,2,2,0,https://evlease.net/private-lease
+US,Volvo Car Financial Services (US),private-lease,2,2,2,0,https://evlease.net/private-lease

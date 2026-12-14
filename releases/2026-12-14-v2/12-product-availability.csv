@@ -1,0 +1,224 @@
+model,product,markets,country_codes,listings,comparison
+Alfa Romeo Junior Elettrica,private-lease,2,CH DE,3,https://evlease.net/private-lease
+Alfa Romeo Junior Elettrica,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Alpine A290,business-lease,1,DE,2,https://evlease.net/business-lease
+Alpine A290,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Alpine A390,business-lease,1,DE,2,https://evlease.net/business-lease
+Alpine A390,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Audi A2 e-tron,business-lease,1,DE,1,https://evlease.net/business-lease
+Audi A2 e-tron,private-lease,1,DE,1,https://evlease.net/private-lease
+Audi A2 e-tron,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Audi A6 e-tron,business-lease,1,DE,20,https://evlease.net/business-lease
+Audi A6 e-tron,private-lease,1,DE,6,https://evlease.net/private-lease
+Audi A6 e-tron,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Audi Q4 e-tron,business-lease,1,DE,8,https://evlease.net/business-lease
+Audi Q4 e-tron,private-lease,3,CH DE UK,8,https://evlease.net/private-lease
+Audi Q4 e-tron,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Audi Q6 e-tron,business-lease,1,DE,12,https://evlease.net/business-lease
+Audi Q6 e-tron,private-lease,1,DE,5,https://evlease.net/private-lease
+Audi Q6 e-tron,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Audi S6 e-tron,business-lease,1,DE,5,https://evlease.net/business-lease
+Audi S6 e-tron,private-lease,1,DE,1,https://evlease.net/private-lease
+Audi e-tron,business-lease,1,NL,1,https://evlease.net/business-lease
+Audi e-tron,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+BMW i3,business-lease,1,DE,2,https://evlease.net/business-lease
+BMW i3,private-lease,2,CH DE,2,https://evlease.net/private-lease
+BMW i3,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+BMW i4,business-lease,1,DE,2,https://evlease.net/business-lease
+BMW i4,private-lease,3,CH DE UK,4,https://evlease.net/private-lease
+BMW i4,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+BMW i5,business-lease,1,DE,7,https://evlease.net/business-lease
+BMW i5,private-lease,3,DE NO US,5,https://evlease.net/private-lease
+BMW i5,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+BMW i7,business-lease,1,DE,5,https://evlease.net/business-lease
+BMW i7,private-lease,2,DE US,3,https://evlease.net/private-lease
+BMW i7,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+BMW iX,business-lease,1,DE,3,https://evlease.net/business-lease
+BMW iX,private-lease,2,DE NO,2,https://evlease.net/private-lease
+BMW iX,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+BMW iX1,business-lease,1,DE,1,https://evlease.net/business-lease
+BMW iX1,private-lease,3,DE NO UK,3,https://evlease.net/private-lease
+BMW iX1,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+BMW iX3,business-lease,2,DE NL,3,https://evlease.net/business-lease
+BMW iX3,private-lease,3,CH DE NO,4,https://evlease.net/private-lease
+BMW iX3,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+BYD Atto 2,private-lease,1,CH,2,https://evlease.net/private-lease
+BYD Atto 2,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+BYD Atto 3,private-lease,2,CH UK,5,https://evlease.net/private-lease
+BYD Atto 3,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+BYD Dolphin,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+BYD Seal,private-lease,2,CH UK,13,https://evlease.net/private-lease
+BYD Seal,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+BYD Sealion 7,private-lease,2,CH UK,13,https://evlease.net/private-lease
+BYD Sealion 7,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Cadillac Lyriq,business-lease,1,DE,2,https://evlease.net/business-lease
+Cadillac Lyriq,private-lease,1,US,1,https://evlease.net/private-lease
+Chevrolet Equinox EV,private-lease,1,US,1,https://evlease.net/private-lease
+Citroen e-C3,private-lease,1,IT,1,https://evlease.net/private-lease
+Citroen e-C3,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Cupra Born,business-lease,2,DE NL,2,https://evlease.net/business-lease
+Cupra Born,private-lease,3,CH DE UK,3,https://evlease.net/private-lease
+Cupra Born,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Cupra Raval,business-lease,1,DE,3,https://evlease.net/business-lease
+Cupra Raval,private-lease,1,DE,3,https://evlease.net/private-lease
+Cupra Raval,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Cupra Tavascan,business-lease,1,DE,4,https://evlease.net/business-lease
+Cupra Tavascan,private-lease,2,CH DE,5,https://evlease.net/private-lease
+Cupra Tavascan,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Dacia Spring,private-lease,2,CH UK,2,https://evlease.net/private-lease
+Dacia Spring,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Fiat 500e,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Fiat 600e,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Fiat Grande Panda Electric,private-lease,3,CH DE DK,5,https://evlease.net/private-lease
+Fiat Grande Panda Electric,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Ford Explorer Electric,business-lease,2,DE NL,7,https://evlease.net/business-lease
+Ford Explorer Electric,private-lease,3,CH DE UK,3,https://evlease.net/private-lease
+Ford Explorer Electric,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Ford Mustang Mach-E,business-lease,2,DE NL,5,https://evlease.net/business-lease
+Ford Mustang Mach-E,private-lease,3,AT CH US,4,https://evlease.net/private-lease
+Ford Mustang Mach-E,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Genesis Gv70,business-lease,1,DE,1,https://evlease.net/business-lease
+Genesis Gv70,private-lease,2,CH US,3,https://evlease.net/private-lease
+Hyundai IONIQ 3,private-lease,1,DE,1,https://evlease.net/private-lease
+Hyundai IONIQ 3,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Hyundai IONIQ 5,business-lease,1,DE,7,https://evlease.net/business-lease
+Hyundai IONIQ 5,private-lease,2,CH US,7,https://evlease.net/private-lease
+Hyundai IONIQ 5,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Hyundai IONIQ 6,business-lease,1,DE,2,https://evlease.net/business-lease
+Hyundai IONIQ 6,private-lease,1,CH,1,https://evlease.net/private-lease
+Hyundai IONIQ 6,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Hyundai IONIQ 9,business-lease,1,DE,1,https://evlease.net/business-lease
+Hyundai IONIQ 9,private-lease,2,CH US,3,https://evlease.net/private-lease
+Hyundai IONIQ 9,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Hyundai Inster,private-lease,1,CH,7,https://evlease.net/private-lease
+Hyundai Inster,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Hyundai Kona Electric,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Hyundai STARIA,business-lease,1,DE,1,https://evlease.net/business-lease
+Jeep Avenger Electric,business-lease,2,DE NL,3,https://evlease.net/business-lease
+Jeep Avenger Electric,private-lease,2,CH DE,4,https://evlease.net/private-lease
+Jeep Avenger Electric,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Kia EV2,private-lease,2,DE DK,2,https://evlease.net/private-lease
+Kia EV2,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Kia EV3,business-lease,2,DE NL,4,https://evlease.net/business-lease
+Kia EV3,private-lease,4,CH DE ES US,5,https://evlease.net/private-lease
+Kia EV4,business-lease,1,DE,3,https://evlease.net/business-lease
+Kia EV4,private-lease,2,CH DE,4,https://evlease.net/private-lease
+Kia EV4,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Kia EV5,private-lease,2,CH DK,2,https://evlease.net/private-lease
+Kia EV5,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Kia EV6,business-lease,1,NL,2,https://evlease.net/business-lease
+Kia EV6,private-lease,2,DK US,2,https://evlease.net/private-lease
+Kia EV6,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Kia EV9,business-lease,1,DE,2,https://evlease.net/business-lease
+Kia EV9,private-lease,2,DE US,2,https://evlease.net/private-lease
+Kia PV5,business-lease,1,DE,3,https://evlease.net/business-lease
+Kia PV5,private-lease,3,CH DE DK,4,https://evlease.net/private-lease
+Kia PV5,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Leapmotor B10,business-lease,1,DE,1,https://evlease.net/business-lease
+Leapmotor B10,private-lease,3,DE DK UK,3,https://evlease.net/private-lease
+Leapmotor B10,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Leapmotor C10,business-lease,1,DE,2,https://evlease.net/business-lease
+Leapmotor C10,private-lease,1,DE,2,https://evlease.net/private-lease
+Leapmotor C10,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Lucid Air,business-lease,1,DE,1,https://evlease.net/business-lease
+Lucid Air,private-lease,2,DE US,2,https://evlease.net/private-lease
+MG MG4 Electric,business-lease,1,DE,2,https://evlease.net/business-lease
+MG MG4 Electric,private-lease,2,CH DE,5,https://evlease.net/private-lease
+MG MGS5 EV,business-lease,1,DE,1,https://evlease.net/business-lease
+MG MGS5 EV,private-lease,1,DE,3,https://evlease.net/private-lease
+MG MGS5 EV,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Mazda 6e,business-lease,1,DE,3,https://evlease.net/business-lease
+Mazda 6e,private-lease,1,DE,3,https://evlease.net/private-lease
+Mazda 6e,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Mercedes-Benz C 400,business-lease,1,DE,2,https://evlease.net/business-lease
+Mercedes-Benz EQE,private-lease,2,CH US,3,https://evlease.net/private-lease
+Mercedes-Benz EQE,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Nissan Ariya,private-lease,1,CH,2,https://evlease.net/private-lease
+Nissan Ariya,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Nissan Micra Electric,business-lease,1,DE,1,https://evlease.net/business-lease
+Nissan Micra Electric,private-lease,2,CH UK,3,https://evlease.net/private-lease
+Nissan Micra Electric,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Opel Corsa Electric,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Opel Grandland Electric,business-lease,1,DE,5,https://evlease.net/business-lease
+Opel Grandland Electric,private-lease,2,CH DE,3,https://evlease.net/private-lease
+Opel Grandland Electric,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Opel Mokka Electric,private-lease,2,CH DK,2,https://evlease.net/private-lease
+Opel Mokka Electric,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Peugeot E-2008,private-lease,1,DE,1,https://evlease.net/private-lease
+Peugeot E-2008,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Peugeot E-208,business-lease,1,DE,1,https://evlease.net/business-lease
+Peugeot E-208,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Peugeot E-3008,business-lease,1,DE,1,https://evlease.net/business-lease
+Peugeot E-3008,private-lease,1,CH,1,https://evlease.net/private-lease
+Peugeot E-3008,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Peugeot E-5008,business-lease,1,DE,1,https://evlease.net/business-lease
+Peugeot E-5008,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Polestar 2,business-lease,1,NL,15,https://evlease.net/business-lease
+Polestar 2,private-lease,3,CH DK UK,4,https://evlease.net/private-lease
+Polestar 2,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Polestar 3,business-lease,2,DE NL,2,https://evlease.net/business-lease
+Polestar 3,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Polestar 4,business-lease,1,DE,2,https://evlease.net/business-lease
+Polestar 4,private-lease,2,CH DE,7,https://evlease.net/private-lease
+Polestar 4,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Porsche Macan Electric,business-lease,1,DE,1,https://evlease.net/business-lease
+Porsche Macan Electric,private-lease,2,DE US,2,https://evlease.net/private-lease
+Porsche Taycan,business-lease,2,DE NL,5,https://evlease.net/business-lease
+Porsche Taycan,private-lease,3,CH DE UK,4,https://evlease.net/private-lease
+Porsche Taycan,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Renault 5 E-Tech,business-lease,1,BE,3,https://evlease.net/business-lease
+Renault 5 E-Tech,private-lease,2,FR SE,2,https://evlease.net/private-lease
+Renault 5 E-Tech,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Renault Megane E-Tech,business-lease,3,DE IE NL,27,https://evlease.net/business-lease
+Renault Megane E-Tech,private-lease,3,DE DK UK,4,https://evlease.net/private-lease
+Renault Megane E-Tech,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Renault Scenic E-Tech,business-lease,1,DE,2,https://evlease.net/business-lease
+Renault Scenic E-Tech,private-lease,2,SE UK,2,https://evlease.net/private-lease
+Renault Scenic E-Tech,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Rivian R1S,private-lease,1,US,1,https://evlease.net/private-lease
+Rivian R1T,private-lease,1,US,1,https://evlease.net/private-lease
+Skoda Elroq,private-lease,2,CH UK,2,https://evlease.net/private-lease
+Skoda Elroq,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Skoda Enyaq,business-lease,3,DE IE NL,25,https://evlease.net/business-lease
+Skoda Enyaq,private-lease,2,CH DE,3,https://evlease.net/private-lease
+Skoda Enyaq,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Smart #3,private-lease,1,CH,2,https://evlease.net/private-lease
+Smart #3,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Smart #5,private-lease,1,CH,5,https://evlease.net/private-lease
+Tesla Model 3,business-lease,1,NL,3,https://evlease.net/business-lease
+Tesla Model 3,private-lease,4,CH DK UK US,12,https://evlease.net/private-lease
+Tesla Model 3,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Tesla Model Y,business-lease,1,NL,2,https://evlease.net/business-lease
+Tesla Model Y,private-lease,4,CH DK UK US,24,https://evlease.net/private-lease
+Tesla Model Y,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Toyota C-HR+,private-lease,2,DE US,4,https://evlease.net/private-lease
+Toyota C-HR+,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Toyota Urban Cruiser,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Toyota bZ4X,business-lease,1,DE,1,https://evlease.net/business-lease
+Toyota bZ4X,private-lease,2,DE US,2,https://evlease.net/private-lease
+Toyota bZ4X,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Volkswagen ID. Buzz,business-lease,1,DE,2,https://evlease.net/business-lease
+Volkswagen ID. Buzz,private-lease,1,DE,2,https://evlease.net/private-lease
+Volkswagen ID. Buzz,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Volkswagen ID. Tiguan,business-lease,1,DE,3,https://evlease.net/business-lease
+Volkswagen ID. Tiguan,private-lease,1,DE,1,https://evlease.net/private-lease
+Volkswagen ID.3,business-lease,2,DE NL,5,https://evlease.net/business-lease
+Volkswagen ID.3,private-lease,3,CH DE UK,4,https://evlease.net/private-lease
+Volkswagen ID.3,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Volkswagen ID.4,business-lease,2,DE NL,4,https://evlease.net/business-lease
+Volkswagen ID.4,private-lease,2,CH DE,3,https://evlease.net/private-lease
+Volkswagen ID.7,business-lease,1,DE,10,https://evlease.net/business-lease
+Volkswagen ID.7,private-lease,2,CH DE,8,https://evlease.net/private-lease
+Volkswagen ID.7,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Volkswagen ID.Cross,business-lease,1,DE,2,https://evlease.net/business-lease
+Volkswagen ID.Cross,private-lease,1,DE,6,https://evlease.net/private-lease
+Volvo EX30,business-lease,1,DE,1,https://evlease.net/business-lease
+Volvo EX30,private-lease,4,CH DE UK US,5,https://evlease.net/private-lease
+Volvo EX30,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Volvo EX40,business-lease,1,DE,2,https://evlease.net/business-lease
+Volvo EX40,private-lease,1,US,1,https://evlease.net/private-lease
+Volvo EX40,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+XPENG G6,private-lease,2,DE UK,2,https://evlease.net/private-lease
+XPENG G6,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice
+Škoda Peaq,business-lease,1,DE,2,https://evlease.net/business-lease
+Škoda Peaq,salary-sacrifice,1,UK,1,https://evlease.net/salary-sacrifice

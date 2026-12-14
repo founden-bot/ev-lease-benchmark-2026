@@ -1,20 +1,2 @@
-country,body_style,offers,currency,median_effective_monthly,lowest_effective_monthly,country_page
-CH,Crossover,33,CHF,528,291,https://evlease.net/countries/ch
-CH,Hatchback,28,CHF,360,291,https://evlease.net/countries/ch
-CH,SUV,58,CHF,641,369,https://evlease.net/countries/ch
-CH,Sedan,19,CHF,660,412,https://evlease.net/countries/ch
-DE,Crossover,43,EUR,318,223,https://evlease.net/countries/de
-DE,Hatchback,25,EUR,276,125,https://evlease.net/countries/de
-DE,SUV,151,EUR,382,177,https://evlease.net/countries/de
-DE,Sedan,61,EUR,485,307,https://evlease.net/countries/de
-NL,Crossover,8,EUR,552,550,https://evlease.net/countries/nl
-NL,Hatchback,14,EUR,571,478,https://evlease.net/countries/nl
-NL,SUV,26,EUR,678,578,https://evlease.net/countries/nl
-NL,Sedan,11,EUR,588,548,https://evlease.net/countries/nl
-UK,Crossover,7,GBP,432,318,https://evlease.net/countries/uk
-UK,Hatchback,9,GBP,371,201,https://evlease.net/countries/uk
-UK,SUV,12,GBP,498,339,https://evlease.net/countries/uk
-UK,Sedan,6,GBP,519,466,https://evlease.net/countries/uk
-US,Crossover,4,USD,484,448,https://evlease.net/countries/us
-US,SUV,14,USD,668,479,https://evlease.net/countries/us
-US,Sedan,5,USD,1028,602,https://evlease.net/countries/us
+status,correction,corrected_tables
+superseded,The original five-market tables mixed earlier observations with newer ones. Some missing initial payments were treated as zero and some first rentals were counted twice. The revised data leaves incomplete payment schedules blank.,https://github.com/founden-bot/ev-lease-benchmark-2026/tree/main/releases/2026-12-14-v2/

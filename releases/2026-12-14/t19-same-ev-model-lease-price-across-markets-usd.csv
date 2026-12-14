@@ -1,26 +1,2 @@
-model,markets,cheapest_market,cheapest_usd,cheapest_local,cheapest_provider,dearest_market,dearest_usd,median_usd_across_markets,model_page
-Ford Explorer Electric,4,DE,295,273 EUR,LeasingMarkt.de,CH,826,656,https://evlease.net/evs/ford-explorer-ev
-Hyundai IONIQ 5,4,DE,191,177 EUR,LeasingMarkt.de,UK,605,480,https://evlease.net/evs/hyundai-ioniq-5
-Kia EV3,4,DE,327,303 EUR,LeasingMarkt.de,CH,687,523,https://evlease.net/evs/kia-ev3
-Tesla Model 3,4,CH,466,412 CHF,Gowago.ch,UK,645,600,https://evlease.net/evs/tesla-model-3
-Tesla Model Y,4,CH,486,430 CHF,Gowago.ch,NL,714,582,https://evlease.net/evs/tesla-model-y
-Volvo EX30,4,DE,307,284 EUR,LeasingMarkt.de,CH,612,562,https://evlease.net/evs/volvo-ex30
-Audi e-tron,3,DE,622,576 EUR,LeasingMarkt.de,UK,893,626,https://evlease.net/evs/audi-e-tron
-BMW i3,3,DE,725,671 EUR,LeasingMarkt.de,CH,1200,923,https://evlease.net/evs/bmw-i3
-BMW i4,3,DE,543,503 EUR,LeasingMarkt.de,UK,687,616,https://evlease.net/evs/bmw-i4
-BMW iX1,3,DE,392,363 EUR,LeasingMarkt.de,UK,756,679,https://evlease.net/evs/bmw-ix1
-BMW iX3,3,DE,589,545 EUR,LeasingMarkt.de,NL,1061,686,https://evlease.net/evs/bmw-ix3
-Cupra Born,3,CH,416,368 CHF,J. Windlin AG Kerns,NL,653,549,https://evlease.net/evs/cupra-born
-Cupra Tavascan,3,DE,241,223 EUR,LeasingMarkt.de,UK,620,496,https://evlease.net/evs/cupra-tavascan
-Ford Mustang Mach-E,3,DE,467,432 EUR,LeasingMarkt.de,NL,740,495,https://evlease.net/evs/ford-mustang-mache
-Hyundai IONIQ 9,3,US,582,582 USD,Leasehackr Pre-Negotiated,CH,942,742,https://evlease.net/evs/hyundai-ioniq-9
-Jeep Avenger Electric,3,DE,298,276 EUR,LeasingMarkt.de,NL,595,329,https://evlease.net/evs/jeep-avenger-electric
-Kia EV6,3,US,481,481 USD,Kia Finance America (US),CH,845,594,https://evlease.net/evs/kia-ev6
-Nissan Micra Electric,3,DE,230,213 EUR,LeasingMarkt.de,CH,508,431,https://evlease.net/evs/nissan-micra-electric
-Polestar 2,3,NL,592,548 EUR,ElektrischeAutoLease.nl,CH,822,592,https://evlease.net/evs/polestar-2
-Polestar 4,3,DE,416,385 EUR,LeasingMarkt.de,UK,1139,744,https://evlease.net/evs/polestar-4
-Porsche Taycan,3,DE,815,755 EUR,LeasingMarkt.de,CH,1240,1168,https://evlease.net/evs/porsche-taycan
-Renault Megane E-Tech,3,DE,259,240 EUR,LeasingMarkt.de,NL,585,498,https://evlease.net/evs/renault-megane-etech
-Toyota bZ4X,3,DE,362,335 EUR,LeasingMarkt.de,CH,633,479,https://evlease.net/evs/toyota-bz4x
-Volkswagen ID.3,3,DE,244,226 EUR,LeasingMarkt.de,NL,516,508,https://evlease.net/evs/volkswagen-id3
-Volvo EX40,3,DE,411,381 EUR,LeasingMarkt.de,NL,754,679,https://evlease.net/evs/volvo-ex40
+status,correction,corrected_tables
+superseded,The original five-market tables mixed earlier observations with newer ones. Some missing initial payments were treated as zero and some first rentals were counted twice. The revised data leaves incomplete payment schedules blank.,https://github.com/founden-bot/ev-lease-benchmark-2026/tree/main/releases/2026-12-14-v2/

@@ -1,0 +1,108 @@
+market,product,currency,pricing,upfront_basis,model,listings,models,measure,minimum,median,maximum,example_low,example_high,comparison
+DE,business-lease,EUR,ex. MwSt,unknown,Alpine A290,2,1,advertised,277,296.49,315.97,lm-de-13436365-biz,lm-de-12577513-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Alpine A390,2,1,advertised,441.68,495.34,549,lm-de-12566103-biz,lm-de-13428791-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Audi A2 e-tron,1,1,advertised,385.71,385.71,385.71,lm-de-13206920-biz,lm-de-13206920-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Audi A6 e-tron,20,1,advertised,427.73,499.58,699,lm-de-13140074-biz,lm-de-13035070-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Audi Q4 e-tron,8,1,advertised,360.5,398.58,452.94,lm-de-13103078-biz,lm-de-13183290-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Audi Q6 e-tron,12,1,advertised,436.13,556.31,694.12,lm-de-13140071-biz,lm-de-13391053-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Audi S6 e-tron,5,1,advertised,549.58,560.50,839,lm-de-13294098-biz,lm-de-13374256-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,BMW i3,2,1,advertised,671.43,685.22,699,lm-de-13285538-biz,lm-de-13271701-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,BMW i4,2,1,advertised,503.36,526.89,550.42,lm-de-13375464-biz,lm-de-13406435-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,BMW i5,7,1,advertised,450,509.24,700.84,lm-de-13341809-biz,lm-de-13415209-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,BMW i7,5,1,advertised,671.43,856.30,1175.63,lm-de-13409667-biz,lm-de-13281077-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,BMW iX,3,1,advertised,570.59,587.39,769.81,lm-de-13444334-biz,lm-de-12787951-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,BMW iX1,1,1,advertised,363.03,363.03,363.03,lm-de-13305852-biz,lm-de-13305852-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,BMW iX3,2,1,advertised,545.38,642.02,738.66,lm-de-12996845-biz,lm-de-13206673-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Cadillac Lyriq,2,1,advertised,399,399.00,399,lm-de-13417182-biz,lm-de-13453277-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Cupra Born,1,1,advertised,267.23,267.23,267.23,lm-de-13453888-biz,lm-de-13453888-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Cupra Raval,3,1,advertised,251.26,275.63,295.88,lm-de-13378795-biz,lm-de-13391161-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Cupra Tavascan,4,1,advertised,223,409.00,410.92,lm-de-13409962-biz,lm-de-13279326-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Ford Explorer Electric,4,1,advertised,265,285.87,336,lm-de-13349281-biz,lm-de-13015160-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Ford Mustang Mach-E,2,1,advertised,432.4,529.33,626.26,lm-de-12501170-biz,lm-de-13418239-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Genesis Gv70,1,1,advertised,484.81,484.81,484.81,lm-de-13414996-biz,lm-de-13414996-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Hyundai IONIQ 5,7,1,advertised,176.17,261.34,274.88,lm-de-13445185-biz,lm-de-13449954-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Hyundai IONIQ 6,2,1,advertised,448.76,495.91,543.05,lm-de-13414361-biz,lm-de-13028094-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Hyundai IONIQ 9,1,1,advertised,687.39,687.39,687.39,lm-de-13362419-biz,lm-de-13362419-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Hyundai STARIA,1,1,advertised,493.41,493.41,493.41,lm-de-13329088-biz,lm-de-13329088-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Jeep Avenger Electric,2,1,advertised,276.47,289.35,302.22,lm-de-13337070-biz,lm-de-12776591-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Kia EV3,2,1,advertised,289.4,357.31,425.21,lm-de-11616386-biz,lm-de-11561266-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Kia EV4,3,1,advertised,279.83,279.83,398.96,lm-de-13440657-biz,lm-de-13115619-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Kia EV9,2,1,advertised,629.41,637.21,645,lm-de-12149152-biz,lm-de-13046173-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Kia PV5,3,1,advertised,285,347.06,439.5,lm-de-12150323-biz,lm-de-13385898-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Leapmotor B10,1,1,advertised,252.1,252.10,252.1,lm-de-12777287-biz,lm-de-12777287-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Leapmotor C10,2,1,advertised,387.03,401.50,415.97,lm-de-13098814-biz,lm-de-13437738-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Lucid Air,1,1,advertised,428.06,428.06,428.06,lm-de-13262606-biz,lm-de-13262606-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,MG MG4 Electric,2,1,advertised,142.02,180.26,218.49,lm-de-13317244-biz,lm-de-13307623-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,MG MGS5 EV,1,1,advertised,268.07,268.07,268.07,lm-de-13334684-biz,lm-de-13334684-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Mazda 6e,3,1,advertised,306.63,353.64,379.83,lm-de-11808836-biz,lm-de-13322386-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Mercedes-Benz C 400,2,1,advertised,774.07,892.46,1010.84,lm-de-13345513-biz,lm-de-13238689-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Nissan Micra Electric,1,1,advertised,213,213.00,213,lm-de-12818760-biz,lm-de-12818760-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Opel Grandland Electric,5,1,advertised,222.69,289.00,460.5,lm-de-13307910-biz,lm-de-13436147-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Peugeot E-208,1,1,advertised,316.17,316.17,316.17,lm-de-13348751-biz,lm-de-13348751-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Peugeot E-3008,1,1,advertised,301.26,301.26,301.26,lm-de-11816455-biz,lm-de-11816455-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Peugeot E-5008,1,1,advertised,384.11,384.11,384.11,lm-de-11929572-biz,lm-de-11929572-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Polestar 3,1,1,advertised,650.63,650.63,650.63,lm-de-12956321-biz,lm-de-12956321-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Polestar 4,2,1,advertised,399.34,405.48,411.61,lm-de-13154491-biz,lm-de-12612969-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Porsche Macan Electric,1,1,advertised,789.06,789.06,789.06,lm-de-12509151-biz,lm-de-12509151-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Porsche Taycan,1,1,advertised,1469.75,1469.75,1469.75,lm-de-13449772-biz,lm-de-13449772-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Renault Megane E-Tech,2,1,advertised,239.5,292.44,345.37,lm-de-12633326-biz,lm-de-13383953-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Renault Scenic E-Tech,2,1,advertised,325,351.16,377.31,lm-de-13170292-biz,lm-de-13367233-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Skoda Enyaq,1,1,advertised,545.38,545.38,545.38,lm-de-13425016-biz,lm-de-13425016-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Toyota bZ4X,1,1,advertised,335.29,335.29,335.29,lm-de-13169565-biz,lm-de-13169565-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Volkswagen ID. Buzz,2,1,advertised,305,353.76,402.52,lm-de-13379164-biz,lm-de-13444540-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Volkswagen ID. Tiguan,3,1,advertised,352.1,369.00,479,lm-de-13348813-biz,lm-de-13349310-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Volkswagen ID.3,2,1,advertised,226.05,275.03,324,lm-de-13433977-biz,lm-de-13374737-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Volkswagen ID.4,1,1,advertised,300.84,300.84,300.84,lm-de-13406098-biz,lm-de-13406098-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Volkswagen ID.7,10,1,advertised,368.91,421.43,500.84,lm-de-13214668-biz,lm-de-13379768-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Volkswagen ID.Cross,2,1,advertised,283,300.56,318.11,lm-de-13066907-biz,lm-de-13418540-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Volvo EX30,1,1,advertised,304.48,304.48,304.48,lm-de-12163690-biz,lm-de-12163690-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Volvo EX40,2,1,advertised,381.13,415.07,449,lm-de-13376721-biz,lm-de-13293772-biz,https://evlease.net/business-lease
+DE,business-lease,EUR,ex. MwSt,unknown,Škoda Peaq,2,1,advertised,349,476.18,603.36,lm-de-13345052-biz,lm-de-13354799-biz,https://evlease.net/business-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Alfa Romeo Junior Elettrica,1,1,advertised,372.79,372.79,372.79,lm-de-13288979-priv,lm-de-13288979-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Audi A2 e-tron,1,1,advertised,459,459.00,459,lm-de-13206920-priv,lm-de-13206920-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Audi A6 e-tron,6,1,advertised,509,560.00,652,lm-de-13140074-priv,lm-de-13425232-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Audi Q4 e-tron,4,1,advertised,429,492.00,539,lm-de-13103078-priv,lm-de-13183290-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Audi Q6 e-tron,5,1,advertised,519,578.00,826,lm-de-13140071-priv,lm-de-13391053-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Audi S6 e-tron,1,1,advertised,989,989.00,989,lm-de-11204974-priv,lm-de-11204974-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,BMW i3,1,1,advertised,799,799.00,799,lm-de-13285538-priv,lm-de-13285538-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,BMW i4,1,1,advertised,599,599.00,599,lm-de-13375464-priv,lm-de-13375464-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,BMW i5,3,1,advertised,599,669.00,834,lm-de-13415194-priv,lm-de-13415209-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,BMW i7,2,1,advertised,799,829.00,859,lm-de-13409667-priv,lm-de-13375946-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,BMW iX,1,1,advertised,699,699.00,699,lm-de-13379780-priv,lm-de-13379780-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,BMW iX1,1,1,advertised,432,432.00,432,lm-de-13305852-priv,lm-de-13305852-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,BMW iX3,1,1,advertised,649,649.00,649,lm-de-12996845-priv,lm-de-12996845-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Cupra Born,1,1,advertised,318,318.00,318,lm-de-13453888-priv,lm-de-13453888-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Cupra Raval,3,1,advertised,299,309.00,328,lm-de-13378795-priv,lm-de-12863358-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Cupra Tavascan,1,1,advertised,565,565.00,565,lm-de-13413832-priv,lm-de-13413832-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Fiat Grande Panda Electric,1,1,advertised,227.89,227.89,227.89,lm-de-13342500-priv,lm-de-13342500-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Ford Explorer Electric,1,1,advertised,326,326.00,326,lm-de-13445000-priv,lm-de-13445000-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Hyundai IONIQ 3,1,1,advertised,289,289.00,289,lm-de-13362361-priv,lm-de-13362361-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Jeep Avenger Electric,2,1,advertised,319,324.00,329,lm-de-13451900-priv,lm-de-13337070-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Kia EV2,1,1,advertised,315,315.00,315,lm-de-13134995-priv,lm-de-13134995-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Kia EV3,2,1,advertised,360,433.00,506,lm-de-13065874-priv,lm-de-11561266-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Kia EV4,3,1,advertised,311.06,333.00,333,lm-de-12579775-priv,lm-de-13444217-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Kia EV9,1,1,advertised,749,749.00,749,lm-de-12149152-priv,lm-de-12149152-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Kia PV5,2,1,advertised,439,478.03,517.06,lm-de-13444555-priv,lm-de-13296902-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Leapmotor B10,1,1,advertised,300,300.00,300,lm-de-12777287-priv,lm-de-12777287-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Leapmotor C10,2,1,advertised,460.57,477.79,495,lm-de-13098814-priv,lm-de-13437738-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Lucid Air,1,1,advertised,509.39,509.39,509.39,lm-de-13262606-priv,lm-de-13262606-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,MG MG4 Electric,1,1,advertised,169,169.00,169,lm-de-13317244-priv,lm-de-13317244-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,MG MGS5 EV,3,1,advertised,263.37,319.00,319.02,lm-de-12567672-priv,lm-de-13057031-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Mazda 6e,3,1,advertised,364.89,399.00,452,lm-de-11808836-priv,lm-de-13322386-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Opel Grandland Electric,1,1,advertised,379,379.00,379,lm-de-13451810-priv,lm-de-13451810-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Peugeot E-2008,1,1,advertised,311.41,311.41,311.41,lm-de-13453662-priv,lm-de-13453662-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Polestar 4,1,1,advertised,511.4,511.40,511.4,lm-de-13154328-priv,lm-de-13154328-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Porsche Macan Electric,1,1,advertised,938.98,938.98,938.98,lm-de-12509151-priv,lm-de-12509151-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Porsche Taycan,1,1,advertised,1749,1749.00,1749,lm-de-13449772-priv,lm-de-13449772-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Renault Megane E-Tech,2,1,advertised,285,348.00,410.99,lm-de-12633326-priv,lm-de-13383953-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Skoda Enyaq,1,1,advertised,649,649.00,649,lm-de-13425016-priv,lm-de-13425016-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Toyota C-HR+,3,1,advertised,318,369.54,450,lm-de-13362793-priv,lm-de-12961194-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Toyota bZ4X,1,1,advertised,399,399.00,399,lm-de-13169565-priv,lm-de-13169565-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Volkswagen ID. Buzz,2,1,advertised,479,574.50,670,lm-de-13444540-priv,lm-de-13086835-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Volkswagen ID. Tiguan,1,1,advertised,419,419.00,419,lm-de-13348813-priv,lm-de-13348813-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Volkswagen ID.3,1,1,advertised,269,269.00,269,lm-de-13433977-priv,lm-de-13433977-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Volkswagen ID.4,1,1,advertised,358,358.00,358,lm-de-13406098-priv,lm-de-13406098-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Volkswagen ID.7,5,1,advertised,444,472.00,508,lm-de-12929393-priv,lm-de-13366151-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Volkswagen ID.Cross,6,1,advertised,319,347.89,399,lm-de-13448205-priv,lm-de-13411782-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,Volvo EX30,2,1,advertised,362.33,386.69,411.05,lm-de-12163690-priv,lm-de-13417653-priv,https://evlease.net/private-lease
+DE,private-lease,EUR,incl. MwSt,unknown,XPENG G6,1,1,advertised,515,515.00,515,lm-de-12689264-priv,lm-de-12689264-priv,https://evlease.net/private-lease

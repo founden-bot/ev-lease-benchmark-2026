@@ -1,0 +1,19 @@
+market,product,currency,pricing,upfront_basis,listings,models,measure,minimum,median,maximum,example_low,example_high,comparison
+AT,private-lease,EUR,Starting price,unknown,1,1,advertised,369,369.00,369,live-at-ford-mustang-mach-e,live-at-ford-mustang-mach-e,https://evlease.net/private-lease
+BE,business-lease,EUR,Ex. VAT · 20% upfront,unknown,2,1,advertised,190,220.00,250,live-be-renault-renault-5-etech-electric-evolution-120-hp-urban-range,live-be-renault-renault-5-etech-electric-roland-garros-150-hp-comfort-range,https://evlease.net/business-lease
+BE,business-lease,EUR,Ex. VAT · 21% upfront,unknown,1,1,advertised,220,220.00,220,live-be-renault-renault-5-etech-electric-techno-150-hp-comfort-range,live-be-renault-renault-5-etech-electric-techno-150-hp-comfort-range,https://evlease.net/business-lease
+CH,private-lease,CHF,CHF lease,additional,136,45,advertised,176,477.50,1111,gowago-ch-XP9WE2BH6N3Q,gowago-ch-BD1F42C5,https://evlease.net/private-lease
+DE,business-lease,EUR,ex. MwSt,unknown,169,59,advertised,142.02,432.40,1469.75,lm-de-13317244-biz,lm-de-13449772-biz,https://evlease.net/business-lease
+DE,private-lease,EUR,incl. MwSt,unknown,89,48,advertised,169,448.00,1749,lm-de-13317244-priv,lm-de-13449772-priv,https://evlease.net/private-lease
+DK,private-lease,DKK,Private lease,additional,22,11,advertised,3300,4375.00,8450,live-dk-55343,live-dk-51449,https://evlease.net/private-lease
+ES,private-lease,EUR,IVA incluido,additional,1,1,advertised,449,449.00,449,live-es-rentingfinders-ev3-earth,live-es-rentingfinders-ev3-earth,https://evlease.net/private-lease
+FR,private-lease,EUR,Requires CEE grant,first_included,1,1,advertised,170,170.00,170,live-fr-renault-5-evolution,live-fr-renault-5-evolution,https://evlease.net/private-lease
+IE,business-lease,EUR,Inc. VAT,unknown,2,2,advertised,536.31,600.70,665.09,live-ie-ayvens-renault-megane-etech,live-ie-ayvens-skoda-enyaq,https://evlease.net/business-lease
+IT,private-lease,EUR,IVA inclusa,additional,1,1,advertised,292,292.00,292,live-it-leasys-c3,live-it-leasys-c3,https://evlease.net/private-lease
+NL,business-lease,EUR,Starting price,unknown,92,17,advertised,478,607.50,1550,live-nl-eal-volkswagen-id3-pure,live-nl-eal-audi-audi-e-tron-95kwh-advanced-blauw,https://evlease.net/business-lease
+NO,private-lease,NOK,Private lease,additional,4,4,advertised,3490,6490.00,7749,live-no-bilia-ix1,live-no-bilia-ix,https://evlease.net/private-lease
+SE,private-lease,SEK,Variable rate · Fees extra,unknown,2,2,advertised,3490,4140.00,4790,live-se-renault-renault-5,live-se-renault-scenic,https://evlease.net/private-lease
+UK,private-lease,GBP,incl. VAT,first_included,21,21,advertised,229,439.00,849,live-octo-pch-dacia-spring,live-octo-pch-porsche-taycan,https://evlease.net/private-lease
+UK,salary-sacrifice,GBP,Scheme illustration,unknown,78,78,advertised,251.92,544.39,1366.2,live-octo-ss-citroen-e-c3,live-octo-ss-porsche-taycan,https://evlease.net/salary-sacrifice
+US,private-lease,USD,Normalized to $0 down,normalized,22,22,advertised,448,668.00,1525,live-us-oem-kia-ev3,live-us-oem-bmw-i7,https://evlease.net/private-lease
+US,private-lease,USD,Pre-tax,first_included,1,1,advertised,469,469.00,469,live-lh-473080,live-lh-473080,https://evlease.net/private-lease
