@@ -59,3 +59,9 @@ CC BY 4.0. Credit EVLease.net and the dated edition.
 - **Aanbieders vergelijken:** [25 Nederlandse private lease-aanbieders](https://evlease.net/nl/private-lease/aanbieders)
 - **Benchmark bestanden in deze repository:** [`nl-private-lease-ev-december-2026.md`](./nl-private-lease-ev-december-2026.md) · [`nl-private-lease-ev-december-2026.csv`](./nl-private-lease-ev-december-2026.csv) · [`nl-private-lease-ev-december-2026.json`](./nl-private-lease-ev-december-2026.json)
 - **Live open data (CC BY 4.0):** `https://evlease.net/data/nl-private-lease-ev.csv` · `https://evlease.net/data/nl-private-lease-ev.json`
+
+## UK EV Salary Sacrifice & 4% BiK Price Index (December 2026)
+
+- **78 verified UK electric cars** from **£251.92/mo** (Citroen e-C3; median **£544.38/mo**, 7 under £350/mo, 26 under £450/mo) under the 2026/27 4% Benefit-in-Kind rate.
+- Report & tables: [`uk-ev-salary-sacrifice-2026-27.md`](uk-ev-salary-sacrifice-2026-27.md) · CSV: [`uk-ev-salary-sacrifice-2026-27.csv`](uk-ev-salary-sacrifice-2026-27.csv) · JSON: [`uk-ev-salary-sacrifice-2026-27.json`](uk-ev-salary-sacrifice-2026-27.json)
+- Zenodo DOI: [10.5281/zenodo.25292517](https://doi.org/10.5281/zenodo.25292517) · Live interactive comparison & payroll tax calculator: [evlease.net/salary-sacrifice](https://evlease.net/salary-sacrifice) ([UK guide](https://evlease.net/countries/uk))
