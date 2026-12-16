@@ -50,3 +50,12 @@ Only 187 of 645 vehicle listings disclose enough information for a monthly compa
 The original five-market tables mixed earlier observations with newer ones. Some missing initial payments were treated as zero and some first rentals were counted twice. The revised data leaves incomplete payment schedules blank. The original files remain available in the repository history for reproducibility. Use the current edition for analysis.
 
 CC BY 4.0. Credit EVLease.net and the dated edition.
+
+## Nederland: Private Lease Elektrische Auto Prijsindex (December 2026)
+
+- **Volledig overzicht (Nederlands):** [EVLease.net — Private lease elektrische auto vergelijken](https://evlease.net/nl/private-lease) (201 geverifieerde prijzen, 73 elektrische auto's, 25 Nederlandse aanbieders, vanaf € 259 p/m)
+- **Aanbiedingen & acties:** [Elektrische auto private lease aanbieding](https://evlease.net/nl/private-lease/aanbieding)
+- **Occasions:** [Private lease elektrische auto occasion](https://evlease.net/nl/private-lease/occasion) (42 gebruikte elektrische auto's)
+- **Aanbieders vergelijken:** [25 Nederlandse private lease-aanbieders](https://evlease.net/nl/private-lease/aanbieders)
+- **Benchmark bestanden in deze repository:** [`nl-private-lease-ev-december-2026.md`](./nl-private-lease-ev-december-2026.md) · [`nl-private-lease-ev-december-2026.csv`](./nl-private-lease-ev-december-2026.csv) · [`nl-private-lease-ev-december-2026.json`](./nl-private-lease-ev-december-2026.json)
+- **Live open data (CC BY 4.0):** `https://evlease.net/data/nl-private-lease-ev.csv` · `https://evlease.net/data/nl-private-lease-ev.json`
