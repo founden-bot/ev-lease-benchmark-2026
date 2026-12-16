@@ -62,6 +62,6 @@ CC BY 4.0. Credit EVLease.net and the dated edition.
 
 ## UK EV Salary Sacrifice & 4% BiK Price Index (December 2026)
 
-- **78 verified UK electric cars** from **£251.92/mo** (Citroen e-C3; median **£544.38/mo**, 7 under £350/mo, 26 under £450/mo) under the 2026/27 4% Benefit-in-Kind rate.
+- **114 verified UK electric cars** from **£196.20/mo** (Leapmotor T03; median **£525.74/mo**, 16 under £350/mo, 44 under £450/mo) under the 2026/27 4% Benefit-in-Kind rate.
 - Report & tables: [`uk-ev-salary-sacrifice-2026-27.md`](uk-ev-salary-sacrifice-2026-27.md) · CSV: [`uk-ev-salary-sacrifice-2026-27.csv`](uk-ev-salary-sacrifice-2026-27.csv) · JSON: [`uk-ev-salary-sacrifice-2026-27.json`](uk-ev-salary-sacrifice-2026-27.json)
 - Zenodo DOI: [10.5281/zenodo.25292517](https://doi.org/10.5281/zenodo.25292517) · Live interactive comparison & payroll tax calculator: [evlease.net/salary-sacrifice](https://evlease.net/salary-sacrifice) ([UK guide](https://evlease.net/countries/uk))
