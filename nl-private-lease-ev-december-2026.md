@@ -2,20 +2,20 @@
 
 > **Bron:** [EVLease.net — Private lease elektrische auto vergelijken](https://evlease.net/nl/private-lease)  
 > **Peildatum:** 16 december 2026 (2026-12-16)  
-> **Dekking:** 232 geverifieerde prijzen (183 nieuw, 49 occasions) · 73 elektrische auto's · 26 Nederlandse aanbieders  
+> **Dekking:** 255 geverifieerde prijzen (200 nieuw, 55 occasions) · 82 elektrische auto's · 26 Nederlandse aanbieders  
 > **Licentie:** CC BY 4.0 · Live open data: [CSV](https://evlease.net/data/nl-private-lease-ev.csv) · [JSON](https://evlease.net/data/nl-private-lease-ev.json) · [Zenodo DOI 10.5281/zenodo.25290913](https://zenodo.org/record/25290913)
 
 Elke prijs in deze dataset is rechtstreeks gelezen op de eigen private lease-pagina van de betreffende Nederlandse aanbieder of importeur, inclusief looptijd (maanden), kilometrage per jaar en btw-vermelding.
 
 ## Overzicht categorieën op EVLease.net
 
-- [Alle nieuwe elektrische auto's (71 modellen, vanaf € 259 p/m)](https://evlease.net/nl/private-lease)
-- [Elektrische auto private lease aanbiedingen (13 lopende acties)](https://evlease.net/nl/private-lease/aanbieding)
+- [Alle nieuwe elektrische auto's (79 modellen, vanaf € 259 p/m)](https://evlease.net/nl/private-lease)
+- [Elektrische auto private lease aanbiedingen (14 lopende acties)](https://evlease.net/nl/private-lease/aanbieding)
 - [Elektrische auto: private lease of kopen? (koopprijs vs. totaalbedrag)](https://evlease.net/nl/private-lease/of-kopen)
-- [Elektrische auto private lease occasions (49 gebruikte auto's, vanaf € 304 p/m)](https://evlease.net/nl/private-lease/occasion)
-- [Elektrische SUV private lease (45 modellen, vanaf € 319 p/m)](https://evlease.net/nl/private-lease/elektrische-suv)
-- [Elektrische auto private lease met trekhaak (53 modellen met trekgewicht)](https://evlease.net/nl/private-lease/met-trekhaak)
-- [Kleine elektrische auto private lease (29 segment A/B modellen, vanaf € 259 p/m)](https://evlease.net/nl/private-lease/kleine-elektrische-auto)
+- [Elektrische auto private lease occasions (55 gebruikte auto's, vanaf € 304 p/m)](https://evlease.net/nl/private-lease/occasion)
+- [Elektrische SUV private lease (50 modellen, vanaf € 319 p/m)](https://evlease.net/nl/private-lease/elektrische-suv)
+- [Elektrische auto private lease met trekhaak (59 modellen met trekgewicht)](https://evlease.net/nl/private-lease/met-trekhaak)
+- [Kleine elektrische auto private lease (35 segment A/B modellen, vanaf € 259 p/m)](https://evlease.net/nl/private-lease/kleine-elektrische-auto)
 - [Elektrische 7-zitter private lease (5 modellen)](https://evlease.net/nl/private-lease/7-zitter)
 - [Alle 26 Nederlandse private lease-aanbieders vergeleken](https://evlease.net/nl/private-lease/aanbieders)
 
@@ -26,29 +26,30 @@ Elke prijs in deze dataset is rechtstreeks gelezen op de eigen private lease-pag
 | 1 | Leapmotor T03 | € 259 | Broekhuis | 72 maanden, 5.000 km per jaar | € 18.648 | [Prijzen (5)](https://evlease.net/nl/private-lease/leapmotor-t03) |
 | 2 | Citroen e-C3 | € 299 | Broekhuis | 72 maanden, 5.000 km per jaar | € 21.528 | [Prijzen (4)](https://evlease.net/nl/private-lease/citroen-e-c3) |
 | 3 | Hyundai Inster | € 319 | Hyundai Private Lease | 72 maanden, 5.000 km per jaar | € 22.968 | [Prijzen (5)](https://evlease.net/nl/private-lease/hyundai-inster) |
-| 4 | Dacia Spring | € 339 | Dacia Private Lease | 72 maanden, 5.000 km per jaar | € 24.408 | [Prijzen (3)](https://evlease.net/nl/private-lease/dacia-spring) |
-| 5 | Opel Frontera Electric | € 349 | Broekhuis | 72 maanden, 5.000 km per jaar | € 25.128 | [Prijzen (6)](https://evlease.net/nl/private-lease/opel-frontera-electric) |
-| 6 | BYD Dolphin Surf | € 369 | ANWB Private Lease | 72 maanden, 5.000 km per jaar | € 26.568 | [Prijzen (3)](https://evlease.net/nl/private-lease/byd-dolphin-surf) |
-| 7 | Fiat Grande Panda Electric | € 369 | ANWB Private Lease | 72 maanden, 5.000 km per jaar | € 26.568 | [Prijzen (2)](https://evlease.net/nl/private-lease/fiat-grande-panda) |
-| 8 | Leapmotor B03X | € 384 | Van Mossel Autolease | 72 maanden, 5.000 km per jaar | € 27.648 | [Prijzen (5)](https://evlease.net/nl/private-lease/leapmotor-b03x) |
-| 9 | Nissan Micra Electric | € 389 | Nissan Private Lease | 72 maanden, 5.000 km per jaar | € 28.008 | [Prijzen (4)](https://evlease.net/nl/private-lease/nissan-micra-electric) |
-| 10 | Renault 5 E-Tech | € 394 | Renault Private Lease | 72 maanden, 5.000 km per jaar | € 28.368 | [Prijzen (3)](https://evlease.net/nl/private-lease/renault-5-etech) |
-| 11 | Citroen e-C3 Aircross | € 399 | Broekhuis | 72 maanden, 5.000 km per jaar | € 28.728 | [Prijzen (4)](https://evlease.net/nl/private-lease/citroen-e-c3-aircross) |
-| 12 | Cupra Raval | € 399 | Broekhuis | 60 maanden, 5.000 km per jaar | € 23.940 | [Prijzen (2)](https://evlease.net/nl/private-lease/cupra-raval) |
-| 13 | Hyundai IONIQ 3 | € 399 | Broekhuis | 72 maanden, 5.000 km per jaar | € 28.728 | [Prijzen (5)](https://evlease.net/nl/private-lease/hyundai-ioniq-3) |
-| 14 | Kia EV2 | € 399 | Kia Private Lease | 60 maanden, 5.000 km per jaar | € 23.940 | [Prijzen (5)](https://evlease.net/nl/private-lease/kia-ev2) |
-| 15 | Leapmotor B05 | € 409 | Van Mossel Autolease | 72 maanden, 5.000 km per jaar | € 29.448 | [Prijzen (5)](https://evlease.net/nl/private-lease/leapmotor-b05) |
-| 16 | Fiat 500e | € 416 | Fiat Private Lease | 48 maanden, 10.000 km per jaar | € 19.968 | [Prijzen (1)](https://evlease.net/nl/private-lease/fiat-500e) |
-| 17 | Peugeot E-208 | € 419 | Van Mossel Autolease | 72 maanden, 5.000 km per jaar | € 30.168 | [Prijzen (5)](https://evlease.net/nl/private-lease/peugeot-e-208) |
-| 18 | Hyundai Kona Electric | € 439 | Broekhuis | 72 maanden, 5.000 km per jaar | € 31.608 | [Prijzen (5)](https://evlease.net/nl/private-lease/hyundai-kona-electric) |
-| 19 | Opel Corsa Electric | € 439 | DirectLease | 60 maanden, 12.000 km per jaar | € 26.340 | [Prijzen (5)](https://evlease.net/nl/private-lease/opel-corsa-electric) |
-| 20 | Volkswagen ID.Cross | € 439 | Volkswagen Private Lease | 60 maanden, 5.000 km per jaar | € 26.340 | [Prijzen (3)](https://evlease.net/nl/private-lease/volkswagen-id-cross) |
+| 4 | Renault Twingo E-Tech | € 334 | Van Mossel Autolease | 72 maanden, 5.000 km per jaar | € 24.048 | [Prijzen (3)](https://evlease.net/nl/private-lease/renault-twingo-etech) |
+| 5 | Dacia Spring | € 339 | Dacia Private Lease | 72 maanden, 5.000 km per jaar | € 24.408 | [Prijzen (3)](https://evlease.net/nl/private-lease/dacia-spring) |
+| 6 | Opel Frontera Electric | € 349 | Broekhuis | 72 maanden, 5.000 km per jaar | € 25.128 | [Prijzen (6)](https://evlease.net/nl/private-lease/opel-frontera-electric) |
+| 7 | BYD Dolphin Surf | € 369 | ANWB Private Lease | 72 maanden, 5.000 km per jaar | € 26.568 | [Prijzen (3)](https://evlease.net/nl/private-lease/byd-dolphin-surf) |
+| 8 | Fiat Grande Panda Electric | € 369 | ANWB Private Lease | 72 maanden, 5.000 km per jaar | € 26.568 | [Prijzen (2)](https://evlease.net/nl/private-lease/fiat-grande-panda) |
+| 9 | Skoda Epiq | € 379 | Broekhuis | 72 maanden, 5.000 km per jaar | € 27.288 | [Prijzen (3)](https://evlease.net/nl/private-lease/skoda-epiq) |
+| 10 | Leapmotor B03X | € 384 | Van Mossel Autolease | 72 maanden, 5.000 km per jaar | € 27.648 | [Prijzen (5)](https://evlease.net/nl/private-lease/leapmotor-b03x) |
+| 11 | Nissan Micra Electric | € 389 | Nissan Private Lease | 72 maanden, 5.000 km per jaar | € 28.008 | [Prijzen (4)](https://evlease.net/nl/private-lease/nissan-micra-electric) |
+| 12 | Renault 5 E-Tech | € 394 | Renault Private Lease | 72 maanden, 5.000 km per jaar | € 28.368 | [Prijzen (3)](https://evlease.net/nl/private-lease/renault-5-etech) |
+| 13 | Citroen e-C3 Aircross | € 399 | Broekhuis | 72 maanden, 5.000 km per jaar | € 28.728 | [Prijzen (4)](https://evlease.net/nl/private-lease/citroen-e-c3-aircross) |
+| 14 | Cupra Raval | € 399 | Broekhuis | 60 maanden, 5.000 km per jaar | € 23.940 | [Prijzen (2)](https://evlease.net/nl/private-lease/cupra-raval) |
+| 15 | Hyundai IONIQ 3 | € 399 | Broekhuis | 72 maanden, 5.000 km per jaar | € 28.728 | [Prijzen (5)](https://evlease.net/nl/private-lease/hyundai-ioniq-3) |
+| 16 | Kia EV2 | € 399 | Kia Private Lease | 60 maanden, 5.000 km per jaar | € 23.940 | [Prijzen (5)](https://evlease.net/nl/private-lease/kia-ev2) |
+| 17 | Leapmotor B05 | € 409 | Van Mossel Autolease | 72 maanden, 5.000 km per jaar | € 29.448 | [Prijzen (5)](https://evlease.net/nl/private-lease/leapmotor-b05) |
+| 18 | Fiat 500e | € 416 | Fiat Private Lease | 48 maanden, 10.000 km per jaar | € 19.968 | [Prijzen (1)](https://evlease.net/nl/private-lease/fiat-500e) |
+| 19 | Peugeot E-208 | € 419 | Van Mossel Autolease | 72 maanden, 5.000 km per jaar | € 30.168 | [Prijzen (5)](https://evlease.net/nl/private-lease/peugeot-e-208) |
+| 20 | Renault 4 E-Tech | € 424 | Van Mossel Autolease | 72 maanden, 5.000 km per jaar | € 30.528 | [Prijzen (2)](https://evlease.net/nl/private-lease/renault-4-etech) |
 
-## Lopende private lease-acties en kortingen (13)
+## Lopende private lease-acties en kortingen (14)
 
 | Model | Actieprijs p/m | Aanbieder | Vermelde actie | Contract | Pagina |
 |---|---:|---|---|---|---|
 | Opel Frontera Electric | € 379 | Van Mossel Autolease | Actiekorting € 20 p/m | 72 maanden, 5.000 km per jaar | [Bekijk](https://evlease.net/nl/private-lease/opel-frontera-electric) |
+| Renault Twingo E-Tech | € 384 | DirectLease | Actieprijs van € 399 voor € 384 | 60 maanden, 12.000 km per jaar | [Bekijk](https://evlease.net/nl/private-lease/renault-twingo-etech) |
 | Nissan Micra Electric | € 389 | Nissan Private Lease | Introductieaanbieding | 72 maanden, 5.000 km per jaar | [Bekijk](https://evlease.net/nl/private-lease/nissan-micra-electric) |
 | Leapmotor B05 | € 409 | Van Mossel Autolease | Actiekorting € 20 p/m | 72 maanden, 5.000 km per jaar | [Bekijk](https://evlease.net/nl/private-lease/leapmotor-b05) |
 | Opel Corsa Electric | € 439 | DirectLease | Actieprijs van € 479 voor € 439 | 60 maanden, 12.000 km per jaar | [Bekijk](https://evlease.net/nl/private-lease/opel-corsa-electric) |
@@ -66,14 +67,14 @@ Elke prijs in deze dataset is rechtstreeks gelezen op de eigen private lease-pag
 
 | Aanbieder | Nieuwe EV's | Occasions | Laagste nieuwe prijs | Overzicht |
 |---|---:|---:|---:|---|
-| Broekhuis | 18 | 0 | € 259 | [Broekhuis](https://evlease.net/nl/private-lease/aanbieders/broekhuis) |
-| Van Mossel Autolease | 36 | 0 | € 299 | [Van Mossel Autolease](https://evlease.net/nl/private-lease/aanbieders/van-mossel) |
+| Broekhuis | 20 | 0 | € 259 | [Broekhuis](https://evlease.net/nl/private-lease/aanbieders/broekhuis) |
+| Van Mossel Autolease | 43 | 0 | € 299 | [Van Mossel Autolease](https://evlease.net/nl/private-lease/aanbieders/van-mossel) |
 | Leapmotor Private Lease | 5 | 0 | € 299 | [Leapmotor Private Lease](https://evlease.net/nl/private-lease/aanbieders/leapmotor) |
 | ANWB Private Lease | 4 | 0 | € 309 | [ANWB Private Lease](https://evlease.net/nl/private-lease/aanbieders/anwb) |
 | Hyundai Private Lease | 6 | 0 | € 319 | [Hyundai Private Lease](https://evlease.net/nl/private-lease/aanbieders/hyundai) |
 | Dacia Private Lease | 1 | 0 | € 339 | [Aanbieders](https://evlease.net/nl/private-lease/aanbieders) |
-| JustLease | 22 | 22 | € 341 | [JustLease](https://evlease.net/nl/private-lease/aanbieders/justlease) |
-| DirectLease | 24 | 8 | € 349 | [DirectLease](https://evlease.net/nl/private-lease/aanbieders/directlease) |
+| JustLease | 27 | 28 | € 341 | [JustLease](https://evlease.net/nl/private-lease/aanbieders/justlease) |
+| DirectLease | 27 | 8 | € 349 | [DirectLease](https://evlease.net/nl/private-lease/aanbieders/directlease) |
 | BYD Private Lease | 4 | 0 | € 384 | [BYD Private Lease](https://evlease.net/nl/private-lease/aanbieders/byd) |
 | Nissan Private Lease | 3 | 0 | € 389 | [Nissan Private Lease](https://evlease.net/nl/private-lease/aanbieders/nissan) |
 | Renault Private Lease | 3 | 0 | € 394 | [Renault Private Lease](https://evlease.net/nl/private-lease/aanbieders/renault) |
@@ -110,7 +111,7 @@ Elke prijs in deze dataset is rechtstreeks gelezen op de eigen private lease-pag
 
 ## Methodologie en BKR-registratie
 
-- **Bronverificatie:** Alle 232 prijzen zijn rechtstreeks uitgelezen van de officiële private lease-pagina's van de aanbieders (gelezen op 16 december 2026).
+- **Bronverificatie:** Alle 255 prijzen zijn rechtstreeks uitgelezen van de officiële private lease-pagina's van de aanbieders (gelezen op 16 december 2026).
 - **BKR-registratie:** Een private lease-overeenkomst wordt in Nederland voor 100% geregistreerd bij het BKR op basis van `looptijd × maandbedrag`.
 - **Laadpaal:** Geen van de gelezen Nederlandse private lease-aanbieders neemt een thuislaadpaal op in het standaard maandbedrag.
 - **Live updates:** De actuele prijzen worden automatisch ververst op [EVLease.net/nl/private-lease](https://evlease.net/nl/private-lease) en zijn als open data (CC BY 4.0) beschikbaar via [CSV](https://evlease.net/data/nl-private-lease-ev.csv) en [JSON](https://evlease.net/data/nl-private-lease-ev.json).
