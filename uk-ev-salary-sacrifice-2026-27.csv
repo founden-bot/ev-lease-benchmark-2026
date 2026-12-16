@@ -1,0 +1,79 @@
+model_slug,make,model_name,body_style,provider_slug,provider_name,monthly_gbp,bik_rate_2026_27_pct,real_range_miles,battery_kwh,fast_charge_kw,verified_on,source_host,evlease_model_url,evlease_hub_url
+citroen-e-c3,Citroen,Citroen e-C3,Hatchback,octopus-ev,Octopus Electric Vehicles,251.92,4,109,29.8,30,2026-12-14,octopusev.com,https://evlease.net/evs/citroen-e-c3,https://evlease.net/salary-sacrifice
+fiat-grande-panda,Fiat,Fiat Grande Panda Electric,Hatchback,octopus-ev,Octopus Electric Vehicles,264.34,4,158,43.8,62,2026-12-14,octopusev.com,https://evlease.net/evs/fiat-grande-panda,https://evlease.net/salary-sacrifice
+dacia-spring,Dacia,Dacia Spring,Hatchback,octopus-ev,Octopus Electric Vehicles,300.00,4,103,24,35,2026-12-14,octopusev.com,https://evlease.net/evs/dacia-spring,https://evlease.net/salary-sacrifice
+leapmotor-b10,Leapmotor,Leapmotor B10,Crossover,octopus-ev,Octopus Electric Vehicles,304.56,4,224,65,110,2026-12-14,octopusev.com,https://evlease.net/evs/leapmotor-b10,https://evlease.net/salary-sacrifice
+nissan-micra-electric,Nissan,Nissan Micra Electric,Hatchback,octopus-ev,Octopus Electric Vehicles,314.98,4,165,40,55,2026-12-14,octopusev.com,https://evlease.net/evs/nissan-micra-electric,https://evlease.net/salary-sacrifice
+peugeot-e-2008,Peugeot,Peugeot E-2008,Crossover,octopus-ev,Octopus Electric Vehicles,325.42,4,186,50.8,79,2026-12-14,octopusev.com,https://evlease.net/evs/peugeot-e-2008,https://evlease.net/salary-sacrifice
+opel-corsa-electric,Opel,Opel Corsa Electric,Hatchback,octopus-ev,Octopus Electric Vehicles,329.72,4,180,46.3,74,2026-12-14,octopusev.com,https://evlease.net/evs/opel-corsa-electric,https://evlease.net/salary-sacrifice
+mg-s5-ev,MG,MG MGS5 EV,SUV,octopus-ev,Octopus Electric Vehicles,361.99,4,227,62.1,90,2026-12-14,octopusev.com,https://evlease.net/evs/mg-s5-ev,https://evlease.net/salary-sacrifice
+byd-atto-3,BYD,BYD Atto 3,Crossover,octopus-ev,Octopus Electric Vehicles,367.93,4,252,74.8,130,2026-12-14,octopusev.com,https://evlease.net/evs/byd-atto-3,https://evlease.net/salary-sacrifice
+alpine-a290,Alpine,Alpine A290,Hatchback,octopus-ev,Octopus Electric Vehicles,381.64,4,193,52,75,2026-12-14,octopusev.com,https://evlease.net/evs/alpine-a290,https://evlease.net/salary-sacrifice
+renault-5-etech,Renault,Renault 5 E-Tech,Hatchback,octopus-ev,Octopus Electric Vehicles,385.60,4,,,,2026-12-14,octopusev.com,https://evlease.net/evs/renault-5-etech,https://evlease.net/salary-sacrifice
+renault-megane-etech,Renault,Renault Megane E-Tech,Hatchback,octopus-ev,Octopus Electric Vehicles,389.79,4,261,67,110,2026-12-14,octopusev.com,https://evlease.net/evs/renault-megane-etech,https://evlease.net/salary-sacrifice
+cupra-raval,Cupra,Cupra Raval,Hatchback,octopus-ev,Octopus Electric Vehicles,390.76,4,214,51.7,95,2026-12-14,octopusev.com,https://evlease.net/evs/cupra-raval,https://evlease.net/salary-sacrifice
+hyundai-inster,Hyundai,Hyundai Inster,SUV,octopus-ev,Octopus Electric Vehicles,393.00,4,158,39,60,2026-12-14,octopusev.com,https://evlease.net/evs/hyundai-inster,https://evlease.net/salary-sacrifice
+kia-ev2,Kia,Kia EV2,SUV,octopus-ev,Octopus Electric Vehicles,395.28,4,224,58,85,2026-12-14,octopusev.com,https://evlease.net/evs/kia-ev2,https://evlease.net/salary-sacrifice
+byd-dolphin,BYD,BYD Dolphin,Hatchback,octopus-ev,Octopus Electric Vehicles,395.84,4,217,60.5,75,2026-12-14,octopusev.com,https://evlease.net/evs/byd-dolphin,https://evlease.net/salary-sacrifice
+renault-scenic-etech,Renault,Renault Scenic E-Tech,SUV,octopus-ev,Octopus Electric Vehicles,397.76,4,311,89,125,2026-12-14,octopusev.com,https://evlease.net/evs/renault-scenic-etech,https://evlease.net/salary-sacrifice
+smart-3,Smart,Smart #3,Crossover,octopus-ev,Octopus Electric Vehicles,398.62,4,165,47,70,2026-12-14,octopusev.com,https://evlease.net/evs/smart-3,https://evlease.net/salary-sacrifice
+xpeng-g6,XPENG,XPENG G6,SUV,octopus-ev,Octopus Electric Vehicles,401.92,4,280,80,290,2026-12-14,octopusev.com,https://evlease.net/evs/xpeng-g6,https://evlease.net/salary-sacrifice
+alfa-romeo-junior-elettrica,Alfa Romeo,Alfa Romeo Junior Elettrica,Crossover,octopus-ev,Octopus Electric Vehicles,403.10,4,199,50.8,79,2026-12-14,octopusev.com,https://evlease.net/evs/alfa-romeo-junior-elettrica,https://evlease.net/salary-sacrifice
+volkswagen-id3,Volkswagen,Volkswagen ID.3,Hatchback,octopus-ev,Octopus Electric Vehicles,403.76,4,304,79,115,2026-12-14,octopusev.com,https://evlease.net/evs/volkswagen-id3,https://evlease.net/salary-sacrifice
+byd-atto-2,BYD,BYD Atto 2,Crossover,octopus-ev,Octopus Electric Vehicles,404.32,4,211,64.8,100,2026-12-14,octopusev.com,https://evlease.net/evs/byd-atto-2,https://evlease.net/salary-sacrifice
+peugeot-e-208,Peugeot,Peugeot E-208,Hatchback,octopus-ev,Octopus Electric Vehicles,415.60,4,183,46.3,74,2026-12-14,octopusev.com,https://evlease.net/evs/peugeot-e-208,https://evlease.net/salary-sacrifice
+fiat-600e,Fiat,Fiat 600e,Crossover,octopus-ev,Octopus Electric Vehicles,437.59,4,193,50.8,79,2026-12-14,octopusev.com,https://evlease.net/evs/fiat-600e,https://evlease.net/salary-sacrifice
+mazda-6e,Mazda,Mazda 6e,Sedan,octopus-ev,Octopus Electric Vehicles,438.35,4,292,77,135,2026-12-14,octopusev.com,https://evlease.net/evs/mazda-6e,https://evlease.net/salary-sacrifice
+kia-pv5,Kia,Kia PV5,SUV,octopus-ev,Octopus Electric Vehicles,441.11,4,211,67,75,2026-12-14,octopusev.com,https://evlease.net/evs/kia-pv5,https://evlease.net/salary-sacrifice
+cupra-born,Cupra,Cupra Born,Hatchback,octopus-ev,Octopus Electric Vehicles,453.92,4,301,79,115,2026-12-14,octopusev.com,https://evlease.net/evs/cupra-born,https://evlease.net/salary-sacrifice
+byd-seal,BYD,BYD Seal,Sedan,octopus-ev,Octopus Electric Vehicles,460.72,4,298,82.5,100,2026-12-14,octopusev.com,https://evlease.net/evs/byd-seal,https://evlease.net/salary-sacrifice
+fiat-500e,Fiat,Fiat 500e,Hatchback,octopus-ev,Octopus Electric Vehicles,465.40,4,84,21.3,40,2026-12-14,octopusev.com,https://evlease.net/evs/fiat-500e,https://evlease.net/salary-sacrifice
+skoda-elroq,Skoda,Skoda Elroq,Crossover,octopus-ev,Octopus Electric Vehicles,471.25,4,214,58,95,2026-12-14,octopusev.com,https://evlease.net/evs/skoda-elroq,https://evlease.net/salary-sacrifice
+nissan-ariya,Nissan,Nissan Ariya,SUV,octopus-ev,Octopus Electric Vehicles,476.74,4,280,87,80,2026-12-14,octopusev.com,https://evlease.net/evs/nissan-ariya,https://evlease.net/salary-sacrifice
+hyundai-ioniq-3,Hyundai,Hyundai IONIQ 3,Hatchback,octopus-ev,Octopus Electric Vehicles,478.33,4,230,58,85,2026-12-14,octopusev.com,https://evlease.net/evs/hyundai-ioniq-3,https://evlease.net/salary-sacrifice
+volvo-ex30,Volvo,Volvo EX30,Crossover,octopus-ev,Octopus Electric Vehicles,480.89,4,227,65,101,2026-12-14,octopusev.com,https://evlease.net/evs/volvo-ex30,https://evlease.net/salary-sacrifice
+opel-grandland-electric,Opel,Opel Grandland Electric,SUV,octopus-ev,Octopus Electric Vehicles,495.57,4,233,73,90,2026-12-14,octopusev.com,https://evlease.net/evs/opel-grandland-electric,https://evlease.net/salary-sacrifice
+kia-ev4,Kia,Kia EV4,Hatchback,octopus-ev,Octopus Electric Vehicles,496.71,4,314,78,105,2026-12-14,octopusev.com,https://evlease.net/evs/kia-ev4,https://evlease.net/salary-sacrifice
+kia-ev5,Kia,Kia EV5,SUV,octopus-ev,Octopus Electric Vehicles,503.36,4,255,78,115,2026-12-14,octopusev.com,https://evlease.net/evs/kia-ev5,https://evlease.net/salary-sacrifice
+byd-sealion-7,BYD,BYD Sealion 7,SUV,octopus-ev,Octopus Electric Vehicles,527.96,4,273,91.3,165,2026-12-14,octopusev.com,https://evlease.net/evs/byd-sealion-7,https://evlease.net/salary-sacrifice
+leapmotor-c10,Leapmotor,Leapmotor C10,SUV,octopus-ev,Octopus Electric Vehicles,531.56,4,255,81.9,120,2026-12-14,octopusev.com,https://evlease.net/evs/leapmotor-c10,https://evlease.net/salary-sacrifice
+volvo-ex40,Volvo,Volvo EX40,SUV,octopus-ev,Octopus Electric Vehicles,541.89,4,249,79,110,2026-12-14,octopusev.com,https://evlease.net/evs/volvo-ex40,https://evlease.net/salary-sacrifice
+ford-explorer-ev,Ford,Ford Explorer Electric,SUV,octopus-ev,Octopus Electric Vehicles,546.88,4,280,79,115,2026-12-14,octopusev.com,https://evlease.net/evs/ford-explorer-ev,https://evlease.net/salary-sacrifice
+peugeot-e-3008,Peugeot,Peugeot E-3008,SUV,octopus-ev,Octopus Electric Vehicles,547.00,4,236,73,90,2026-12-14,octopusev.com,https://evlease.net/evs/peugeot-e-3008,https://evlease.net/salary-sacrifice
+toyota-urban-cruiser,Toyota,Toyota Urban Cruiser,SUV,octopus-ev,Octopus Electric Vehicles,548.31,4,168,47.8,45,2026-12-14,octopusev.com,https://evlease.net/evs/toyota-urban-cruiser,https://evlease.net/salary-sacrifice
+toyota-c-hr,Toyota,Toyota C-HR+,Crossover,octopus-ev,Octopus Electric Vehicles,556.94,4,267,72,110,2026-12-14,octopusev.com,https://evlease.net/evs/toyota-c-hr,https://evlease.net/salary-sacrifice
+kia-ev6,Kia,Kia EV6,Crossover,octopus-ev,Octopus Electric Vehicles,557.22,4,273,80,205,2026-12-14,octopusev.com,https://evlease.net/evs/kia-ev6,https://evlease.net/salary-sacrifice
+bmw-ix1,BMW,BMW iX1,SUV,octopus-ev,Octopus Electric Vehicles,557.98,4,249,65.2,95,2026-12-14,octopusev.com,https://evlease.net/evs/bmw-ix1,https://evlease.net/salary-sacrifice
+skoda-enyaq,Skoda,Skoda Enyaq,SUV,octopus-ev,Octopus Electric Vehicles,561.18,4,286,77,115,2026-12-14,octopusev.com,https://evlease.net/evs/skoda-enyaq,https://evlease.net/salary-sacrifice
+hyundai-kona-electric,Hyundai,Hyundai Kona Electric,Crossover,octopus-ev,Octopus Electric Vehicles,562.97,4,242,65.4,79,2026-12-14,octopusev.com,https://evlease.net/evs/hyundai-kona-electric,https://evlease.net/salary-sacrifice
+jeep-avenger-electric,Jeep,Jeep Avenger Electric,Crossover,octopus-ev,Octopus Electric Vehicles,569.30,4,193,50.8,79,2026-12-14,octopusev.com,https://evlease.net/evs/jeep-avenger-electric,https://evlease.net/salary-sacrifice
+peugeot-e-5008,Peugeot,Peugeot E-5008,SUV,octopus-ev,Octopus Electric Vehicles,573.56,4,230,73,90,2026-12-14,octopusev.com,https://evlease.net/evs/peugeot-e-5008,https://evlease.net/salary-sacrifice
+audi-q4-etron,Audi,Audi Q4 e-tron,SUV,octopus-ev,Octopus Electric Vehicles,578.66,4,211,59,95,2026-12-14,octopusev.com,https://evlease.net/evs/audi-q4-etron,https://evlease.net/salary-sacrifice
+polestar-2,Polestar,Polestar 2,Sedan,octopus-ev,Octopus Electric Vehicles,583.16,4,295,79,110,2026-12-14,octopusev.com,https://evlease.net/evs/polestar-2,https://evlease.net/salary-sacrifice
+toyota-bz4x,Toyota,Toyota bZ4X,SUV,octopus-ev,Octopus Electric Vehicles,599.39,4,239,69,110,2026-12-14,octopusev.com,https://evlease.net/evs/toyota-bz4x,https://evlease.net/salary-sacrifice
+volkswagen-id-buzz,Volkswagen,Volkswagen ID. Buzz,SUV,octopus-ev,Octopus Electric Vehicles,620.62,4,242,86,130,2026-12-14,octopusev.com,https://evlease.net/evs/volkswagen-id-buzz,https://evlease.net/salary-sacrifice
+cupra-tavascan,Cupra,Cupra Tavascan,Crossover,octopus-ev,Octopus Electric Vehicles,621.29,4,280,77,115,2026-12-14,octopusev.com,https://evlease.net/evs/cupra-tavascan,https://evlease.net/salary-sacrifice
+tesla-model-3,Tesla,Tesla Model 3,Sedan,octopus-ev,Octopus Electric Vehicles,650.81,4,280,60,110,2026-12-14,octopusev.com,https://evlease.net/evs/tesla-model-3,https://evlease.net/salary-sacrifice
+hyundai-ioniq-6,Hyundai,Hyundai IONIQ 6,Sedan,octopus-ev,Octopus Electric Vehicles,655.74,4,339,80,196,2026-12-14,octopusev.com,https://evlease.net/evs/hyundai-ioniq-6,https://evlease.net/salary-sacrifice
+audi-a2-e-tron,Audi,Audi A2 e-tron,Hatchback,octopus-ev,Octopus Electric Vehicles,667.78,4,233,58,95,2026-12-14,octopusev.com,https://evlease.net/evs/audi-a2-e-tron,https://evlease.net/salary-sacrifice
+ford-mustang-mache,Ford,Ford Mustang Mach-E,SUV,octopus-ev,Octopus Electric Vehicles,671.11,4,295,88,105,2026-12-14,octopusev.com,https://evlease.net/evs/ford-mustang-mache,https://evlease.net/salary-sacrifice
+volkswagen-id7,Volkswagen,Volkswagen ID.7,Sedan,octopus-ev,Octopus Electric Vehicles,672.23,4,326,86,130,2026-12-14,octopusev.com,https://evlease.net/evs/volkswagen-id7,https://evlease.net/salary-sacrifice
+opel-mokka-electric,Opel,Opel Mokka Electric,Crossover,octopus-ev,Octopus Electric Vehicles,676.70,4,177,50.8,79,2026-12-14,octopusev.com,https://evlease.net/evs/opel-mokka-electric,https://evlease.net/salary-sacrifice
+bmw-i5,BMW,BMW i5,Sedan,octopus-ev,Octopus Electric Vehicles,689.71,4,298,81.2,123,2026-12-14,octopusev.com,https://evlease.net/evs/bmw-i5,https://evlease.net/salary-sacrifice
+polestar-4,Polestar,Polestar 4,Crossover,octopus-ev,Octopus Electric Vehicles,709.84,4,298,94,135,2026-12-14,octopusev.com,https://evlease.net/evs/polestar-4,https://evlease.net/salary-sacrifice
+hyundai-ioniq-5,Hyundai,Hyundai IONIQ 5,SUV,octopus-ev,Octopus Electric Vehicles,753.10,4,280,80,196,2026-12-14,octopusev.com,https://evlease.net/evs/hyundai-ioniq-5,https://evlease.net/salary-sacrifice
+hyundai-ioniq-9,Hyundai,Hyundai IONIQ 9,SUV,octopus-ev,Octopus Electric Vehicles,755.57,4,308,106,195,2026-12-14,octopusev.com,https://evlease.net/evs/hyundai-ioniq-9,https://evlease.net/salary-sacrifice
+skoda-peaq,Škoda,Škoda Peaq,SUV,octopus-ev,Octopus Electric Vehicles,755.67,4,311,86,130,2026-12-14,octopusev.com,https://evlease.net/evs/skoda-peaq,https://evlease.net/salary-sacrifice
+audi-q6-etron,Audi,Audi Q6 e-tron,SUV,octopus-ev,Octopus Electric Vehicles,764.94,4,311,94.9,186,2026-12-14,octopusev.com,https://evlease.net/evs/audi-q6-etron,https://evlease.net/salary-sacrifice
+alpine-a390,Alpine,Alpine A390,SUV,octopus-ev,Octopus Electric Vehicles,796.20,4,292,89,120,2026-12-14,octopusev.com,https://evlease.net/evs/alpine-a390,https://evlease.net/salary-sacrifice
+bmw-i3,BMW,BMW i3,Sedan,octopus-ev,Octopus Electric Vehicles,802.90,4,447,108.7,230,2026-12-14,octopusev.com,https://evlease.net/evs/bmw-i3,https://evlease.net/salary-sacrifice
+audi-a6-etron,Audi,Audi A6 e-tron,Sedan,octopus-ev,Octopus Electric Vehicles,817.01,4,373,94.9,186,2026-12-14,octopusev.com,https://evlease.net/evs/audi-a6-etron,https://evlease.net/salary-sacrifice
+audi-e-tron,Audi,Audi e-tron,SUV,octopus-ev,Octopus Electric Vehicles,827.18,4,,,,2026-12-14,octopusev.com,https://evlease.net/evs/audi-e-tron,https://evlease.net/salary-sacrifice
+bmw-ix3,BMW,BMW iX3,SUV,octopus-ev,Octopus Electric Vehicles,837.20,4,401,108.7,230,2026-12-14,octopusev.com,https://evlease.net/evs/bmw-ix3,https://evlease.net/salary-sacrifice
+bmw-ix,BMW,BMW iX,SUV,octopus-ev,Octopus Electric Vehicles,843.68,4,292,94.8,115,2026-12-14,octopusev.com,https://evlease.net/evs/bmw-ix,https://evlease.net/salary-sacrifice
+polestar-3,Polestar,Polestar 3,SUV,octopus-ev,Octopus Electric Vehicles,898.87,4,308,102,200,2026-12-14,octopusev.com,https://evlease.net/evs/polestar-3,https://evlease.net/salary-sacrifice
+tesla-model-y,Tesla,Tesla Model Y,SUV,octopus-ev,Octopus Electric Vehicles,967.63,4,289,74,90,2026-12-14,octopusev.com,https://evlease.net/evs/tesla-model-y,https://evlease.net/salary-sacrifice
+bmw-i4,BMW,BMW i4,Sedan,octopus-ev,Octopus Electric Vehicles,1008.94,4,326,81.3,130,2026-12-14,octopusev.com,https://evlease.net/evs/bmw-i4,https://evlease.net/salary-sacrifice
+mercedes-eqe,Mercedes-Benz,Mercedes-Benz EQE,Sedan,octopus-ev,Octopus Electric Vehicles,1101.24,4,326,89,120,2026-12-14,octopusev.com,https://evlease.net/evs/mercedes-eqe,https://evlease.net/salary-sacrifice
+bmw-i7,BMW,BMW i7,Sedan,octopus-ev,Octopus Electric Vehicles,1232.17,4,348,112.5,175,2026-12-14,octopusev.com,https://evlease.net/evs/bmw-i7,https://evlease.net/salary-sacrifice
+porsche-taycan,Porsche,Porsche Taycan,Sedan,octopus-ev,Octopus Electric Vehicles,1366.20,4,308,82.3,195,2026-12-14,octopusev.com,https://evlease.net/evs/porsche-taycan,https://evlease.net/salary-sacrifice
