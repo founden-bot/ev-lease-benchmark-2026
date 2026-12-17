@@ -1,0 +1,137 @@
+model_slug,model_name,condition,effective_monthly_chf,base_monthly_chf,down_payment_chf,term_months,annual_km,dealer,city,source_host,verified_on,evlease_url
+dacia-spring,"Dacia Spring",Neuwagen,212.85,176,2211,60,10000,"Gut Auto AG","Emmen",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/dacia-spring
+jeep-avenger-electric,"Jeep Avenger Electric",Occasion,284.00,233,3060,60,10000,"Gowago.ch","Zürich",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/jeep-avenger-electric
+fiat-grande-panda,"Fiat Grande Panda Electric",Occasion,305.12,253,3127,60,10000,"Garage Keigel AG - Frenkendorf","Frenkendorf",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/fiat-grande-panda
+opel-mokka-electric,"Opel Mokka Electric",Neuwagen,312.87,255,3472,60,10000,"Autohaus Baar AG","Baar",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/opel-mokka-electric
+hyundai-inster,"Hyundai Inster",Neuwagen,313.73,255,3524,60,10000,"Auto Speer GmbH","Pfäffikon",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/hyundai-inster
+fiat-grande-panda,"Fiat Grande Panda Electric",Neuwagen,314.62,259,3337,60,10000,"autoarena aargau ag","Hunzenschwil",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/fiat-grande-panda
+hyundai-inster,"Hyundai Inster",Neuwagen,320.62,261,3577,60,10000,"Auto Speer GmbH","Pfäffikon",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/hyundai-inster
+hyundai-inster,"Hyundai Inster",Neuwagen,320.62,261,3577,60,10000,"Auto Speer GmbH","Pfäffikon",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/hyundai-inster
+hyundai-inster,"Hyundai Inster",Neuwagen,323.62,264,3577,60,10000,"Auto Speer GmbH","Pfäffikon",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/hyundai-inster
+cupra-born,"Cupra Born",Occasion,361.12,292,4147,60,10000,"J. Windlin AG Kerns","Kerns",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/cupra-born
+hyundai-inster,"Hyundai Inster",Vorführwagen,361.12,295,3967,60,10000,"Etoile Automobile, succursale de Groupe Leuba SA","Cortaillod",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/hyundai-inster
+hyundai-inster,"Hyundai Inster",Neuwagen,363.12,297,3967,60,10000,"Etoile Automobile, succursale de Groupe Leuba SA","Cortaillod",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/hyundai-inster
+hyundai-ioniq-5,"Hyundai IONIQ 5",Occasion,369.27,286,3997,48,10000,"The Hire Guys GmbH","Netstal",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/hyundai-ioniq-5
+kia-ev4,"Kia EV4",Neuwagen,370.12,298,4327,60,10000,"Gowago.ch","Liestal",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/kia-ev4
+skoda-enyaq,"Skoda Enyaq",Occasion,377.58,282,3441,36,10000,"Gowago.ch","Gland",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/skoda-enyaq
+hyundai-inster,"Hyundai Inster",Vorführwagen,378.25,309,4155,60,10000,"J. Windlin AG Kerns","Kerns",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/hyundai-inster
+fiat-grande-panda,"Fiat Grande Panda Electric",Neuwagen,383.60,319,3876,60,10000,"Garage Alizé SA","Collombey",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/fiat-grande-panda
+mg-mg4-electric,"MG MG4 Electric",Occasion,386.10,322,3846,60,10000,"PNEU 2000 - CARS GmbH","Wilen bei Wil",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/mg-mg4-electric
+tesla-model-y,"Tesla Model Y",Occasion,400.00,319,4860,60,10000,"Gowago.ch","Zürich",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/tesla-model-y
+mg-mg4-electric,"MG MG4 Electric",Occasion,404.87,338,4012,60,10000,"Senag Automobile AG","Besenbüren",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/mg-mg4-electric
+hyundai-ioniq-5,"Hyundai IONIQ 5",Occasion,407.54,281,3037,24,10000,"Auto-Härti AG","Winterthur",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/hyundai-ioniq-5
+mg-mg4-electric,"MG MG4 Electric",Neuwagen,409.87,343,4012,60,10000,"Senag Automobile AG","Besenbüren",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/mg-mg4-electric
+mg-mg4-electric,"MG MG4 Electric",Neuwagen,409.87,343,4012,60,10000,"Senag Automobile AG","Besenbüren",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/mg-mg4-electric
+tesla-model-3,"Tesla Model 3",Occasion,410.47,333,4648,60,10000,"Gowago.ch","Zürich",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/tesla-model-3
+tesla-model-3,"Tesla Model 3",Occasion,413.00,337,4560,60,10000,"Gowago.ch","Zürich",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/tesla-model-3
+hyundai-ioniq-5,"Hyundai IONIQ 5",Occasion,413.33,321,4432,48,10000,"Auto-Härti AG","Winterthur",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/hyundai-ioniq-5
+tesla-model-y,"Tesla Model Y",Occasion,418.00,337,4860,60,10000,"Gowago.ch","Zürich",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/tesla-model-y
+nissan-micra-electric,"Nissan Micra Electric",Neuwagen,435.50,357,4710,60,10000,"Autohaus Küng AG","Gebenstorf",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/nissan-micra-electric
+smart-5,"Smart #5",Neuwagen,441.08,360,4865,60,10000,"Auto Kunz AG","Wohlen",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/smart-5
+cupra-tavascan,"Cupra Tavascan",Occasion,444.60,364,4836,60,10000,"Auto Garage Bachs GmbH","Bachs",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/cupra-tavascan
+nissan-micra-electric,"Nissan Micra Electric",Neuwagen,450.00,370,4800,60,10000,"Autohaus Küng AG","Gebenstorf",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/nissan-micra-electric
+ford-mustang-mache,"Ford Mustang Mach-E",Occasion,451.50,338,4086,36,10000,"Auto Garage Bachs GmbH","Bachs",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/ford-mustang-mache
+alfa-romeo-junior-elettrica,"Alfa Romeo Junior Elettrica",Occasion,452.12,371,4867,60,10000,"Hammer Auto Center AG","Emmenbrücke",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/alfa-romeo-junior-elettrica
+opel-grandland-electric,"Opel Grandland Electric",Occasion,452.87,369,5032,60,10000,"Auto Bonau","Bonau",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/opel-grandland-electric
+smart-5,"Smart #5",Neuwagen,454.58,371,5015,60,10000,"Auto Kunz AG","Wohlen",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/smart-5
+smart-5,"Smart #5",Neuwagen,454.58,371,5015,60,10000,"Auto Kunz AG","Wohlen",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/smart-5
+tesla-model-y,"Tesla Model Y",Occasion,458.83,366,4456,48,10000,"Outrun Motor Company SA","Carouge",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/tesla-model-y
+byd-atto-2,"BYD Atto 2",Neuwagen,463.87,387,4612,60,10000,"STEFFEN GARAGE AG","Remetschwil",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/byd-atto-2
+jeep-avenger-electric,"Jeep Avenger Electric",Occasion,464.36,365,3577,36,10000,"Auto-Zentrum West AG","St. Gallen",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/jeep-avenger-electric
+audi-q4-etron,"Audi Q4 e-tron",Occasion,470.78,351,4312,36,10000,"Garage Gautschi AG Langenthal","Langenthal",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/audi-q4-etron
+alfa-romeo-junior-elettrica,"Alfa Romeo Junior Elettrica",Occasion,472.62,388,5077,60,10000,"Hammer Auto Center AG","Emmenbrücke",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/alfa-romeo-junior-elettrica
+byd-atto-2,"BYD Atto 2",Neuwagen,478.62,398,4837,60,10000,"Garage Galliker AG - Bellach","Bellach",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/byd-atto-2
+byd-atto-3,"BYD Atto 3",Neuwagen,492.87,409,5032,60,10000,"FS Car-Point GmbH","Menznau",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/byd-atto-3
+hyundai-ioniq-6,"Hyundai IONIQ 6",Neuwagen,498.87,395,6232,60,10000,"Auto-Härti AG","Winterthur",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/hyundai-ioniq-6
+cupra-tavascan,"Cupra Tavascan",Occasion,503.62,410,5617,60,10000,"GNG Occassion Center","Gossau",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/cupra-tavascan
+byd-atto-3,"BYD Atto 3",Neuwagen,512.58,424,5315,60,10000,"FS Car-Point GmbH","Menznau",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/byd-atto-3
+tesla-model-y,"Tesla Model Y",Occasion,514.50,416,5910,60,10000,"Gowago.ch","Zürich",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/tesla-model-y
+nissan-ariya,"Nissan Ariya",Occasion,520.83,399,4386,36,10000,"STEFFEN GARAGE AG","Remetschwil",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/nissan-ariya
+tesla-model-y,"Tesla Model Y",Occasion,524.06,418,5091,48,10000,"GoSwap Sàrl","Bretigny-sur-Morrens",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/tesla-model-y
+peugeot-e-3008,"Peugeot E-3008",Occasion,534.00,439,5700,60,10000,"Gowago.ch","Aarburg",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/peugeot-e-3008
+audi-q4-etron,"Audi Q4 e-tron",Occasion,537.02,425,5377,48,10000,"Automobiles Senn SA - Neuchatel","Neuchatel",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/audi-q4-etron
+volkswagen-id3,"Volkswagen ID.3",Occasion,541.07,445,5764,60,10000,"Seefeld-Garage AG","Ruti ZH",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/volkswagen-id3
+byd-atto-3,"BYD Atto 3",Neuwagen,541.87,450,5512,60,10000,"Senag Automobile AG","Besenbüren",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/byd-atto-3
+volkswagen-id7,"Volkswagen ID.7",Neuwagen,548.12,447,6067,60,10000,"autoarena aargau ag","Hunzenschwil",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/volkswagen-id7
+bmw-i4,"BMW i4",Occasion,552.12,450,6127,60,10000,"Autowelt 24","Dietlikon",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/bmw-i4
+byd-atto-3,"BYD Atto 3",Neuwagen,553.75,460,5625,60,10000,"Garage Galliker AG - Bellach","Bellach",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/byd-atto-3
+hyundai-ioniq-5,"Hyundai IONIQ 5",Vorführwagen,557.35,460,5841,60,10000,"Garage de l'étoile, succursale de groupe leuba SA","Renens",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/hyundai-ioniq-5
+polestar-2,"Polestar 2",Occasion,559.33,460,5960,60,10000,"Auto Bonau","Bonau",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/polestar-2
+byd-seal,"BYD Seal",Neuwagen,561.58,463,5915,60,10000,"Auto Kunz AG","Wohlen",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/byd-seal
+cupra-tavascan,"Cupra Tavascan",Neuwagen,566.45,464,6147,60,10000,"Automobiles Senn SA - Neuchatel","Neuchatel",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/cupra-tavascan
+opel-grandland-electric,"Opel Grandland Electric",Occasion,573.75,460,5460,48,10000,"Gowago.ch","Aarburg",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/opel-grandland-electric
+bmw-ix3,"BMW iX3",Occasion,574.19,429,5227,36,10000,"Abt Automobile AG Premium Occasion Center","Muttenz",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/bmw-ix3
+skoda-enyaq,"Skoda Enyaq",Occasion,575.53,447,4627,36,10000,"Gowago.ch","Säriswil",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/skoda-enyaq
+byd-seal,"BYD Seal",Neuwagen,576.87,476,6052,60,10000,"Auto Steiner Zürich AG","Zürich",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/byd-seal
+kia-pv5,"Kia PV5",Neuwagen,578.75,474,6285,60,10000,"Auto Welt von Rotz","Münchwilen",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/kia-pv5
+byd-seal,"BYD Seal",Neuwagen,578.87,478,6052,60,10000,"Auto Steiner Zürich AG","Zürich",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/byd-seal
+byd-seal,"BYD Seal",Vorführwagen,580.50,477,6210,60,10000,"Garage Galliker AG - Bellach","Bellach",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/byd-seal
+hyundai-ioniq-5,"Hyundai IONIQ 5",Occasion,584.38,416,4041,24,10000,"Parisi Automobile AG","Gerlafingen",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/hyundai-ioniq-5
+byd-seal,"BYD Seal",Neuwagen,586.12,489,5827,60,10000,"Gowago.ch","Emmenbrücke",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/byd-seal
+smart-3,"Smart #3",Occasion,587.87,486,6112,60,10000,"Lueg AG Luzern","Luzern",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/smart-3
+byd-seal,"BYD Seal",Neuwagen,589.10,492,5826,60,10000,"FS Car-Point GmbH","Menznau",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/byd-seal
+byd-sealion-7,"BYD Sealion 7",Occasion,592.62,493,5977,60,10000,"Garage de l'étoile, succursale de groupe leuba SA","Renens",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/byd-sealion-7
+byd-seal,"BYD Seal",Neuwagen,593.10,496,5826,60,10000,"FS Car-Point GmbH","Menznau",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/byd-seal
+byd-seal,"BYD Seal",Neuwagen,593.10,496,5826,60,10000,"FS Car-Point GmbH","Menznau",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/byd-seal
+byd-seal,"BYD Seal",Neuwagen,596.10,499,5826,60,10000,"FS Car-Point GmbH","Menznau",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/byd-seal
+kia-ev3,"Kia EV3",Neuwagen,597.37,489,6502,60,10000,"Senag Automobile AG","Besenbüren",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/kia-ev3
+byd-seal,"BYD Seal",Neuwagen,599.10,502,5826,60,10000,"FS Car-Point GmbH","Menznau",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/byd-seal
+byd-seal,"BYD Seal",Occasion,599.85,495,6291,60,10000,"Fila Groupe SA","Yverdon les Bains",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/byd-seal
+volvo-ex30,"Volvo EX30",Neuwagen,606.45,499,6447,60,10000,"Gowago.ch","Cham",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/volvo-ex30
+tesla-model-y,"Tesla Model Y",Occasion,607.17,473,4830,36,10000,"SwissMcars Sarl","Villneuve",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/tesla-model-y
+cupra-tavascan,"Cupra Tavascan",Occasion,614.62,503,6697,60,10000,"GNG AG","Gossau",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/cupra-tavascan
+byd-sealion-7,"BYD Sealion 7",Neuwagen,620.12,518,6127,60,10000,"Hutter Dynamics AG Schaffhausen","Schaffhausen",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/byd-sealion-7
+byd-sealion-7,"BYD Sealion 7",Neuwagen,631.87,523,6532,60,10000,"FS Car-Point GmbH","Menznau",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/byd-sealion-7
+tesla-model-3,"Tesla Model 3",Occasion,635.00,524,6660,60,10000,"Gowago.ch","Zürich",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/tesla-model-3
+audi-q4-etron,"Audi Q4 e-tron",Occasion,635.75,478,3786,24,10000,"Auto Garage Bachs GmbH","Bachs",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/audi-q4-etron
+byd-sealion-7,"BYD Sealion 7",Neuwagen,635.87,527,6532,60,10000,"FS Car-Point GmbH","Menznau",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/byd-sealion-7
+byd-sealion-7,"BYD Sealion 7",Neuwagen,635.87,527,6532,60,10000,"FS Car-Point GmbH","Menznau",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/byd-sealion-7
+byd-seal,"BYD Seal",Neuwagen,636.85,532,6291,60,10000,"Fila Groupe SA","Yverdon les Bains",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/byd-seal
+byd-sealion-7,"BYD Sealion 7",Neuwagen,636.87,528,6532,60,10000,"FS Car-Point GmbH","Menznau",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/byd-sealion-7
+byd-sealion-7,"BYD Sealion 7",Neuwagen,636.87,528,6532,60,10000,"FS Car-Point GmbH","Menznau",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/byd-sealion-7
+byd-sealion-7,"BYD Sealion 7",Neuwagen,636.87,528,6532,60,10000,"FS Car-Point GmbH","Menznau",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/byd-sealion-7
+byd-sealion-7,"BYD Sealion 7",Neuwagen,637.87,529,6532,60,10000,"Garage Rotondo AG","Hendschiken",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/byd-sealion-7
+volkswagen-id3,"Volkswagen ID.3",Occasion,649.37,533,6982,60,10000,"Seefeld-Garage AG","Ruti ZH",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/volkswagen-id3
+polestar-4,"Polestar 4",Occasion,656.65,529,6127,48,10000,"Auto Bonau","Bonau",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/polestar-4
+tesla-model-3,"Tesla Model 3",Occasion,659.61,514,5242,36,10000,"Carfinity Group GmbH","Roggwil BE",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/tesla-model-3
+polestar-4,"Polestar 4",Occasion,659.65,532,6127,48,10000,"Auto Bonau","Bonau",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/polestar-4
+smart-3,"Smart #3",Occasion,670.12,554,6967,60,10000,"Mercedes-Benz Automobil AG - Zürich Nord","Zurich",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/smart-3
+byd-sealion-7,"BYD Sealion 7",Neuwagen,681.10,571,6606,60,10000,"Garage Keigel AG - Basel","Basel",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/byd-sealion-7
+kia-ev5,"Kia EV5",Occasion,686.87,565,7312,60,10000,"Hirn Automobile","St Gallen ",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/kia-ev5
+byd-sealion-7,"BYD Sealion 7",Occasion,687.35,570,7041,60,10000,"Auto Welt von Rotz","Münchwilen",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/byd-sealion-7
+tesla-model-3,"Tesla Model 3",Occasion,688.79,521,4027,24,10000,"Autocenter Sevi Swiss","Trimbach",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/tesla-model-3
+nissan-ariya,"Nissan Ariya",Neuwagen,690.50,567,7410,60,10000,"Autohaus Küng AG","Gebenstorf",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/nissan-ariya
+smart-5,"Smart #5",Occasion,691.12,561,7807,60,10000,"Lueg AG Luzern","Luzern",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/smart-5
+tesla-model-y,"Tesla Model Y",Occasion,698.12,571,7627,60,10000,"MB Carcenter AG","Rickenbach",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/tesla-model-y
+tesla-model-y,"Tesla Model Y",Neuwagen,699.62,565,8077,60,10000,"MB Carcenter AG","Rickenbach",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/tesla-model-y
+ford-mustang-mache,"Ford Mustang Mach-E",Occasion,700.35,573,7641,60,10000,"Gowago.ch","Bilten",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/ford-mustang-mache
+tesla-model-y,"Tesla Model Y",Occasion,700.37,573,7642,60,10000,"Gowago.ch","Bilten",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/tesla-model-y
+tesla-model-y,"Tesla Model Y",Vorführwagen,700.37,573,7642,60,10000,"Gowago.ch","Bilten",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/tesla-model-y
+tesla-model-y,"Tesla Model Y",Vorführwagen,700.37,573,7642,60,10000,"Gowago.ch","Bilten",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/tesla-model-y
+hyundai-ioniq-5,"Hyundai IONIQ 5",Neuwagen,702.62,563,8377,60,10000,"Gowago.ch","Adlikon-Regensdorf",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/hyundai-ioniq-5
+tesla-model-3,"Tesla Model 3",Occasion,716.11,558,5692,36,10000,"Carfinity Group GmbH","Roggwil BE",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/tesla-model-3
+polestar-2,"Polestar 2",Occasion,724.05,597,7623,60,10000,"Baldegger Automobile AG Oberuzwil","l",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/polestar-2
+ford-explorer-ev,"Ford Explorer Electric",Neuwagen,728.12,601,7627,60,10000,"Th. Willy AG Auto-Zentrum - Schlieren","Schlieren",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/ford-explorer-ev
+smart-5,"Smart #5",Vorführwagen,741.62,602,8377,60,10000,"Etoile Automobile, succursale de Groupe Leuba SA","Cortaillod",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/smart-5
+polestar-4,"Polestar 4",Vorführwagen,746.62,622,7477,60,10000,"Hammer Auto Center AG","Emmenbrücke",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/polestar-4
+byd-sealion-7,"BYD Sealion 7",Neuwagen,749.25,624,7515,60,10000,"Gowago.ch","Aarburg",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/byd-sealion-7
+volkswagen-id7,"Volkswagen ID.7",Occasion,772.32,635,8239,60,10000,"Automobiles Senn SA - Neuchatel","Neuchatel",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/volkswagen-id7
+volkswagen-id7,"Volkswagen ID.7",Occasion,781.87,645,8212,60,10000,"Carvolution Outlet","Langenthal",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/volkswagen-id7
+tesla-model-y,"Tesla Model Y",Occasion,793.38,600,4641,24,10000,"GoSwap Sàrl","Bretigny-sur-Morrens",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/tesla-model-y
+skoda-elroq,"Skoda Elroq",Occasion,806.87,669,8272,60,10000,"Auto-Center Küng AG","Wettingen",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/skoda-elroq
+volkswagen-id4,"Volkswagen ID.4",Occasion,824.92,609,5182,24,10000,"Carvolution Outlet","Langenthal",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/volkswagen-id4
+volkswagen-id4,"Volkswagen ID.4",Occasion,825.79,608,5227,24,10000,"Carvolution Outlet","Langenthal",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/volkswagen-id4
+hyundai-ioniq-9,"Hyundai IONIQ 9",Neuwagen,849.37,690,9562,60,10000,"ah Auto AG","Ebnat-Kappel",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/hyundai-ioniq-9
+polestar-4,"Polestar 4",Occasion,858.12,711,8827,60,10000,"Hammer Auto Center AG","Emmenbrücke",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/polestar-4
+tesla-model-y,"Tesla Model Y",Vorführwagen,863.12,706,9427,60,10000,"Stevencooper AG","Sarnen",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/tesla-model-y
+genesis-gv70,"Genesis GV70",Neuwagen,872.10,716,9366,60,10000,"Autocenter Kloten AG","Kloten",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/genesis-gv70
+polestar-4,"Polestar 4",Neuwagen,879.85,730,8991,60,10000,"Gowago.ch","Thalwil",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/polestar-4
+mercedes-eqe,"Mercedes-Benz EQE",Occasion,935.15,765,8167,48,10000,"Mercedes-Benz Automobil AG - Zürich Nord","Zurich",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/mercedes-eqe
+genesis-gv70,"Genesis GV70",Occasion,945.50,742,7326,36,10000,"Autocenter Kloten AG","Kloten",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/genesis-gv70
+polestar-4,"Polestar 4",Vorführwagen,952.52,786,9991,60,10000,"Baldegger Automobile AG Oberuzwil","l",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/polestar-4
+bmw-i3,"BMW i3",Vorführwagen,1059.12,862,11827,60,10000,"Hutter Dynamics AG Schaffhausen","Schaffhausen",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/bmw-i3
+porsche-taycan,"Porsche Taycan",Occasion,1091.87,902,11392,60,10000,"Allane Schweiz AG","Urdorf",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/porsche-taycan
+bmw-ix3,"BMW iX3",Occasion,1127.37,922,12322,60,10000,"Felix Emmenegger AG","Hettenschwil",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/bmw-ix3
+bmw-i4,"BMW i4",Neuwagen,1172.12,971,12067,60,10000,"Binelli Adliswil AG","Adliswil",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/bmw-i4
+mercedes-eqe,"Mercedes-Benz EQE",Vorführwagen,1325.62,1111,12877,60,10000,"Mercedes-Benz Automobil AG - Zürich Nord","Zurich",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/mercedes-eqe
+porsche-taycan,"Porsche Taycan",Occasion,1399.04,1050,8377,24,10000,"Gowago.ch","Kempthal",gowago.ch,2026-12-14,https://evlease.net/ch/elektroauto-leasing/porsche-taycan
