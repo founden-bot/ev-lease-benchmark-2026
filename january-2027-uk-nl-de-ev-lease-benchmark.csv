@@ -1,0 +1,665 @@
+market,finance_type,model,provider,effective_monthly,currency,term_months,verified_on,evlease_url
+UK,salary-sacrifice,"Leapmotor T03","Octopus Electric Vehicles",196.20,GBP,,2026-12-16,https://evlease.net/evs/leapmotor-t03
+UK,salary-sacrifice,"Citroen e-C3","Octopus Electric Vehicles",251.92,GBP,,2026-12-16,https://evlease.net/evs/citroen-e-c3
+UK,salary-sacrifice,"Opel Frontera Electric","Octopus Electric Vehicles",262.03,GBP,,2026-12-16,https://evlease.net/evs/opel-frontera-electric
+UK,salary-sacrifice,"Fiat Grande Panda Electric","Octopus Electric Vehicles",264.34,GBP,,2026-12-16,https://evlease.net/evs/fiat-grande-panda
+UK,salary-sacrifice,"Citroen e-C3 Aircross","Octopus Electric Vehicles",297.46,GBP,,2026-12-16,https://evlease.net/evs/citroen-e-c3-aircross
+UK,salary-sacrifice,"Dacia Spring","Octopus Electric Vehicles",300.00,GBP,,2026-12-16,https://evlease.net/evs/dacia-spring
+UK,salary-sacrifice,"Leapmotor B10","Octopus Electric Vehicles",304.56,GBP,,2026-12-16,https://evlease.net/evs/leapmotor-b10
+UK,salary-sacrifice,"Ford Puma Gen-E","Octopus Electric Vehicles",311.41,GBP,,2026-12-16,https://evlease.net/evs/ford-puma-gen-e
+UK,salary-sacrifice,"Nissan Micra Electric","Octopus Electric Vehicles",314.98,GBP,,2026-12-16,https://evlease.net/evs/nissan-micra-electric
+UK,salary-sacrifice,"Leapmotor B05","Octopus Electric Vehicles",318.77,GBP,,2026-12-16,https://evlease.net/evs/leapmotor-b05
+UK,salary-sacrifice,"BYD Dolphin Surf","Octopus Electric Vehicles",319.03,GBP,,2026-12-16,https://evlease.net/evs/byd-dolphin-surf
+UK,salary-sacrifice,"Peugeot E-2008","Octopus Electric Vehicles",325.42,GBP,,2026-12-16,https://evlease.net/evs/peugeot-e-2008
+UK,salary-sacrifice,"MINI Cooper Electric","Octopus Electric Vehicles",326.99,GBP,,2026-12-16,https://evlease.net/evs/mini-cooper-electric
+UK,salary-sacrifice,"Opel Corsa Electric","Octopus Electric Vehicles",329.72,GBP,,2026-12-16,https://evlease.net/evs/opel-corsa-electric
+UK,salary-sacrifice,"Smart #1","Octopus Electric Vehicles",335.52,GBP,,2026-12-16,https://evlease.net/evs/smart-1
+UK,salary-sacrifice,"MINI Countryman Electric","Octopus Electric Vehicles",337.31,GBP,,2026-12-16,https://evlease.net/evs/mini-countryman-electric
+UK,salary-sacrifice,"MG MGS5 EV","Octopus Electric Vehicles",361.99,GBP,,2026-12-16,https://evlease.net/evs/mg-s5-ev
+UK,salary-sacrifice,"Omoda E5","Octopus Electric Vehicles",363.64,GBP,,2026-12-16,https://evlease.net/evs/omoda-e5
+UK,salary-sacrifice,"BYD Atto 3","Octopus Electric Vehicles",367.93,GBP,,2026-12-16,https://evlease.net/evs/byd-atto-3
+UK,salary-sacrifice,"Skoda Epiq","Octopus Electric Vehicles",372.91,GBP,,2026-12-16,https://evlease.net/evs/skoda-epiq
+UK,salary-sacrifice,"Kia EV3","Octopus Electric Vehicles",374.33,GBP,,2026-12-16,https://evlease.net/evs/kia-ev3
+UK,salary-sacrifice,"Suzuki e Vitara","Octopus Electric Vehicles",374.64,GBP,,2026-12-16,https://evlease.net/evs/suzuki-e-vitara
+UK,salary-sacrifice,"Abarth 500e","Octopus Electric Vehicles",377.28,GBP,,2026-12-16,https://evlease.net/evs/abarth-500e
+UK,salary-sacrifice,"Alpine A290","Octopus Electric Vehicles",381.64,GBP,,2026-12-16,https://evlease.net/evs/alpine-a290
+UK,salary-sacrifice,"Renault 5 E-Tech","Octopus Electric Vehicles",385.60,GBP,,2026-12-16,https://evlease.net/evs/renault-5-etech
+UK,salary-sacrifice,"Renault Megane E-Tech","Octopus Electric Vehicles",389.79,GBP,,2026-12-16,https://evlease.net/evs/renault-megane-etech
+UK,salary-sacrifice,"Cupra Raval","Octopus Electric Vehicles",390.76,GBP,,2026-12-16,https://evlease.net/evs/cupra-raval
+UK,salary-sacrifice,"Hyundai Inster","Octopus Electric Vehicles",393.00,GBP,,2026-12-16,https://evlease.net/evs/hyundai-inster
+UK,salary-sacrifice,"Kia EV2","Octopus Electric Vehicles",395.28,GBP,,2026-12-16,https://evlease.net/evs/kia-ev2
+UK,salary-sacrifice,"BYD Dolphin","Octopus Electric Vehicles",395.84,GBP,,2026-12-16,https://evlease.net/evs/byd-dolphin
+UK,salary-sacrifice,"Renault Scenic E-Tech","Octopus Electric Vehicles",397.76,GBP,,2026-12-16,https://evlease.net/evs/renault-scenic-etech
+UK,salary-sacrifice,"Smart #3","Octopus Electric Vehicles",398.62,GBP,,2026-12-16,https://evlease.net/evs/smart-3
+UK,salary-sacrifice,"MG MG4 Electric","Octopus Electric Vehicles",399.98,GBP,,2026-12-16,https://evlease.net/evs/mg-mg4-electric
+UK,salary-sacrifice,"XPENG G6","Octopus Electric Vehicles",401.92,GBP,,2026-12-16,https://evlease.net/evs/xpeng-g6
+UK,salary-sacrifice,"Alfa Romeo Junior Elettrica","Octopus Electric Vehicles",403.10,GBP,,2026-12-16,https://evlease.net/evs/alfa-romeo-junior-elettrica
+UK,salary-sacrifice,"Volkswagen ID.3","Octopus Electric Vehicles",403.76,GBP,,2026-12-16,https://evlease.net/evs/volkswagen-id3
+UK,salary-sacrifice,"BYD Atto 2","Octopus Electric Vehicles",404.32,GBP,,2026-12-16,https://evlease.net/evs/byd-atto-2
+UK,salary-sacrifice,"Nissan Leaf","Octopus Electric Vehicles",408.83,GBP,,2026-12-16,https://evlease.net/evs/nissan-leaf
+UK,salary-sacrifice,"Peugeot E-208","Octopus Electric Vehicles",415.60,GBP,,2026-12-16,https://evlease.net/evs/peugeot-e-208
+UK,salary-sacrifice,"Renault 4 E-Tech","Octopus Electric Vehicles",417.99,GBP,,2026-12-16,https://evlease.net/evs/renault-4-etech
+UK,salary-sacrifice,"MINI Aceman","Octopus Electric Vehicles",418.61,GBP,,2026-12-16,https://evlease.net/evs/mini-aceman
+UK,salary-sacrifice,"Fiat 600e","Octopus Electric Vehicles",437.59,GBP,,2026-12-16,https://evlease.net/evs/fiat-600e
+UK,salary-sacrifice,"Mazda 6e","Octopus Electric Vehicles",438.35,GBP,,2026-12-16,https://evlease.net/evs/mazda-6e
+UK,salary-sacrifice,"Kia PV5","Octopus Electric Vehicles",441.11,GBP,,2026-12-16,https://evlease.net/evs/kia-pv5
+UK,salary-sacrifice,"Cupra Born","Octopus Electric Vehicles",453.92,GBP,,2026-12-16,https://evlease.net/evs/cupra-born
+UK,salary-sacrifice,"BYD Seal","Octopus Electric Vehicles",461.04,GBP,,2026-12-16,https://evlease.net/evs/byd-seal
+UK,salary-sacrifice,"Fiat 500e","Octopus Electric Vehicles",465.40,GBP,,2026-12-16,https://evlease.net/evs/fiat-500e
+UK,salary-sacrifice,"Citroen e-C4","Octopus Electric Vehicles",469.39,GBP,,2026-12-16,https://evlease.net/evs/citroen-e-c4
+UK,salary-sacrifice,"Skoda Elroq","Octopus Electric Vehicles",471.25,GBP,,2026-12-16,https://evlease.net/evs/skoda-elroq
+UK,salary-sacrifice,"Nissan Ariya","Octopus Electric Vehicles",476.74,GBP,,2026-12-16,https://evlease.net/evs/nissan-ariya
+UK,salary-sacrifice,"Hyundai IONIQ 3","Octopus Electric Vehicles",478.33,GBP,,2026-12-16,https://evlease.net/evs/hyundai-ioniq-3
+UK,salary-sacrifice,"Volvo EX30","Octopus Electric Vehicles",480.89,GBP,,2026-12-16,https://evlease.net/evs/volvo-ex30
+UK,salary-sacrifice,"Opel Grandland Electric","Octopus Electric Vehicles",495.57,GBP,,2026-12-16,https://evlease.net/evs/opel-grandland-electric
+UK,salary-sacrifice,"Kia EV4","Octopus Electric Vehicles",496.71,GBP,,2026-12-16,https://evlease.net/evs/kia-ev4
+UK,salary-sacrifice,"Kia EV5","Octopus Electric Vehicles",503.36,GBP,,2026-12-16,https://evlease.net/evs/kia-ev5
+UK,salary-sacrifice,"Peugeot e-308","Octopus Electric Vehicles",510.17,GBP,,2026-12-16,https://evlease.net/evs/peugeot-e-308
+UK,salary-sacrifice,"Peugeot e-408","Octopus Electric Vehicles",523.52,GBP,,2026-12-16,https://evlease.net/evs/peugeot-e-408
+UK,salary-sacrifice,"BYD Sealion 7","Octopus Electric Vehicles",527.96,GBP,,2026-12-16,https://evlease.net/evs/byd-sealion-7
+UK,salary-sacrifice,"Leapmotor C10","Octopus Electric Vehicles",531.56,GBP,,2026-12-16,https://evlease.net/evs/leapmotor-c10
+UK,salary-sacrifice,"Volvo EX40","Octopus Electric Vehicles",541.89,GBP,,2026-12-16,https://evlease.net/evs/volvo-ex40
+UK,salary-sacrifice,"Ford Explorer Electric","Octopus Electric Vehicles",546.88,GBP,,2026-12-16,https://evlease.net/evs/ford-explorer-ev
+UK,salary-sacrifice,"Peugeot E-3008","Octopus Electric Vehicles",547.00,GBP,,2026-12-16,https://evlease.net/evs/peugeot-e-3008
+UK,salary-sacrifice,"Ford Capri","Octopus Electric Vehicles",547.87,GBP,,2026-12-16,https://evlease.net/evs/ford-capri
+UK,salary-sacrifice,"Toyota Urban Cruiser","Octopus Electric Vehicles",548.31,GBP,,2026-12-16,https://evlease.net/evs/toyota-urban-cruiser
+UK,salary-sacrifice,"Kia Niro EV","Octopus Electric Vehicles",551.38,GBP,,2026-12-16,https://evlease.net/evs/kia-niro-ev
+UK,salary-sacrifice,"Toyota C-HR+","Octopus Electric Vehicles",556.94,GBP,,2026-12-16,https://evlease.net/evs/toyota-c-hr
+UK,salary-sacrifice,"Kia EV6","Octopus Electric Vehicles",557.22,GBP,,2026-12-16,https://evlease.net/evs/kia-ev6
+UK,salary-sacrifice,"BMW iX1","Octopus Electric Vehicles",557.98,GBP,,2026-12-16,https://evlease.net/evs/bmw-ix1
+UK,salary-sacrifice,"Skoda Enyaq","Octopus Electric Vehicles",561.18,GBP,,2026-12-16,https://evlease.net/evs/skoda-enyaq
+UK,salary-sacrifice,"Hyundai Kona Electric","Octopus Electric Vehicles",562.97,GBP,,2026-12-16,https://evlease.net/evs/hyundai-kona-electric
+UK,salary-sacrifice,"Jeep Avenger Electric","Octopus Electric Vehicles",569.30,GBP,,2026-12-16,https://evlease.net/evs/jeep-avenger-electric
+UK,salary-sacrifice,"BMW iX2","Octopus Electric Vehicles",572.73,GBP,,2026-12-16,https://evlease.net/evs/bmw-ix2
+UK,salary-sacrifice,"Genesis GV60","Octopus Electric Vehicles",573.48,GBP,,2026-12-16,https://evlease.net/evs/genesis-gv60
+UK,salary-sacrifice,"Peugeot E-5008","Octopus Electric Vehicles",573.86,GBP,,2026-12-16,https://evlease.net/evs/peugeot-e-5008
+UK,salary-sacrifice,"Audi Q4 e-tron","Octopus Electric Vehicles",578.66,GBP,,2026-12-16,https://evlease.net/evs/audi-q4-etron
+UK,salary-sacrifice,"Mercedes-Benz EQA","Octopus Electric Vehicles",579.63,GBP,,2026-12-16,https://evlease.net/evs/mercedes-eqa
+UK,salary-sacrifice,"Volvo EC40","Octopus Electric Vehicles",584.66,GBP,,2026-12-16,https://evlease.net/evs/volvo-ec40
+UK,salary-sacrifice,"Opel Astra Electric","Octopus Electric Vehicles",597.55,GBP,,2026-12-16,https://evlease.net/evs/opel-astra-electric
+UK,salary-sacrifice,"Toyota bZ4X","Octopus Electric Vehicles",599.39,GBP,,2026-12-16,https://evlease.net/evs/toyota-bz4x
+UK,salary-sacrifice,"Volkswagen ID. Buzz","Octopus Electric Vehicles",620.62,GBP,,2026-12-16,https://evlease.net/evs/volkswagen-id-buzz
+UK,salary-sacrifice,"Cupra Tavascan","Octopus Electric Vehicles",621.29,GBP,,2026-12-16,https://evlease.net/evs/cupra-tavascan
+UK,salary-sacrifice,"Tesla Model 3","Octopus Electric Vehicles",650.81,GBP,,2026-12-16,https://evlease.net/evs/tesla-model-3
+UK,salary-sacrifice,"Hyundai IONIQ 6","Octopus Electric Vehicles",655.74,GBP,,2026-12-16,https://evlease.net/evs/hyundai-ioniq-6
+UK,salary-sacrifice,"Audi A2 e-tron","Octopus Electric Vehicles",667.78,GBP,,2026-12-16,https://evlease.net/evs/audi-a2-e-tron
+UK,salary-sacrifice,"Ford Mustang Mach-E","Octopus Electric Vehicles",671.11,GBP,,2026-12-16,https://evlease.net/evs/ford-mustang-mache
+UK,salary-sacrifice,"Kia EV9","Octopus Electric Vehicles",671.65,GBP,,2026-12-16,https://evlease.net/evs/kia-ev9
+UK,salary-sacrifice,"Volkswagen ID.7","Octopus Electric Vehicles",672.23,GBP,,2026-12-16,https://evlease.net/evs/volkswagen-id7
+UK,salary-sacrifice,"Opel Mokka Electric","Octopus Electric Vehicles",676.70,GBP,,2026-12-16,https://evlease.net/evs/opel-mokka-electric
+UK,salary-sacrifice,"BMW i5","Octopus Electric Vehicles",689.71,GBP,,2026-12-16,https://evlease.net/evs/bmw-i5
+UK,salary-sacrifice,"Polestar 4","Octopus Electric Vehicles",709.84,GBP,,2026-12-16,https://evlease.net/evs/polestar-4
+UK,salary-sacrifice,"Genesis GV70","Octopus Electric Vehicles",724.13,GBP,,2026-12-16,https://evlease.net/evs/genesis-gv70
+UK,salary-sacrifice,"Hyundai IONIQ 5","Octopus Electric Vehicles",753.10,GBP,,2026-12-16,https://evlease.net/evs/hyundai-ioniq-5
+UK,salary-sacrifice,"Hyundai IONIQ 9","Octopus Electric Vehicles",755.57,GBP,,2026-12-16,https://evlease.net/evs/hyundai-ioniq-9
+UK,salary-sacrifice,"Škoda Peaq","Octopus Electric Vehicles",755.67,GBP,,2026-12-16,https://evlease.net/evs/skoda-peaq
+UK,salary-sacrifice,"Mercedes-Benz CLA Electric","Octopus Electric Vehicles",759.49,GBP,,2026-12-16,https://evlease.net/evs/mercedes-cla-electric
+UK,salary-sacrifice,"Audi Q6 e-tron","Octopus Electric Vehicles",764.94,GBP,,2026-12-16,https://evlease.net/evs/audi-q6-etron
+UK,salary-sacrifice,"Alpine A390","Octopus Electric Vehicles",796.20,GBP,,2026-12-16,https://evlease.net/evs/alpine-a390
+UK,salary-sacrifice,"BMW i3","Octopus Electric Vehicles",802.90,GBP,,2026-12-16,https://evlease.net/evs/bmw-i3
+UK,salary-sacrifice,"Audi A6 e-tron","Octopus Electric Vehicles",817.01,GBP,,2026-12-16,https://evlease.net/evs/audi-a6-etron
+UK,salary-sacrifice,"Audi e-tron","Octopus Electric Vehicles",827.18,GBP,,2026-12-16,https://evlease.net/evs/audi-e-tron
+UK,salary-sacrifice,"BMW iX3","Octopus Electric Vehicles",837.20,GBP,,2026-12-16,https://evlease.net/evs/bmw-ix3
+UK,salary-sacrifice,"BMW iX","Octopus Electric Vehicles",843.68,GBP,,2026-12-16,https://evlease.net/evs/bmw-ix
+UK,salary-sacrifice,"Polestar 3","Octopus Electric Vehicles",898.87,GBP,,2026-12-16,https://evlease.net/evs/polestar-3
+UK,salary-sacrifice,"Tesla Model Y","Octopus Electric Vehicles",967.63,GBP,,2026-12-16,https://evlease.net/evs/tesla-model-y
+UK,salary-sacrifice,"Lexus RZ","Octopus Electric Vehicles",967.68,GBP,,2026-12-16,https://evlease.net/evs/lexus-rz
+UK,salary-sacrifice,"Subaru Solterra","Octopus Electric Vehicles",985.02,GBP,,2026-12-16,https://evlease.net/evs/subaru-solterra
+UK,salary-sacrifice,"BMW i4","Octopus Electric Vehicles",1008.94,GBP,,2026-12-16,https://evlease.net/evs/bmw-i4
+UK,salary-sacrifice,"Polestar 2","Octopus Electric Vehicles",1042.79,GBP,,2026-12-16,https://evlease.net/evs/polestar-2
+UK,salary-sacrifice,"Mercedes-Benz EQE","Octopus Electric Vehicles",1101.24,GBP,,2026-12-16,https://evlease.net/evs/mercedes-eqe
+UK,salary-sacrifice,"Volvo EX90","Octopus Electric Vehicles",1150.89,GBP,,2026-12-16,https://evlease.net/evs/volvo-ex90
+UK,salary-sacrifice,"BMW i7","Octopus Electric Vehicles",1232.17,GBP,,2026-12-16,https://evlease.net/evs/bmw-i7
+UK,salary-sacrifice,"Porsche Taycan","Octopus Electric Vehicles",1366.20,GBP,,2026-12-16,https://evlease.net/evs/porsche-taycan
+UK,salary-sacrifice,"Audi e-tron GT","Octopus Electric Vehicles",1462.41,GBP,,2026-12-16,https://evlease.net/evs/audi-e-tron-gt
+UK,salary-sacrifice,"Mercedes-Benz EQS","Octopus Electric Vehicles",1775.67,GBP,,2026-12-16,https://evlease.net/evs/mercedes-eqs
+NL,private-lease,"Leapmotor T03","Broekhuis",259.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/leapmotor-t03
+NL,private-lease,"Leapmotor T03","Leapmotor Private Lease (Nederland)",299.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/leapmotor-t03
+NL,private-lease,"Leapmotor T03","Van Mossel Autolease",299.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/leapmotor-t03
+NL,private-lease,"Citroen e-C3","Broekhuis",299.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/citroen-e-c3
+NL,private-lease,"Citroen e-C3","ANWB Private Lease",309.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/citroen-e-c3
+NL,private-lease,"Hyundai Inster","Hyundai Private Lease (Nederland)",319.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/hyundai-inster
+NL,private-lease,"Hyundai Inster","Broekhuis",326.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/hyundai-inster
+NL,private-lease,"Renault Twingo E-Tech","Van Mossel Autolease",334.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/renault-twingo-etech
+NL,private-lease,"Dacia Spring","Dacia Private Lease (Nederland)",339.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/dacia-spring
+NL,private-lease,"Leapmotor T03","JustLease",341.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/leapmotor-t03
+NL,private-lease,"Leapmotor T03","DirectLease",349.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/leapmotor-t03
+NL,private-lease,"Opel Frontera Electric","Broekhuis",349.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/opel-frontera-electric
+NL,private-lease,"Dacia Spring","JustLease",350.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/dacia-spring
+NL,private-lease,"Dacia Spring","DirectLease",368.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/dacia-spring
+NL,private-lease,"BYD Dolphin Surf","ANWB Private Lease",369.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/byd-dolphin-surf
+NL,private-lease,"Fiat Grande Panda Electric","ANWB Private Lease",369.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/fiat-grande-panda
+NL,private-lease,"Opel Frontera Electric","ANWB Private Lease",379.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/opel-frontera-electric
+NL,private-lease,"Opel Frontera Electric","Van Mossel Autolease",379.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/opel-frontera-electric
+NL,private-lease,"Hyundai Inster","Van Mossel Autolease",379.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/hyundai-inster
+NL,private-lease,"Skoda Epiq","Broekhuis",379.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/skoda-epiq
+NL,private-lease,"BYD Dolphin Surf","BYD Private Lease (Nederland)",384.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/byd-dolphin-surf
+NL,private-lease,"Renault Twingo E-Tech","DirectLease",384.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/renault-twingo-etech
+NL,private-lease,"Leapmotor B03X","Van Mossel Autolease",384.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/leapmotor-b03x
+NL,private-lease,"Nissan Micra Electric","Nissan Private Lease (Nederland)",389.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/nissan-micra-electric
+NL,private-lease,"Renault Twingo E-Tech","JustLease",389.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/renault-twingo-etech
+NL,private-lease,"Nissan Micra Electric","JustLease",389.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/nissan-micra-electric
+NL,private-lease,"Citroen e-C3","DirectLease",389.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/citroen-e-c3
+NL,private-lease,"BYD Dolphin Surf","JustLease",393.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/byd-dolphin-surf
+NL,private-lease,"Renault 5 E-Tech","Renault Private Lease (Nederland)",394.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/renault-5-etech
+NL,private-lease,"Renault 5 E-Tech","Van Mossel Autolease",394.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/renault-5-etech
+NL,private-lease,"Kia EV2","Kia Private Lease (Nederland)",399.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/kia-ev2
+NL,private-lease,"Citroen e-C3 Aircross","Broekhuis",399.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/citroen-e-c3-aircross
+NL,private-lease,"Cupra Raval","Broekhuis",399.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/cupra-raval
+NL,private-lease,"Hyundai IONIQ 3","Broekhuis",399.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/hyundai-ioniq-3
+NL,private-lease,"Hyundai Inster","JustLease",406.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/hyundai-inster
+NL,private-lease,"Hyundai Inster","DirectLease",409.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/hyundai-inster
+NL,private-lease,"Leapmotor B05","Van Mossel Autolease",409.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/leapmotor-b05
+NL,private-lease,"Leapmotor B03X","Broekhuis",409.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/leapmotor-b03x
+NL,private-lease,"Fiat 500e","Fiat Private Lease (Nederland)",416.00,EUR,48,2026-12-16,https://evlease.net/nl/private-lease/fiat-500e
+NL,private-lease,"Hyundai IONIQ 3","Hyundai Private Lease (Nederland)",419.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/hyundai-ioniq-3
+NL,private-lease,"Leapmotor B03X","Leapmotor Private Lease (Nederland)",419.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/leapmotor-b03x
+NL,private-lease,"Peugeot E-208","Van Mossel Autolease",419.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/peugeot-e-208
+NL,private-lease,"Skoda Epiq","Van Mossel Autolease",419.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/skoda-epiq
+NL,private-lease,"Renault 4 E-Tech","Van Mossel Autolease",424.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/renault-4-etech
+NL,private-lease,"Hyundai IONIQ 3","Ayvens (LeasePlan / ALD)",429.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/hyundai-ioniq-3
+NL,private-lease,"Leapmotor B03X","DirectLease",429.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/leapmotor-b03x
+NL,private-lease,"Nissan Micra Electric","DirectLease",429.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/nissan-micra-electric
+NL,private-lease,"Kia EV2","Van Mossel Autolease",434.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/kia-ev2
+NL,private-lease,"Volkswagen ID.Cross","Volkswagen Private Lease (Nederland)",439.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/volkswagen-id-cross
+NL,private-lease,"Kia EV2","Ayvens (LeasePlan / ALD)",439.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/kia-ev2
+NL,private-lease,"Renault 5 E-Tech","DirectLease",439.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/renault-5-etech
+NL,private-lease,"Opel Corsa Electric","DirectLease",439.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/opel-corsa-electric
+NL,private-lease,"Opel Frontera Electric","DirectLease",439.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/opel-frontera-electric
+NL,private-lease,"Citroen e-C3 Aircross","DirectLease",439.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/citroen-e-c3-aircross
+NL,private-lease,"Hyundai Kona Electric","Broekhuis",439.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/hyundai-kona-electric
+NL,private-lease,"Volkswagen ID.Cross","Broekhuis",439.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/volkswagen-id-cross
+NL,private-lease,"Opel Frontera Electric","Opel Private Lease (Nederland)",441.00,EUR,48,2026-12-16,https://evlease.net/nl/private-lease/opel-frontera-electric
+NL,private-lease,"Peugeot E-208","DirectLease",449.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/peugeot-e-208
+NL,private-lease,"Leapmotor B03X","JustLease",450.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/leapmotor-b03x
+NL,private-lease,"Citroen e-C3","Citroën Private Lease (Nederland)",453.00,EUR,48,2026-12-16,https://evlease.net/nl/private-lease/citroen-e-c3
+NL,private-lease,"Hyundai Kona Electric","Hyundai Private Lease (Nederland)",459.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/hyundai-kona-electric
+NL,private-lease,"Renault 4 E-Tech","DirectLease",459.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/renault-4-etech
+NL,private-lease,"Leapmotor B10","Van Mossel Autolease",459.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/leapmotor-b10
+NL,private-lease,"Citroen e-C3 Aircross","Van Mossel Autolease",459.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/citroen-e-c3-aircross
+NL,private-lease,"Leapmotor B05","DirectLease",469.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/leapmotor-b05
+NL,private-lease,"Opel Corsa Electric","Van Mossel Autolease",469.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/opel-corsa-electric
+NL,private-lease,"Ford Puma Gen-E","Van Mossel Autolease",474.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/ford-puma-gen-e
+NL,private-lease,"Fiat Grande Panda Electric","Fiat Private Lease (Nederland)",477.00,EUR,48,2026-12-16,https://evlease.net/nl/private-lease/fiat-grande-panda
+NL,business-lease,"Volkswagen ID.3","ElektrischeAutoLease.nl",478.00,EUR,,2026-12-14,https://evlease.net/evs/volkswagen-id3
+NL,private-lease,"Leapmotor B05","Leapmotor Private Lease (Nederland)",479.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/leapmotor-b05
+NL,private-lease,"Kia EV2","DirectLease",479.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/kia-ev2
+NL,private-lease,"Cupra Raval","Van Mossel Autolease",479.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/cupra-raval
+NL,private-lease,"Leapmotor B10","Broekhuis",479.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/leapmotor-b10
+NL,private-lease,"Kia EV2","JustLease",481.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/kia-ev2
+NL,private-lease,"Dongfeng Box","JustLease",482.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/dongfeng-box
+NL,private-lease,"Opel Corsa Electric","Opel Private Lease (Nederland)",485.00,EUR,48,2026-12-16,https://evlease.net/nl/private-lease/opel-corsa-electric
+NL,private-lease,"Skoda Epiq","JustLease",487.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/skoda-epiq
+NL,private-lease,"Opel Corsa Electric","Ayvens (LeasePlan / ALD)",489.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/opel-corsa-electric
+NL,private-lease,"Hyundai IONIQ 3","DirectLease",489.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/hyundai-ioniq-3
+NL,private-lease,"Nissan Micra Electric","Van Mossel Autolease",489.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/nissan-micra-electric
+NL,private-lease,"Peugeot E-2008","Van Mossel Autolease",489.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/peugeot-e-2008
+NL,private-lease,"Volkswagen ID.3","Broekhuis",489.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/volkswagen-id3
+NL,private-lease,"Leapmotor B05","JustLease",493.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/leapmotor-b05
+NL,private-lease,"Volkswagen ID.Cross","JustLease",495.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/volkswagen-id-cross
+NL,private-lease,"Jeep Avenger Electric","Jeep Private Lease (Nederland)",499.00,EUR,48,2026-12-16,https://evlease.net/nl/private-lease/jeep-avenger-electric
+NL,private-lease,"MG MGS5 EV","Ayvens (LeasePlan / ALD)",499.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/mg-s5-ev
+NL,private-lease,"Jeep Avenger Electric","DirectLease",499.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/jeep-avenger-electric
+NL,private-lease,"Leapmotor B10","DirectLease",499.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/leapmotor-b10
+NL,private-lease,"Peugeot E-2008","DirectLease",499.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/peugeot-e-2008
+NL,private-lease,"Leapmotor B05","Broekhuis",506.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/leapmotor-b05
+NL,private-lease,"Nissan Leaf","Nissan Private Lease (Nederland)",515.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/nissan-leaf
+NL,private-lease,"Jeep Avenger Electric","JustLease",515.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/jeep-avenger-electric
+NL,private-lease,"Citroen e-C3 Aircross","Citroën Private Lease (Nederland)",518.00,EUR,48,2026-12-16,https://evlease.net/nl/private-lease/citroen-e-c3-aircross
+NL,private-lease,"Toyota Urban Cruiser","Toyota Private Lease (Nederland)",519.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/toyota-urban-cruiser
+NL,private-lease,"MG MGS5 EV","Van Mossel Autolease",519.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/mg-s5-ev
+NL,private-lease,"Leapmotor B10","JustLease",521.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/leapmotor-b10
+NL,private-lease,"Peugeot E-2008","Peugeot Private Lease (Nederland)",522.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/peugeot-e-2008
+NL,private-lease,"Hyundai IONIQ 3","JustLease",522.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/hyundai-ioniq-3
+NL,private-lease,"Kia EV3","Kia Private Lease (Nederland)",524.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/kia-ev3
+NL,private-lease,"Opel Frontera Electric","JustLease",525.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/opel-frontera-electric
+NL,private-lease,"Volvo EX30","Broekhuis",525.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/volvo-ex30
+NL,private-lease,"Opel Corsa Electric","JustLease",526.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/opel-corsa-electric
+NL,private-lease,"Skoda Elroq","Skoda Private Lease (Nederland)",529.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/skoda-elroq
+NL,private-lease,"Kia EV4","Kia Private Lease (Nederland)",529.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/kia-ev4
+NL,private-lease,"BYD Atto 2","BYD Private Lease (Nederland)",529.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/byd-atto-2
+NL,private-lease,"Smart #1","Van Mossel Autolease",529.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/smart-1
+NL,business-lease,"Volkswagen ID.3","ElektrischeAutoLease.nl",531.00,EUR,,2026-12-14,https://evlease.net/evs/volkswagen-id3
+NL,private-lease,"Peugeot E-208","Peugeot Private Lease (Nederland)",532.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/peugeot-e-208
+NL,private-lease,"Ford Explorer Electric","Ford Private Lease (Nederland)",534.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/ford-explorer-ev
+NL,private-lease,"Ford Explorer Electric","Van Mossel Autolease",534.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/ford-explorer-ev
+NL,private-lease,"Skoda Elroq","Van Mossel Autolease",535.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/skoda-elroq
+NL,private-lease,"Ford Puma Gen-E","JustLease",536.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/ford-puma-gen-e
+NL,private-lease,"Volkswagen ID.7","Volkswagen Private Lease (Nederland)",539.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/volkswagen-id7
+NL,private-lease,"Leapmotor B10","Leapmotor Private Lease (Nederland)",539.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/leapmotor-b10
+NL,private-lease,"Hyundai Kona Electric","Ayvens (LeasePlan / ALD)",539.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/hyundai-kona-electric
+NL,private-lease,"MG MG4 Electric","Ayvens (LeasePlan / ALD)",539.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/mg-mg4-electric
+NL,private-lease,"Smart #1","DirectLease",539.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/smart-1
+NL,private-lease,"Hyundai Kona Electric","Van Mossel Autolease",539.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/hyundai-kona-electric
+NL,private-lease,"Volkswagen ID.3","Van Mossel Autolease",539.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/volkswagen-id3
+NL,business-lease,"Renault Megane E-Tech","ElektrischeAutoLease.nl",542.00,EUR,,2026-12-14,https://evlease.net/evs/renault-megane-etech
+NL,business-lease,"Renault Megane E-Tech","ElektrischeAutoLease.nl",542.00,EUR,,2026-12-14,https://evlease.net/evs/renault-megane-etech
+NL,business-lease,"Renault Megane E-Tech","ElektrischeAutoLease.nl",542.00,EUR,,2026-12-14,https://evlease.net/evs/renault-megane-etech
+NL,business-lease,"Renault Megane E-Tech","ElektrischeAutoLease.nl",542.00,EUR,,2026-12-14,https://evlease.net/evs/renault-megane-etech
+NL,business-lease,"Renault Megane E-Tech","ElektrischeAutoLease.nl",542.00,EUR,,2026-12-14,https://evlease.net/evs/renault-megane-etech
+NL,business-lease,"Renault Megane E-Tech","ElektrischeAutoLease.nl",542.00,EUR,,2026-12-14,https://evlease.net/evs/renault-megane-etech
+NL,private-lease,"Alfa Romeo Junior Elettrica","Van Mossel Autolease",542.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/alfa-romeo-junior-elettrica
+NL,private-lease,"MG MGS5 EV","JustLease",545.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/mg-s5-ev
+NL,business-lease,"Polestar 2","ElektrischeAutoLease.nl",548.00,EUR,,2026-12-14,https://evlease.net/evs/polestar-2
+NL,private-lease,"Peugeot E-208","Peugeot Private Lease (Nederland)",548.00,EUR,48,2026-12-16,https://evlease.net/nl/private-lease/peugeot-e-208
+NL,private-lease,"Renault Megane E-Tech","Renault Private Lease (Nederland)",549.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/renault-megane-etech
+NL,private-lease,"Toyota C-HR+","Toyota Private Lease (Nederland)",549.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/toyota-c-hr
+NL,private-lease,"Nissan Leaf","JustLease",549.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/nissan-leaf
+NL,private-lease,"Hyundai Kona Electric","DirectLease",549.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/hyundai-kona-electric
+NL,private-lease,"Volvo EX30","Van Mossel Autolease",549.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/volvo-ex30
+NL,private-lease,"Opel Mokka Electric","Van Mossel Autolease",549.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/opel-mokka-electric
+NL,private-lease,"Ford Explorer Electric","Broekhuis",549.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/ford-explorer-ev
+NL,business-lease,"Kia EV6","ElektrischeAutoLease.nl",550.00,EUR,,2026-12-14,https://evlease.net/evs/kia-ev6
+NL,business-lease,"Jeep Avenger Electric","ElektrischeAutoLease.nl",551.00,EUR,,2026-12-14,https://evlease.net/evs/jeep-avenger-electric
+NL,private-lease,"Toyota Urban Cruiser","JustLease",551.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/toyota-urban-cruiser
+NL,private-lease,"Smart #1","JustLease",553.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/smart-1
+NL,business-lease,"Tesla Model 3","ElektrischeAutoLease.nl",554.00,EUR,,2026-12-14,https://evlease.net/evs/tesla-model-3
+NL,business-lease,"Kia EV3","ElektrischeAutoLease.nl",554.00,EUR,,2026-12-14,https://evlease.net/evs/kia-ev3
+NL,private-lease,"Volvo EX30","Volvo Private Lease (Nederland)",555.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/volvo-ex30
+NL,private-lease,"Peugeot E-2008","JustLease",555.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/peugeot-e-2008
+NL,private-lease,"Ford Capri","Broekhuis",555.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/ford-capri
+NL,business-lease,"Renault Megane E-Tech","ElektrischeAutoLease.nl",559.00,EUR,,2026-12-14,https://evlease.net/evs/renault-megane-etech
+NL,private-lease,"Volkswagen ID.3","Volkswagen Private Lease (Nederland)",559.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/volkswagen-id3
+NL,private-lease,"Volvo EX30","Ayvens (LeasePlan / ALD)",559.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/volvo-ex30
+NL,private-lease,"Fiat 600e","DirectLease",559.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/fiat-600e
+NL,private-lease,"Alpine A290","Van Mossel Autolease",559.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/alpine-a290
+NL,private-lease,"Volkswagen ID.3","Van Mossel Autolease",559.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/volkswagen-id3
+NL,business-lease,"Polestar 2","ElektrischeAutoLease.nl",565.00,EUR,,2026-12-14,https://evlease.net/evs/polestar-2
+NL,business-lease,"Polestar 2","ElektrischeAutoLease.nl",565.00,EUR,,2026-12-14,https://evlease.net/evs/polestar-2
+NL,business-lease,"Polestar 2","ElektrischeAutoLease.nl",565.00,EUR,,2026-12-14,https://evlease.net/evs/polestar-2
+NL,business-lease,"Polestar 2","ElektrischeAutoLease.nl",565.00,EUR,,2026-12-14,https://evlease.net/evs/polestar-2
+NL,business-lease,"Polestar 2","ElektrischeAutoLease.nl",565.00,EUR,,2026-12-14,https://evlease.net/evs/polestar-2
+NL,business-lease,"Polestar 2","ElektrischeAutoLease.nl",565.00,EUR,,2026-12-14,https://evlease.net/evs/polestar-2
+NL,business-lease,"Polestar 2","ElektrischeAutoLease.nl",565.00,EUR,,2026-12-14,https://evlease.net/evs/polestar-2
+NL,private-lease,"MG MG4 Electric","JustLease",565.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/mg-mg4-electric
+NL,private-lease,"Fiat 600e","Fiat Private Lease (Nederland)",568.00,EUR,48,2026-12-16,https://evlease.net/nl/private-lease/fiat-600e
+NL,private-lease,"Volkswagen ID.4","Volkswagen Private Lease (Nederland)",569.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/volkswagen-id4
+NL,private-lease,"Kia EV3","Ayvens (LeasePlan / ALD)",569.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/kia-ev3
+NL,private-lease,"MG MG4 Electric","Van Mossel Autolease",569.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/mg-mg4-electric
+NL,business-lease,"Renault Megane E-Tech","ElektrischeAutoLease.nl",570.00,EUR,,2026-12-14,https://evlease.net/evs/renault-megane-etech
+NL,business-lease,"Renault Megane E-Tech","ElektrischeAutoLease.nl",570.00,EUR,,2026-12-14,https://evlease.net/evs/renault-megane-etech
+NL,business-lease,"Renault Megane E-Tech","ElektrischeAutoLease.nl",570.00,EUR,,2026-12-14,https://evlease.net/evs/renault-megane-etech
+NL,business-lease,"Renault Megane E-Tech","ElektrischeAutoLease.nl",570.00,EUR,,2026-12-14,https://evlease.net/evs/renault-megane-etech
+NL,business-lease,"Renault Megane E-Tech","ElektrischeAutoLease.nl",572.00,EUR,,2026-12-14,https://evlease.net/evs/renault-megane-etech
+NL,business-lease,"Skoda Enyaq","ElektrischeAutoLease.nl",578.00,EUR,,2026-12-14,https://evlease.net/evs/skoda-enyaq
+NL,business-lease,"Skoda Enyaq","ElektrischeAutoLease.nl",578.00,EUR,,2026-12-14,https://evlease.net/evs/skoda-enyaq
+NL,business-lease,"Skoda Enyaq","ElektrischeAutoLease.nl",578.00,EUR,,2026-12-14,https://evlease.net/evs/skoda-enyaq
+NL,business-lease,"Skoda Enyaq","ElektrischeAutoLease.nl",578.00,EUR,,2026-12-14,https://evlease.net/evs/skoda-enyaq
+NL,business-lease,"Skoda Enyaq","ElektrischeAutoLease.nl",578.00,EUR,,2026-12-14,https://evlease.net/evs/skoda-enyaq
+NL,private-lease,"Renault Scenic E-Tech","Renault Private Lease (Nederland)",579.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/renault-scenic-etech
+NL,private-lease,"Tesla Model 3","Ayvens (LeasePlan / ALD)",579.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/tesla-model-3
+NL,private-lease,"BYD Atto 2","JustLease",582.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/byd-atto-2
+NL,private-lease,"MINI Cooper Electric","JustLease",584.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/mini-cooper-electric
+NL,business-lease,"Volkswagen ID.3","ElektrischeAutoLease.nl",585.00,EUR,,2026-12-14,https://evlease.net/evs/volkswagen-id3
+NL,business-lease,"Polestar 2","ElektrischeAutoLease.nl",588.00,EUR,,2026-12-14,https://evlease.net/evs/polestar-2
+NL,business-lease,"Polestar 2","ElektrischeAutoLease.nl",588.00,EUR,,2026-12-14,https://evlease.net/evs/polestar-2
+NL,private-lease,"Toyota C-HR+","JustLease",588.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/toyota-c-hr
+NL,private-lease,"Kia EV4","Van Mossel Autolease",589.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/kia-ev4
+NL,private-lease,"Ford Capri","Van Mossel Autolease",589.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/ford-capri
+NL,private-lease,"Peugeot E-3008","Broekhuis",589.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/peugeot-e-3008
+NL,business-lease,"Skoda Enyaq","ElektrischeAutoLease.nl",594.00,EUR,,2026-12-14,https://evlease.net/evs/skoda-enyaq
+NL,business-lease,"Skoda Enyaq","ElektrischeAutoLease.nl",594.00,EUR,,2026-12-14,https://evlease.net/evs/skoda-enyaq
+NL,business-lease,"Skoda Enyaq","ElektrischeAutoLease.nl",594.00,EUR,,2026-12-14,https://evlease.net/evs/skoda-enyaq
+NL,business-lease,"Skoda Enyaq","ElektrischeAutoLease.nl",594.00,EUR,,2026-12-14,https://evlease.net/evs/skoda-enyaq
+NL,business-lease,"Skoda Enyaq","ElektrischeAutoLease.nl",594.00,EUR,,2026-12-14,https://evlease.net/evs/skoda-enyaq
+NL,private-lease,"Kia EV5","Kia Private Lease (Nederland)",599.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/kia-ev5
+NL,private-lease,"Opel Mokka Electric","Opel Private Lease (Nederland)",599.00,EUR,48,2026-12-16,https://evlease.net/nl/private-lease/opel-mokka-electric
+NL,private-lease,"Mazda 6e","Mazda Private Lease (Nederland)",599.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/mazda-6e
+NL,private-lease,"Alpine A290","DirectLease",599.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/alpine-a290
+NL,private-lease,"Kia EV3","DirectLease",599.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/kia-ev3
+NL,private-lease,"Opel Grandland Electric","Van Mossel Autolease",599.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/opel-grandland-electric
+NL,private-lease,"BYD Atto 3","BYD Private Lease (Nederland)",600.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/byd-atto-3
+NL,business-lease,"Renault Megane E-Tech","ElektrischeAutoLease.nl",603.00,EUR,,2026-12-14,https://evlease.net/evs/renault-megane-etech
+NL,business-lease,"Renault Megane E-Tech","ElektrischeAutoLease.nl",603.00,EUR,,2026-12-14,https://evlease.net/evs/renault-megane-etech
+NL,business-lease,"Polestar 2","ElektrischeAutoLease.nl",605.00,EUR,,2026-12-14,https://evlease.net/evs/polestar-2
+NL,business-lease,"Polestar 2","ElektrischeAutoLease.nl",605.00,EUR,,2026-12-14,https://evlease.net/evs/polestar-2
+NL,business-lease,"Polestar 2","ElektrischeAutoLease.nl",605.00,EUR,,2026-12-14,https://evlease.net/evs/polestar-2
+NL,business-lease,"Cupra Born","ElektrischeAutoLease.nl",605.00,EUR,,2026-12-14,https://evlease.net/evs/cupra-born
+NL,business-lease,"Polestar 2","ElektrischeAutoLease.nl",605.00,EUR,,2026-12-14,https://evlease.net/evs/polestar-2
+NL,private-lease,"Peugeot E-2008","Peugeot Private Lease (Nederland)",607.00,EUR,48,2026-12-16,https://evlease.net/nl/private-lease/peugeot-e-2008
+NL,private-lease,"Nissan Ariya","Van Mossel Autolease",609.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/nissan-ariya
+NL,private-lease,"Nissan Leaf","Van Mossel Autolease",609.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/nissan-leaf
+NL,private-lease,"Peugeot E-5008","Broekhuis",609.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/peugeot-e-5008
+NL,business-lease,"Kia EV3","ElektrischeAutoLease.nl",610.00,EUR,,2026-12-14,https://evlease.net/evs/kia-ev3
+NL,business-lease,"Polestar 2","ElektrischeAutoLease.nl",614.00,EUR,,2026-12-14,https://evlease.net/evs/polestar-2
+NL,business-lease,"Renault Megane E-Tech","ElektrischeAutoLease.nl",614.00,EUR,,2026-12-14,https://evlease.net/evs/renault-megane-etech
+NL,business-lease,"Renault Megane E-Tech","ElektrischeAutoLease.nl",614.00,EUR,,2026-12-14,https://evlease.net/evs/renault-megane-etech
+NL,business-lease,"Renault Megane E-Tech","ElektrischeAutoLease.nl",614.00,EUR,,2026-12-14,https://evlease.net/evs/renault-megane-etech
+NL,business-lease,"Renault Megane E-Tech","ElektrischeAutoLease.nl",614.00,EUR,,2026-12-14,https://evlease.net/evs/renault-megane-etech
+NL,business-lease,"Renault Megane E-Tech","ElektrischeAutoLease.nl",614.00,EUR,,2026-12-14,https://evlease.net/evs/renault-megane-etech
+NL,business-lease,"Kia EV6","ElektrischeAutoLease.nl",617.00,EUR,,2026-12-14,https://evlease.net/evs/kia-ev6
+NL,business-lease,"Volkswagen ID.4","ElektrischeAutoLease.nl",618.00,EUR,,2026-12-14,https://evlease.net/evs/volkswagen-id4
+NL,business-lease,"Skoda Enyaq","ElektrischeAutoLease.nl",619.00,EUR,,2026-12-14,https://evlease.net/evs/skoda-enyaq
+NL,business-lease,"Skoda Enyaq","ElektrischeAutoLease.nl",619.00,EUR,,2026-12-14,https://evlease.net/evs/skoda-enyaq
+NL,business-lease,"Skoda Enyaq","ElektrischeAutoLease.nl",619.00,EUR,,2026-12-14,https://evlease.net/evs/skoda-enyaq
+NL,private-lease,"Nissan Ariya","Nissan Private Lease (Nederland)",619.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/nissan-ariya
+NL,private-lease,"Ford Explorer Electric","DirectLease",619.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/ford-explorer-ev
+NL,private-lease,"Renault Scenic E-Tech","Van Mossel Autolease",619.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/renault-scenic-etech
+NL,private-lease,"Leapmotor C10","Leapmotor Private Lease (Nederland)",629.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/leapmotor-c10
+NL,business-lease,"Ford Explorer Electric","ElektrischeAutoLease.nl",630.00,EUR,,2026-12-14,https://evlease.net/evs/ford-explorer-ev
+NL,private-lease,"Volkswagen ID.7","Volkswagen Private Lease (Nederland)",639.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/volkswagen-id7
+NL,private-lease,"Kia EV4","DirectLease",639.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/kia-ev4
+NL,private-lease,"Volvo EX40","Broekhuis",641.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/volvo-ex40
+NL,business-lease,"Tesla Model 3","ElektrischeAutoLease.nl",645.00,EUR,,2026-12-14,https://evlease.net/evs/tesla-model-3
+NL,private-lease,"Kia EV3","Van Mossel Autolease",649.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/kia-ev3
+NL,private-lease,"Peugeot E-5008","Van Mossel Autolease",649.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/peugeot-e-5008
+NL,private-lease,"Leapmotor C10","Van Mossel Autolease",650.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/leapmotor-c10
+NL,business-lease,"Skoda Enyaq","ElektrischeAutoLease.nl",651.00,EUR,,2026-12-14,https://evlease.net/evs/skoda-enyaq
+NL,business-lease,"Skoda Enyaq","ElektrischeAutoLease.nl",651.00,EUR,,2026-12-14,https://evlease.net/evs/skoda-enyaq
+NL,business-lease,"Skoda Enyaq","ElektrischeAutoLease.nl",651.00,EUR,,2026-12-14,https://evlease.net/evs/skoda-enyaq
+NL,business-lease,"Skoda Enyaq","ElektrischeAutoLease.nl",651.00,EUR,,2026-12-14,https://evlease.net/evs/skoda-enyaq
+NL,business-lease,"Skoda Enyaq","ElektrischeAutoLease.nl",651.00,EUR,,2026-12-14,https://evlease.net/evs/skoda-enyaq
+NL,business-lease,"Skoda Enyaq","ElektrischeAutoLease.nl",651.00,EUR,,2026-12-14,https://evlease.net/evs/skoda-enyaq
+NL,business-lease,"Skoda Enyaq","ElektrischeAutoLease.nl",651.00,EUR,,2026-12-14,https://evlease.net/evs/skoda-enyaq
+NL,business-lease,"Skoda Enyaq","ElektrischeAutoLease.nl",651.00,EUR,,2026-12-14,https://evlease.net/evs/skoda-enyaq
+NL,business-lease,"Skoda Enyaq","ElektrischeAutoLease.nl",651.00,EUR,,2026-12-14,https://evlease.net/evs/skoda-enyaq
+NL,private-lease,"Toyota bZ4X","Toyota Private Lease (Nederland)",655.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/toyota-bz4x
+NL,business-lease,"Ford Explorer Electric","ElektrischeAutoLease.nl",659.00,EUR,,2026-12-14,https://evlease.net/evs/ford-explorer-ev
+NL,private-lease,"Tesla Model Y","Ayvens (LeasePlan / ALD)",659.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/tesla-model-y
+NL,business-lease,"Tesla Model Y","ElektrischeAutoLease.nl",661.00,EUR,,2026-12-14,https://evlease.net/evs/tesla-model-y
+NL,private-lease,"Hyundai IONIQ 5","Ayvens (LeasePlan / ALD)",664.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/hyundai-ioniq-5
+NL,private-lease,"Hyundai IONIQ 5","Hyundai Private Lease (Nederland)",665.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/hyundai-ioniq-5
+NL,business-lease,"Renault Megane E-Tech","ElektrischeAutoLease.nl",668.00,EUR,,2026-12-14,https://evlease.net/evs/renault-megane-etech
+NL,business-lease,"Renault Megane E-Tech","ElektrischeAutoLease.nl",668.00,EUR,,2026-12-14,https://evlease.net/evs/renault-megane-etech
+NL,business-lease,"Renault Megane E-Tech","ElektrischeAutoLease.nl",668.00,EUR,,2026-12-14,https://evlease.net/evs/renault-megane-etech
+NL,business-lease,"Renault Megane E-Tech","ElektrischeAutoLease.nl",668.00,EUR,,2026-12-14,https://evlease.net/evs/renault-megane-etech
+NL,business-lease,"Renault Megane E-Tech","ElektrischeAutoLease.nl",668.00,EUR,,2026-12-14,https://evlease.net/evs/renault-megane-etech
+NL,private-lease,"Skoda Enyaq","Skoda Private Lease (Nederland)",669.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/skoda-enyaq
+NL,business-lease,"Skoda Enyaq","ElektrischeAutoLease.nl",670.00,EUR,,2026-12-14,https://evlease.net/evs/skoda-enyaq
+NL,private-lease,"BYD Seal","BYD Private Lease (Nederland)",679.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/byd-seal
+NL,private-lease,"Kia EV5","Van Mossel Autolease",684.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/kia-ev5
+NL,business-lease,"Ford Mustang Mach-E","ElektrischeAutoLease.nl",685.00,EUR,,2026-12-14,https://evlease.net/evs/ford-mustang-mache
+NL,private-lease,"Opel Grandland Electric","Opel Private Lease (Nederland)",689.00,EUR,48,2026-12-16,https://evlease.net/nl/private-lease/opel-grandland-electric
+NL,private-lease,"Kia EV4","Kia Private Lease (Nederland)",694.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/kia-ev4
+NL,private-lease,"Hyundai IONIQ 6","Hyundai Private Lease (Nederland)",699.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/hyundai-ioniq-6
+NL,private-lease,"Volvo EX40","Volvo Private Lease (Nederland)",699.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/volvo-ex40
+NL,private-lease,"Mercedes-Benz CLA Electric","Van Mossel Autolease",699.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/mercedes-cla-electric
+NL,business-lease,"Volkswagen ID.4","ElektrischeAutoLease.nl",719.00,EUR,,2026-12-14,https://evlease.net/evs/volkswagen-id4
+NL,private-lease,"Škoda Peaq","Skoda Private Lease (Nederland)",719.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/skoda-peaq
+NL,private-lease,"Peugeot E-3008","Peugeot Private Lease (Nederland)",719.00,EUR,48,2026-12-16,https://evlease.net/nl/private-lease/peugeot-e-3008
+NL,private-lease,"Opel Grandland Electric","Ayvens (LeasePlan / ALD)",724.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/opel-grandland-electric
+NL,private-lease,"Kia EV6","Kia Private Lease (Nederland)",734.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/kia-ev6
+NL,private-lease,"Polestar 2","Van Mossel Autolease",749.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/polestar-2
+NL,private-lease,"Ford Mustang Mach-E","Ford Private Lease (Nederland)",759.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/ford-mustang-mache
+NL,private-lease,"Peugeot E-5008","Peugeot Private Lease (Nederland)",765.00,EUR,48,2026-12-16,https://evlease.net/nl/private-lease/peugeot-e-5008
+NL,business-lease,"Ford Mustang Mach-E","ElektrischeAutoLease.nl",768.00,EUR,,2026-12-14,https://evlease.net/evs/ford-mustang-mache
+NL,private-lease,"Audi Q4 e-tron","Audi Private Lease (Nederland)",769.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/audi-q4-etron
+NL,business-lease,"Tesla Model 3","ElektrischeAutoLease.nl",771.00,EUR,,2026-12-14,https://evlease.net/evs/tesla-model-3
+NL,private-lease,"Polestar 2","DirectLease",779.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/polestar-2
+NL,private-lease,"Peugeot E-208","Peugeot Private Lease (Nederland)",780.00,EUR,48,2026-12-16,https://evlease.net/nl/private-lease/peugeot-e-208
+NL,business-lease,"Ford Explorer Electric","ElektrischeAutoLease.nl",788.00,EUR,,2026-12-14,https://evlease.net/evs/ford-explorer-ev
+NL,business-lease,"Volkswagen ID.4","ElektrischeAutoLease.nl",809.00,EUR,,2026-12-14,https://evlease.net/evs/volkswagen-id4
+NL,business-lease,"Tesla Model Y","ElektrischeAutoLease.nl",811.00,EUR,,2026-12-14,https://evlease.net/evs/tesla-model-y
+NL,private-lease,"Volkswagen ID. Buzz","Volkswagen Private Lease (Nederland)",819.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/volkswagen-id-buzz
+NL,business-lease,"Ford Mustang Mach-E","ElektrischeAutoLease.nl",892.00,EUR,,2026-12-14,https://evlease.net/evs/ford-mustang-mache
+NL,business-lease,"Polestar 3","ElektrischeAutoLease.nl",904.00,EUR,,2026-12-14,https://evlease.net/evs/polestar-3
+NL,private-lease,"Polestar 4","Van Mossel Autolease",919.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/polestar-4
+NL,private-lease,"Kia EV9","Kia Private Lease (Nederland)",959.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/kia-ev9
+NL,business-lease,"BMW iX3","ElektrischeAutoLease.nl",982.00,EUR,,2026-12-14,https://evlease.net/evs/bmw-ix3
+NL,private-lease,"Hyundai IONIQ 9","Hyundai Private Lease (Nederland)",985.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/hyundai-ioniq-9
+NL,private-lease,"Audi A6 e-tron","Audi Private Lease (Nederland)",989.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/audi-a6-etron
+NL,private-lease,"Audi Q6 e-tron","Audi Private Lease (Nederland)",1019.00,EUR,60,2026-12-16,https://evlease.net/nl/private-lease/audi-q6-etron
+NL,business-lease,"Porsche Taycan","ElektrischeAutoLease.nl",1059.00,EUR,,2026-12-14,https://evlease.net/evs/porsche-taycan
+NL,private-lease,"Hyundai IONIQ 9","Ayvens (LeasePlan / ALD)",1099.00,EUR,72,2026-12-16,https://evlease.net/nl/private-lease/hyundai-ioniq-9
+NL,business-lease,"Porsche Taycan","ElektrischeAutoLease.nl",1170.00,EUR,,2026-12-14,https://evlease.net/evs/porsche-taycan
+NL,business-lease,"Porsche Taycan","ElektrischeAutoLease.nl",1300.00,EUR,,2026-12-14,https://evlease.net/evs/porsche-taycan
+NL,business-lease,"Porsche Taycan","ElektrischeAutoLease.nl",1358.00,EUR,,2026-12-14,https://evlease.net/evs/porsche-taycan
+NL,business-lease,"Audi e-tron","ElektrischeAutoLease.nl",1550.00,EUR,,2026-12-14,https://evlease.net/evs/audi-e-tron
+DE,business-lease,"MG MG4 Electric","LeasingMarkt.de",142.02,EUR,48,2026-12-14,https://evlease.net/evs/mg-mg4-electric
+DE,private-lease,"MG MG4 Electric","LeasingMarkt.de",169.00,EUR,48,2026-12-14,https://evlease.net/evs/mg-mg4-electric
+DE,business-lease,"Hyundai IONIQ 5","LeasingMarkt.de",176.17,EUR,48,2026-12-14,https://evlease.net/evs/hyundai-ioniq-5
+DE,business-lease,"Nissan Micra Electric","LeasingMarkt.de",213.00,EUR,60,2026-12-14,https://evlease.net/evs/nissan-micra-electric
+DE,business-lease,"MG MG4 Electric","LeasingMarkt.de",218.49,EUR,60,2026-12-14,https://evlease.net/evs/mg-mg4-electric
+DE,business-lease,"Opel Grandland Electric","LeasingMarkt.de",222.69,EUR,24,2026-12-14,https://evlease.net/evs/opel-grandland-electric
+DE,business-lease,"Cupra Tavascan","LeasingMarkt.de",223.00,EUR,30,2026-12-14,https://evlease.net/evs/cupra-tavascan
+DE,business-lease,"Volkswagen ID.3","LeasingMarkt.de",226.05,EUR,48,2026-12-14,https://evlease.net/evs/volkswagen-id3
+DE,private-lease,"Fiat Grande Panda Electric","LeasingMarkt.de",227.89,EUR,36,2026-12-14,https://evlease.net/evs/fiat-grande-panda
+DE,business-lease,"Opel Grandland Electric","LeasingMarkt.de",234.00,EUR,24,2026-12-14,https://evlease.net/evs/opel-grandland-electric
+DE,business-lease,"Renault Megane E-Tech","LeasingMarkt.de",239.50,EUR,60,2026-12-14,https://evlease.net/evs/renault-megane-etech
+DE,business-lease,"Hyundai IONIQ 5","LeasingMarkt.de",249.50,EUR,48,2026-12-14,https://evlease.net/evs/hyundai-ioniq-5
+DE,business-lease,"Cupra Raval","LeasingMarkt.de",251.26,EUR,48,2026-12-14,https://evlease.net/evs/cupra-raval
+DE,business-lease,"Hyundai IONIQ 5","LeasingMarkt.de",251.83,EUR,48,2026-12-14,https://evlease.net/evs/hyundai-ioniq-5
+DE,business-lease,"Leapmotor B10","LeasingMarkt.de",252.10,EUR,48,2026-12-14,https://evlease.net/evs/leapmotor-b10
+DE,business-lease,"Hyundai IONIQ 5","LeasingMarkt.de",261.34,EUR,48,2026-12-14,https://evlease.net/evs/hyundai-ioniq-5
+DE,private-lease,"MG MGS5 EV","LeasingMarkt.de",263.37,EUR,60,2026-12-14,https://evlease.net/evs/mg-s5-ev
+DE,business-lease,"Hyundai IONIQ 5","LeasingMarkt.de",264.00,EUR,48,2026-12-14,https://evlease.net/evs/hyundai-ioniq-5
+DE,business-lease,"Ford Explorer Electric","LeasingMarkt.de",265.00,EUR,48,2026-12-14,https://evlease.net/evs/ford-explorer-ev
+DE,business-lease,"Cupra Born","LeasingMarkt.de",267.23,EUR,48,2026-12-14,https://evlease.net/evs/cupra-born
+DE,business-lease,"MG MGS5 EV","LeasingMarkt.de",268.07,EUR,60,2026-12-14,https://evlease.net/evs/mg-s5-ev
+DE,private-lease,"Volkswagen ID.3","LeasingMarkt.de",269.00,EUR,48,2026-12-14,https://evlease.net/evs/volkswagen-id3
+DE,business-lease,"Ford Explorer Electric","LeasingMarkt.de",272.74,EUR,54,2026-12-14,https://evlease.net/evs/ford-explorer-ev
+DE,business-lease,"Hyundai IONIQ 5","LeasingMarkt.de",274.79,EUR,48,2026-12-14,https://evlease.net/evs/hyundai-ioniq-5
+DE,business-lease,"Hyundai IONIQ 5","LeasingMarkt.de",274.88,EUR,48,2026-12-14,https://evlease.net/evs/hyundai-ioniq-5
+DE,business-lease,"Cupra Raval","LeasingMarkt.de",275.63,EUR,48,2026-12-14,https://evlease.net/evs/cupra-raval
+DE,business-lease,"Jeep Avenger Electric","LeasingMarkt.de",276.47,EUR,60,2026-12-14,https://evlease.net/evs/jeep-avenger-electric
+DE,business-lease,"Alpine A290","LeasingMarkt.de",277.00,EUR,60,2026-12-14,https://evlease.net/evs/alpine-a290
+DE,business-lease,"Kia EV4","LeasingMarkt.de",279.83,EUR,48,2026-12-14,https://evlease.net/evs/kia-ev4
+DE,business-lease,"Kia EV4","LeasingMarkt.de",279.83,EUR,48,2026-12-14,https://evlease.net/evs/kia-ev4
+DE,business-lease,"Volkswagen ID.Cross","LeasingMarkt.de",283.00,EUR,48,2026-12-14,https://evlease.net/evs/volkswagen-id-cross
+DE,business-lease,"Kia PV5","LeasingMarkt.de",285.00,EUR,60,2026-12-14,https://evlease.net/evs/kia-pv5
+DE,private-lease,"Renault Megane E-Tech","LeasingMarkt.de",285.00,EUR,60,2026-12-14,https://evlease.net/evs/renault-megane-etech
+DE,business-lease,"Opel Grandland Electric","LeasingMarkt.de",289.00,EUR,24,2026-12-14,https://evlease.net/evs/opel-grandland-electric
+DE,private-lease,"Hyundai IONIQ 3","LeasingMarkt.de",289.00,EUR,48,2026-12-14,https://evlease.net/evs/hyundai-ioniq-3
+DE,business-lease,"Kia EV3","LeasingMarkt.de",289.40,EUR,48,2026-12-14,https://evlease.net/evs/kia-ev3
+DE,business-lease,"Cupra Raval","LeasingMarkt.de",295.88,EUR,48,2026-12-14,https://evlease.net/evs/cupra-raval
+DE,business-lease,"Ford Explorer Electric","LeasingMarkt.de",299.00,EUR,54,2026-12-14,https://evlease.net/evs/ford-explorer-ev
+DE,private-lease,"Cupra Raval","LeasingMarkt.de",299.00,EUR,48,2026-12-14,https://evlease.net/evs/cupra-raval
+DE,private-lease,"Leapmotor B10","LeasingMarkt.de",300.00,EUR,48,2026-12-14,https://evlease.net/evs/leapmotor-b10
+DE,business-lease,"Volkswagen ID.4","LeasingMarkt.de",300.84,EUR,42,2026-12-14,https://evlease.net/evs/volkswagen-id4
+DE,business-lease,"Peugeot E-3008","LeasingMarkt.de",301.26,EUR,36,2026-12-14,https://evlease.net/evs/peugeot-e-3008
+DE,business-lease,"Jeep Avenger Electric","LeasingMarkt.de",302.22,EUR,36,2026-12-14,https://evlease.net/evs/jeep-avenger-electric
+DE,business-lease,"Volvo EX30","LeasingMarkt.de",304.48,EUR,36,2026-12-14,https://evlease.net/evs/volvo-ex30
+DE,business-lease,"Volkswagen ID. Buzz","LeasingMarkt.de",305.00,EUR,72,2026-12-14,https://evlease.net/evs/volkswagen-id-buzz
+DE,business-lease,"Mazda 6e","LeasingMarkt.de",306.63,EUR,60,2026-12-14,https://evlease.net/evs/mazda-6e
+DE,private-lease,"Cupra Raval","LeasingMarkt.de",309.00,EUR,48,2026-12-14,https://evlease.net/evs/cupra-raval
+DE,private-lease,"Kia EV4","LeasingMarkt.de",311.06,EUR,48,2026-12-14,https://evlease.net/evs/kia-ev4
+DE,private-lease,"Peugeot E-2008","LeasingMarkt.de",311.41,EUR,48,2026-12-14,https://evlease.net/evs/peugeot-e-2008
+DE,private-lease,"Kia EV2","LeasingMarkt.de",315.00,EUR,60,2026-12-14,https://evlease.net/evs/kia-ev2
+DE,business-lease,"Alpine A290","LeasingMarkt.de",315.97,EUR,60,2026-12-14,https://evlease.net/evs/alpine-a290
+DE,business-lease,"Peugeot E-208","LeasingMarkt.de",316.17,EUR,48,2026-12-14,https://evlease.net/evs/peugeot-e-208
+DE,private-lease,"Toyota C-HR+","LeasingMarkt.de",318.00,EUR,48,2026-12-14,https://evlease.net/evs/toyota-c-hr
+DE,private-lease,"Cupra Born","LeasingMarkt.de",318.00,EUR,48,2026-12-14,https://evlease.net/evs/cupra-born
+DE,business-lease,"Volkswagen ID.Cross","LeasingMarkt.de",318.11,EUR,48,2026-12-14,https://evlease.net/evs/volkswagen-id-cross
+DE,private-lease,"Volkswagen ID.Cross","LeasingMarkt.de",319.00,EUR,48,2026-12-14,https://evlease.net/evs/volkswagen-id-cross
+DE,private-lease,"Jeep Avenger Electric","LeasingMarkt.de",319.00,EUR,48,2026-12-14,https://evlease.net/evs/jeep-avenger-electric
+DE,private-lease,"MG MGS5 EV","LeasingMarkt.de",319.00,EUR,60,2026-12-14,https://evlease.net/evs/mg-s5-ev
+DE,private-lease,"MG MGS5 EV","LeasingMarkt.de",319.02,EUR,60,2026-12-14,https://evlease.net/evs/mg-s5-ev
+DE,business-lease,"Volkswagen ID.3","LeasingMarkt.de",324.00,EUR,48,2026-12-14,https://evlease.net/evs/volkswagen-id3
+DE,business-lease,"Renault Scenic E-Tech","LeasingMarkt.de",325.00,EUR,60,2026-12-14,https://evlease.net/evs/renault-scenic-etech
+DE,private-lease,"Ford Explorer Electric","LeasingMarkt.de",326.00,EUR,48,2026-12-14,https://evlease.net/evs/ford-explorer-ev
+DE,private-lease,"Cupra Raval","LeasingMarkt.de",328.00,EUR,48,2026-12-14,https://evlease.net/evs/cupra-raval
+DE,private-lease,"Volkswagen ID.Cross","LeasingMarkt.de",328.44,EUR,48,2026-12-14,https://evlease.net/evs/volkswagen-id-cross
+DE,private-lease,"Jeep Avenger Electric","LeasingMarkt.de",329.00,EUR,60,2026-12-14,https://evlease.net/evs/jeep-avenger-electric
+DE,private-lease,"Kia EV4","LeasingMarkt.de",333.00,EUR,48,2026-12-14,https://evlease.net/evs/kia-ev4
+DE,private-lease,"Kia EV4","LeasingMarkt.de",333.00,EUR,48,2026-12-14,https://evlease.net/evs/kia-ev4
+DE,business-lease,"Toyota bZ4X","LeasingMarkt.de",335.29,EUR,60,2026-12-14,https://evlease.net/evs/toyota-bz4x
+DE,business-lease,"Ford Explorer Electric","LeasingMarkt.de",336.00,EUR,60,2026-12-14,https://evlease.net/evs/ford-explorer-ev
+DE,private-lease,"Volkswagen ID.Cross","LeasingMarkt.de",336.77,EUR,48,2026-12-14,https://evlease.net/evs/volkswagen-id-cross
+DE,business-lease,"Renault Megane E-Tech","LeasingMarkt.de",345.37,EUR,60,2026-12-14,https://evlease.net/evs/renault-megane-etech
+DE,business-lease,"Kia PV5","LeasingMarkt.de",347.06,EUR,60,2026-12-14,https://evlease.net/evs/kia-pv5
+DE,business-lease,"Škoda Peaq","LeasingMarkt.de",349.00,EUR,48,2026-12-14,https://evlease.net/evs/skoda-peaq
+DE,business-lease,"Volkswagen ID. Tiguan","LeasingMarkt.de",352.10,EUR,36,2026-12-14,https://evlease.net/evs/volkswagen-id-tiguan
+DE,business-lease,"Mazda 6e","LeasingMarkt.de",353.64,EUR,60,2026-12-14,https://evlease.net/evs/mazda-6e
+DE,private-lease,"Volkswagen ID.4","LeasingMarkt.de",358.00,EUR,42,2026-12-14,https://evlease.net/evs/volkswagen-id4
+DE,private-lease,"Volkswagen ID.Cross","LeasingMarkt.de",359.00,EUR,48,2026-12-14,https://evlease.net/evs/volkswagen-id-cross
+DE,private-lease,"Kia EV3","LeasingMarkt.de",360.00,EUR,48,2026-12-14,https://evlease.net/evs/kia-ev3
+DE,business-lease,"Audi Q4 e-tron","LeasingMarkt.de",360.50,EUR,48,2026-12-14,https://evlease.net/evs/audi-q4-etron
+DE,business-lease,"Audi Q4 e-tron","LeasingMarkt.de",360.50,EUR,48,2026-12-14,https://evlease.net/evs/audi-q4-etron
+DE,private-lease,"Volvo EX30","LeasingMarkt.de",362.33,EUR,36,2026-12-14,https://evlease.net/evs/volvo-ex30
+DE,business-lease,"BMW iX1","LeasingMarkt.de",363.03,EUR,42,2026-12-14,https://evlease.net/evs/bmw-ix1
+DE,private-lease,"Mazda 6e","LeasingMarkt.de",364.89,EUR,60,2026-12-14,https://evlease.net/evs/mazda-6e
+DE,business-lease,"Volkswagen ID.7","LeasingMarkt.de",368.91,EUR,48,2026-12-14,https://evlease.net/evs/volkswagen-id7
+DE,business-lease,"Volkswagen ID. Tiguan","LeasingMarkt.de",369.00,EUR,48,2026-12-14,https://evlease.net/evs/volkswagen-id-tiguan
+DE,private-lease,"Toyota C-HR+","LeasingMarkt.de",369.54,EUR,48,2026-12-14,https://evlease.net/evs/toyota-c-hr
+DE,private-lease,"Alfa Romeo Junior Elettrica","LeasingMarkt.de",372.79,EUR,48,2026-12-14,https://evlease.net/evs/alfa-romeo-junior-elettrica
+DE,business-lease,"Volkswagen ID.7","LeasingMarkt.de",373.11,EUR,48,2026-12-14,https://evlease.net/evs/volkswagen-id7
+DE,business-lease,"Opel Grandland Electric","LeasingMarkt.de",375.00,EUR,24,2026-12-14,https://evlease.net/evs/opel-grandland-electric
+DE,business-lease,"Audi Q4 e-tron","LeasingMarkt.de",376.47,EUR,48,2026-12-14,https://evlease.net/evs/audi-q4-etron
+DE,business-lease,"Renault Scenic E-Tech","LeasingMarkt.de",377.31,EUR,48,2026-12-14,https://evlease.net/evs/renault-scenic-etech
+DE,business-lease,"Audi Q4 e-tron","LeasingMarkt.de",378.15,EUR,48,2026-12-14,https://evlease.net/evs/audi-q4-etron
+DE,private-lease,"Volkswagen ID.Cross","LeasingMarkt.de",378.55,EUR,48,2026-12-14,https://evlease.net/evs/volkswagen-id-cross
+DE,private-lease,"Opel Grandland Electric","LeasingMarkt.de",379.00,EUR,48,2026-12-14,https://evlease.net/evs/opel-grandland-electric
+DE,business-lease,"Mazda 6e","LeasingMarkt.de",379.83,EUR,48,2026-12-14,https://evlease.net/evs/mazda-6e
+DE,business-lease,"Volvo EX40","LeasingMarkt.de",381.13,EUR,42,2026-12-14,https://evlease.net/evs/volvo-ex40
+DE,business-lease,"Peugeot E-5008","LeasingMarkt.de",384.11,EUR,48,2026-12-14,https://evlease.net/evs/peugeot-e-5008
+DE,business-lease,"Audi A2 e-tron","LeasingMarkt.de",385.71,EUR,48,2026-12-14,https://evlease.net/evs/audi-a2-e-tron
+DE,business-lease,"Leapmotor C10","LeasingMarkt.de",387.03,EUR,48,2026-12-14,https://evlease.net/evs/leapmotor-c10
+DE,business-lease,"Volkswagen ID.7","LeasingMarkt.de",392.44,EUR,48,2026-12-14,https://evlease.net/evs/volkswagen-id7
+DE,business-lease,"Volkswagen ID.7","LeasingMarkt.de",396.64,EUR,48,2026-12-14,https://evlease.net/evs/volkswagen-id7
+DE,business-lease,"Kia EV4","LeasingMarkt.de",398.96,EUR,48,2026-12-14,https://evlease.net/evs/kia-ev4
+DE,business-lease,"Cadillac Lyriq","LeasingMarkt.de",399.00,EUR,36,2026-12-14,https://evlease.net/evs/cadillac-lyriq
+DE,business-lease,"Cadillac Lyriq","LeasingMarkt.de",399.00,EUR,36,2026-12-14,https://evlease.net/evs/cadillac-lyriq
+DE,private-lease,"Volkswagen ID.Cross","LeasingMarkt.de",399.00,EUR,48,2026-12-14,https://evlease.net/evs/volkswagen-id-cross
+DE,private-lease,"Mazda 6e","LeasingMarkt.de",399.00,EUR,60,2026-12-14,https://evlease.net/evs/mazda-6e
+DE,private-lease,"Toyota bZ4X","LeasingMarkt.de",399.00,EUR,60,2026-12-14,https://evlease.net/evs/toyota-bz4x
+DE,business-lease,"Polestar 4","LeasingMarkt.de",399.34,EUR,48,2026-12-14,https://evlease.net/evs/polestar-4
+DE,business-lease,"Volkswagen ID. Buzz","LeasingMarkt.de",402.52,EUR,48,2026-12-14,https://evlease.net/evs/volkswagen-id-buzz
+DE,business-lease,"Cupra Tavascan","LeasingMarkt.de",409.00,EUR,48,2026-12-14,https://evlease.net/evs/cupra-tavascan
+DE,business-lease,"Cupra Tavascan","LeasingMarkt.de",409.00,EUR,48,2026-12-14,https://evlease.net/evs/cupra-tavascan
+DE,business-lease,"Cupra Tavascan","LeasingMarkt.de",410.92,EUR,48,2026-12-14,https://evlease.net/evs/cupra-tavascan
+DE,private-lease,"Renault Megane E-Tech","LeasingMarkt.de",410.99,EUR,60,2026-12-14,https://evlease.net/evs/renault-megane-etech
+DE,private-lease,"Volvo EX30","LeasingMarkt.de",411.05,EUR,60,2026-12-14,https://evlease.net/evs/volvo-ex30
+DE,business-lease,"Polestar 4","LeasingMarkt.de",411.61,EUR,48,2026-12-14,https://evlease.net/evs/polestar-4
+DE,business-lease,"Leapmotor C10","LeasingMarkt.de",415.97,EUR,48,2026-12-14,https://evlease.net/evs/leapmotor-c10
+DE,business-lease,"Volkswagen ID.7","LeasingMarkt.de",418.49,EUR,24,2026-12-14,https://evlease.net/evs/volkswagen-id7
+DE,business-lease,"Audi Q4 e-tron","LeasingMarkt.de",419.00,EUR,48,2026-12-14,https://evlease.net/evs/audi-q4-etron
+DE,private-lease,"Volkswagen ID. Tiguan","LeasingMarkt.de",419.00,EUR,36,2026-12-14,https://evlease.net/evs/volkswagen-id-tiguan
+DE,business-lease,"Volkswagen ID.7","LeasingMarkt.de",424.37,EUR,48,2026-12-14,https://evlease.net/evs/volkswagen-id7
+DE,business-lease,"Kia EV3","LeasingMarkt.de",425.21,EUR,60,2026-12-14,https://evlease.net/evs/kia-ev3
+DE,business-lease,"Volkswagen ID.7","LeasingMarkt.de",426.89,EUR,48,2026-12-14,https://evlease.net/evs/volkswagen-id7
+DE,business-lease,"Audi A6 e-tron","LeasingMarkt.de",427.73,EUR,48,2026-12-14,https://evlease.net/evs/audi-a6-etron
+DE,business-lease,"Lucid Air","LeasingMarkt.de",428.06,EUR,48,2026-12-14,https://evlease.net/evs/lucid-air
+DE,private-lease,"Audi Q4 e-tron","LeasingMarkt.de",429.00,EUR,48,2026-12-14,https://evlease.net/evs/audi-q4-etron
+DE,private-lease,"BMW iX1","LeasingMarkt.de",432.00,EUR,42,2026-12-14,https://evlease.net/evs/bmw-ix1
+DE,business-lease,"Ford Mustang Mach-E","LeasingMarkt.de",432.40,EUR,54,2026-12-14,https://evlease.net/evs/ford-mustang-mache
+DE,business-lease,"Audi Q6 e-tron","LeasingMarkt.de",436.13,EUR,48,2026-12-14,https://evlease.net/evs/audi-q6-etron
+DE,private-lease,"Kia PV5","LeasingMarkt.de",439.00,EUR,60,2026-12-14,https://evlease.net/evs/kia-pv5
+DE,business-lease,"Volkswagen ID.7","LeasingMarkt.de",439.50,EUR,48,2026-12-14,https://evlease.net/evs/volkswagen-id7
+DE,business-lease,"Kia PV5","LeasingMarkt.de",439.50,EUR,48,2026-12-14,https://evlease.net/evs/kia-pv5
+DE,business-lease,"Audi A6 e-tron","LeasingMarkt.de",441.18,EUR,36,2026-12-14,https://evlease.net/evs/audi-a6-etron
+DE,business-lease,"Alpine A390","LeasingMarkt.de",441.68,EUR,60,2026-12-14,https://evlease.net/evs/alpine-a390
+DE,private-lease,"Volkswagen ID.7","LeasingMarkt.de",444.00,EUR,48,2026-12-14,https://evlease.net/evs/volkswagen-id7
+DE,private-lease,"Audi Q4 e-tron","LeasingMarkt.de",448.00,EUR,48,2026-12-14,https://evlease.net/evs/audi-q4-etron
+DE,business-lease,"Hyundai IONIQ 6","LeasingMarkt.de",448.76,EUR,48,2026-12-14,https://evlease.net/evs/hyundai-ioniq-6
+DE,business-lease,"Volkswagen ID.7","LeasingMarkt.de",449.00,EUR,48,2026-12-14,https://evlease.net/evs/volkswagen-id7
+DE,business-lease,"Audi Q6 e-tron","LeasingMarkt.de",449.00,EUR,48,2026-12-14,https://evlease.net/evs/audi-q6-etron
+DE,business-lease,"Volvo EX40","LeasingMarkt.de",449.00,EUR,48,2026-12-14,https://evlease.net/evs/volvo-ex40
+DE,business-lease,"Audi Q4 e-tron","LeasingMarkt.de",449.58,EUR,48,2026-12-14,https://evlease.net/evs/audi-q4-etron
+DE,business-lease,"Audi A6 e-tron","LeasingMarkt.de",449.58,EUR,48,2026-12-14,https://evlease.net/evs/audi-a6-etron
+DE,business-lease,"BMW i5","LeasingMarkt.de",450.00,EUR,30,2026-12-14,https://evlease.net/evs/bmw-i5
+DE,private-lease,"Toyota C-HR+","LeasingMarkt.de",450.00,EUR,48,2026-12-14,https://evlease.net/evs/toyota-c-hr
+DE,business-lease,"Audi Q4 e-tron","LeasingMarkt.de",450.42,EUR,48,2026-12-14,https://evlease.net/evs/audi-q4-etron
+DE,private-lease,"Mazda 6e","LeasingMarkt.de",452.00,EUR,48,2026-12-14,https://evlease.net/evs/mazda-6e
+DE,business-lease,"Audi Q4 e-tron","LeasingMarkt.de",452.94,EUR,48,2026-12-14,https://evlease.net/evs/audi-q4-etron
+DE,business-lease,"Audi A6 e-tron","LeasingMarkt.de",454.62,EUR,24,2026-12-14,https://evlease.net/evs/audi-a6-etron
+DE,business-lease,"Audi A6 e-tron","LeasingMarkt.de",457.98,EUR,36,2026-12-14,https://evlease.net/evs/audi-a6-etron
+DE,private-lease,"Audi A2 e-tron","LeasingMarkt.de",459.00,EUR,48,2026-12-14,https://evlease.net/evs/audi-a2-e-tron
+DE,business-lease,"Opel Grandland Electric","LeasingMarkt.de",460.50,EUR,48,2026-12-14,https://evlease.net/evs/opel-grandland-electric
+DE,private-lease,"Leapmotor C10","LeasingMarkt.de",460.57,EUR,48,2026-12-14,https://evlease.net/evs/leapmotor-c10
+DE,business-lease,"Audi Q6 e-tron","LeasingMarkt.de",462.18,EUR,48,2026-12-14,https://evlease.net/evs/audi-q6-etron
+DE,business-lease,"Audi A6 e-tron","LeasingMarkt.de",466.39,EUR,24,2026-12-14,https://evlease.net/evs/audi-a6-etron
+DE,private-lease,"Volkswagen ID.7","LeasingMarkt.de",467.00,EUR,48,2026-12-14,https://evlease.net/evs/volkswagen-id7
+DE,private-lease,"Volkswagen ID.7","LeasingMarkt.de",472.00,EUR,48,2026-12-14,https://evlease.net/evs/volkswagen-id7
+DE,business-lease,"Audi A6 e-tron","LeasingMarkt.de",474.79,EUR,36,2026-12-14,https://evlease.net/evs/audi-a6-etron
+DE,business-lease,"Volkswagen ID. Tiguan","LeasingMarkt.de",479.00,EUR,48,2026-12-14,https://evlease.net/evs/volkswagen-id-tiguan
+DE,private-lease,"Volkswagen ID. Buzz","LeasingMarkt.de",479.00,EUR,48,2026-12-14,https://evlease.net/evs/volkswagen-id-buzz
+DE,business-lease,"Audi A6 e-tron","LeasingMarkt.de",480.67,EUR,24,2026-12-14,https://evlease.net/evs/audi-a6-etron
+DE,business-lease,"Genesis GV70","LeasingMarkt.de",484.81,EUR,48,2026-12-14,https://evlease.net/evs/genesis-gv70
+DE,business-lease,"Audi Q6 e-tron","LeasingMarkt.de",485.71,EUR,48,2026-12-14,https://evlease.net/evs/audi-q6-etron
+DE,business-lease,"Audi A6 e-tron","LeasingMarkt.de",493.28,EUR,24,2026-12-14,https://evlease.net/evs/audi-a6-etron
+DE,business-lease,"Hyundai STARIA","LeasingMarkt.de",493.41,EUR,48,2026-12-14,https://evlease.net/evs/hyundai-staria
+DE,private-lease,"Leapmotor C10","LeasingMarkt.de",495.00,EUR,48,2026-12-14,https://evlease.net/evs/leapmotor-c10
+DE,business-lease,"Audi Q6 e-tron","LeasingMarkt.de",496.64,EUR,36,2026-12-14,https://evlease.net/evs/audi-q6-etron
+DE,private-lease,"Volkswagen ID.7","LeasingMarkt.de",498.00,EUR,24,2026-12-14,https://evlease.net/evs/volkswagen-id7
+DE,business-lease,"Audi A6 e-tron","LeasingMarkt.de",499.16,EUR,48,2026-12-14,https://evlease.net/evs/audi-a6-etron
+DE,business-lease,"Audi A6 e-tron","LeasingMarkt.de",500.00,EUR,24,2026-12-14,https://evlease.net/evs/audi-a6-etron
+DE,business-lease,"Audi A6 e-tron","LeasingMarkt.de",500.00,EUR,24,2026-12-14,https://evlease.net/evs/audi-a6-etron
+DE,business-lease,"Volkswagen ID.7","LeasingMarkt.de",500.84,EUR,48,2026-12-14,https://evlease.net/evs/volkswagen-id7
+DE,business-lease,"BMW i5","LeasingMarkt.de",503.36,EUR,39,2026-12-14,https://evlease.net/evs/bmw-i5
+DE,business-lease,"BMW i4","LeasingMarkt.de",503.36,EUR,48,2026-12-14,https://evlease.net/evs/bmw-i4
+DE,private-lease,"Kia EV3","LeasingMarkt.de",506.00,EUR,60,2026-12-14,https://evlease.net/evs/kia-ev3
+DE,private-lease,"Volkswagen ID.7","LeasingMarkt.de",508.00,EUR,48,2026-12-14,https://evlease.net/evs/volkswagen-id7
+DE,private-lease,"Audi A6 e-tron","LeasingMarkt.de",509.00,EUR,48,2026-12-14,https://evlease.net/evs/audi-a6-etron
+DE,business-lease,"BMW i5","LeasingMarkt.de",509.24,EUR,27,2026-12-14,https://evlease.net/evs/bmw-i5
+DE,business-lease,"BMW i5","LeasingMarkt.de",509.24,EUR,27,2026-12-14,https://evlease.net/evs/bmw-i5
+DE,private-lease,"Lucid Air","LeasingMarkt.de",509.39,EUR,48,2026-12-14,https://evlease.net/evs/lucid-air
+DE,private-lease,"Polestar 4","LeasingMarkt.de",511.40,EUR,48,2026-12-14,https://evlease.net/evs/polestar-4
+DE,private-lease,"XPENG G6","LeasingMarkt.de",515.00,EUR,60,2026-12-14,https://evlease.net/evs/xpeng-g6
+DE,private-lease,"Kia PV5","LeasingMarkt.de",517.06,EUR,48,2026-12-14,https://evlease.net/evs/kia-pv5
+DE,private-lease,"Audi Q6 e-tron","LeasingMarkt.de",519.00,EUR,48,2026-12-14,https://evlease.net/evs/audi-q6-etron
+DE,private-lease,"Audi A6 e-tron","LeasingMarkt.de",535.00,EUR,48,2026-12-14,https://evlease.net/evs/audi-a6-etron
+DE,private-lease,"Audi Q4 e-tron","LeasingMarkt.de",536.00,EUR,48,2026-12-14,https://evlease.net/evs/audi-q4-etron
+DE,private-lease,"Audi Q4 e-tron","LeasingMarkt.de",539.00,EUR,48,2026-12-14,https://evlease.net/evs/audi-q4-etron
+DE,business-lease,"Hyundai IONIQ 6","LeasingMarkt.de",543.05,EUR,48,2026-12-14,https://evlease.net/evs/hyundai-ioniq-6
+DE,business-lease,"BMW iX3","LeasingMarkt.de",545.38,EUR,60,2026-12-14,https://evlease.net/evs/bmw-ix3
+DE,business-lease,"Skoda Enyaq","LeasingMarkt.de",545.38,EUR,48,2026-12-14,https://evlease.net/evs/skoda-enyaq
+DE,business-lease,"Audi A6 e-tron","LeasingMarkt.de",547.90,EUR,30,2026-12-14,https://evlease.net/evs/audi-a6-etron
+DE,business-lease,"Alpine A390","LeasingMarkt.de",549.00,EUR,60,2026-12-14,https://evlease.net/evs/alpine-a390
+DE,business-lease,"Audi Q6 e-tron","LeasingMarkt.de",549.58,EUR,48,2026-12-14,https://evlease.net/evs/audi-q6-etron
+DE,business-lease,"Audi S6 e-tron","LeasingMarkt.de",549.58,EUR,24,2026-12-14,https://evlease.net/evs/audi-s6-e-tron
+DE,private-lease,"Audi Q6 e-tron","LeasingMarkt.de",550.00,EUR,48,2026-12-14,https://evlease.net/evs/audi-q6-etron
+DE,business-lease,"BMW i4","LeasingMarkt.de",550.42,EUR,48,2026-12-14,https://evlease.net/evs/bmw-i4
+DE,private-lease,"Audi A6 e-tron","LeasingMarkt.de",555.00,EUR,24,2026-12-14,https://evlease.net/evs/audi-a6-etron
+DE,business-lease,"Audi S6 e-tron","LeasingMarkt.de",559.66,EUR,24,2026-12-14,https://evlease.net/evs/audi-s6-e-tron
+DE,business-lease,"Audi S6 e-tron","LeasingMarkt.de",560.50,EUR,24,2026-12-14,https://evlease.net/evs/audi-s6-e-tron
+DE,business-lease,"BMW i5","LeasingMarkt.de",562.18,EUR,36,2026-12-14,https://evlease.net/evs/bmw-i5
+DE,business-lease,"Audi Q6 e-tron","LeasingMarkt.de",563.03,EUR,36,2026-12-14,https://evlease.net/evs/audi-q6-etron
+DE,private-lease,"Audi A6 e-tron","LeasingMarkt.de",565.00,EUR,36,2026-12-14,https://evlease.net/evs/audi-a6-etron
+DE,private-lease,"Cupra Tavascan","LeasingMarkt.de",565.00,EUR,48,2026-12-14,https://evlease.net/evs/cupra-tavascan
+DE,business-lease,"Audi A6 e-tron","LeasingMarkt.de",567.23,EUR,36,2026-12-14,https://evlease.net/evs/audi-a6-etron
+DE,business-lease,"Audi Q6 e-tron","LeasingMarkt.de",570.59,EUR,36,2026-12-14,https://evlease.net/evs/audi-q6-etron
+DE,business-lease,"BMW iX","LeasingMarkt.de",570.59,EUR,39,2026-12-14,https://evlease.net/evs/bmw-ix
+DE,private-lease,"Audi Q6 e-tron","LeasingMarkt.de",578.00,EUR,48,2026-12-14,https://evlease.net/evs/audi-q6-etron
+DE,business-lease,"Audi Q6 e-tron","LeasingMarkt.de",584.03,EUR,48,2026-12-14,https://evlease.net/evs/audi-q6-etron
+DE,business-lease,"BMW iX","LeasingMarkt.de",587.39,EUR,39,2026-12-14,https://evlease.net/evs/bmw-ix
+DE,business-lease,"Audi A6 e-tron","LeasingMarkt.de",587.39,EUR,48,2026-12-14,https://evlease.net/evs/audi-a6-etron
+DE,business-lease,"Audi A6 e-tron","LeasingMarkt.de",592.00,EUR,48,2026-12-14,https://evlease.net/evs/audi-a6-etron
+DE,private-lease,"Audi A6 e-tron","LeasingMarkt.de",595.00,EUR,24,2026-12-14,https://evlease.net/evs/audi-a6-etron
+DE,business-lease,"Audi A6 e-tron","LeasingMarkt.de",595.80,EUR,48,2026-12-14,https://evlease.net/evs/audi-a6-etron
+DE,private-lease,"BMW i5","LeasingMarkt.de",599.00,EUR,39,2026-12-14,https://evlease.net/evs/bmw-i5
+DE,private-lease,"BMW i4","LeasingMarkt.de",599.00,EUR,48,2026-12-14,https://evlease.net/evs/bmw-i4
+DE,business-lease,"Škoda Peaq","LeasingMarkt.de",603.36,EUR,48,2026-12-14,https://evlease.net/evs/skoda-peaq
+DE,business-lease,"Ford Mustang Mach-E","LeasingMarkt.de",626.26,EUR,60,2026-12-14,https://evlease.net/evs/ford-mustang-mache
+DE,business-lease,"Kia EV9","LeasingMarkt.de",629.41,EUR,48,2026-12-14,https://evlease.net/evs/kia-ev9
+DE,business-lease,"Audi A6 e-tron","LeasingMarkt.de",632.77,EUR,48,2026-12-14,https://evlease.net/evs/audi-a6-etron
+DE,business-lease,"Kia EV9","LeasingMarkt.de",645.00,EUR,60,2026-12-14,https://evlease.net/evs/kia-ev9
+DE,private-lease,"BMW iX3","LeasingMarkt.de",649.00,EUR,60,2026-12-14,https://evlease.net/evs/bmw-ix3
+DE,private-lease,"Skoda Enyaq","LeasingMarkt.de",649.00,EUR,48,2026-12-14,https://evlease.net/evs/skoda-enyaq
+DE,business-lease,"Polestar 3","LeasingMarkt.de",650.63,EUR,48,2026-12-14,https://evlease.net/evs/polestar-3
+DE,private-lease,"Audi A6 e-tron","LeasingMarkt.de",652.00,EUR,30,2026-12-14,https://evlease.net/evs/audi-a6-etron
+DE,private-lease,"BMW i5","LeasingMarkt.de",669.00,EUR,36,2026-12-14,https://evlease.net/evs/bmw-i5
+DE,business-lease,"BMW i5","LeasingMarkt.de",669.41,EUR,36,2026-12-14,https://evlease.net/evs/bmw-i5
+DE,private-lease,"Volkswagen ID. Buzz","LeasingMarkt.de",670.00,EUR,48,2026-12-14,https://evlease.net/evs/volkswagen-id-buzz
+DE,private-lease,"Audi Q6 e-tron","LeasingMarkt.de",670.00,EUR,36,2026-12-14,https://evlease.net/evs/audi-q6-etron
+DE,business-lease,"BMW i7","LeasingMarkt.de",671.43,EUR,27,2026-12-14,https://evlease.net/evs/bmw-i7
+DE,business-lease,"BMW i3","LeasingMarkt.de",671.43,EUR,60,2026-12-14,https://evlease.net/evs/bmw-i3
+DE,business-lease,"Audi Q6 e-tron","LeasingMarkt.de",678.00,EUR,48,2026-12-14,https://evlease.net/evs/audi-q6-etron
+DE,business-lease,"Hyundai IONIQ 9","LeasingMarkt.de",687.39,EUR,48,2026-12-14,https://evlease.net/evs/hyundai-ioniq-9
+DE,business-lease,"Audi A6 e-tron","LeasingMarkt.de",689.00,EUR,48,2026-12-14,https://evlease.net/evs/audi-a6-etron
+DE,business-lease,"Audi Q6 e-tron","LeasingMarkt.de",690.00,EUR,48,2026-12-14,https://evlease.net/evs/audi-q6-etron
+DE,business-lease,"Audi Q6 e-tron","LeasingMarkt.de",694.12,EUR,48,2026-12-14,https://evlease.net/evs/audi-q6-etron
+DE,business-lease,"BMW i3","LeasingMarkt.de",699.00,EUR,36,2026-12-14,https://evlease.net/evs/bmw-i3
+DE,business-lease,"Audi A6 e-tron","LeasingMarkt.de",699.00,EUR,36,2026-12-14,https://evlease.net/evs/audi-a6-etron
+DE,private-lease,"BMW iX","LeasingMarkt.de",699.00,EUR,39,2026-12-14,https://evlease.net/evs/bmw-ix
+DE,business-lease,"BMW i5","LeasingMarkt.de",700.84,EUR,42,2026-12-14,https://evlease.net/evs/bmw-i5
+DE,business-lease,"BMW i7","LeasingMarkt.de",721.85,EUR,27,2026-12-14,https://evlease.net/evs/bmw-i7
+DE,business-lease,"BMW iX3","LeasingMarkt.de",738.66,EUR,48,2026-12-14,https://evlease.net/evs/bmw-ix3
+DE,private-lease,"Kia EV9","LeasingMarkt.de",749.00,EUR,48,2026-12-14,https://evlease.net/evs/kia-ev9
+DE,business-lease,"BMW iX","LeasingMarkt.de",769.81,EUR,48,2026-12-14,https://evlease.net/evs/bmw-ix
+DE,business-lease,"Mercedes-Benz C 400","LeasingMarkt.de",774.07,EUR,60,2026-12-14,https://evlease.net/evs/mercedes-benz-c-400
+DE,business-lease,"Porsche Macan Electric","LeasingMarkt.de",789.06,EUR,36,2026-12-14,https://evlease.net/evs/porsche-macan-electric
+DE,private-lease,"BMW i7","LeasingMarkt.de",799.00,EUR,27,2026-12-14,https://evlease.net/evs/bmw-i7
+DE,private-lease,"BMW i3","LeasingMarkt.de",799.00,EUR,60,2026-12-14,https://evlease.net/evs/bmw-i3
+DE,private-lease,"Audi Q6 e-tron","LeasingMarkt.de",826.00,EUR,48,2026-12-14,https://evlease.net/evs/audi-q6-etron
+DE,business-lease,"Audi S6 e-tron","LeasingMarkt.de",831.09,EUR,48,2026-12-14,https://evlease.net/evs/audi-s6-e-tron
+DE,private-lease,"BMW i5","LeasingMarkt.de",834.00,EUR,42,2026-12-14,https://evlease.net/evs/bmw-i5
+DE,business-lease,"Audi S6 e-tron","LeasingMarkt.de",839.00,EUR,48,2026-12-14,https://evlease.net/evs/audi-s6-e-tron
+DE,business-lease,"BMW i7","LeasingMarkt.de",856.30,EUR,27,2026-12-14,https://evlease.net/evs/bmw-i7
+DE,private-lease,"BMW i7","LeasingMarkt.de",859.00,EUR,27,2026-12-14,https://evlease.net/evs/bmw-i7
+DE,business-lease,"BMW i7","LeasingMarkt.de",864.71,EUR,27,2026-12-14,https://evlease.net/evs/bmw-i7
+DE,private-lease,"Porsche Macan Electric","LeasingMarkt.de",938.98,EUR,36,2026-12-14,https://evlease.net/evs/porsche-macan-electric
+DE,private-lease,"Audi S6 e-tron","LeasingMarkt.de",989.00,EUR,48,2026-12-14,https://evlease.net/evs/audi-s6-e-tron
+DE,business-lease,"Mercedes-Benz C 400","LeasingMarkt.de",1010.84,EUR,48,2026-12-14,https://evlease.net/evs/mercedes-benz-c-400
+DE,business-lease,"BMW i7","LeasingMarkt.de",1175.63,EUR,36,2026-12-14,https://evlease.net/evs/bmw-i7
+DE,business-lease,"Porsche Taycan","LeasingMarkt.de",1469.75,EUR,36,2026-12-14,https://evlease.net/evs/porsche-taycan
+DE,private-lease,"Porsche Taycan","LeasingMarkt.de",1749.00,EUR,36,2026-12-14,https://evlease.net/evs/porsche-taycan
