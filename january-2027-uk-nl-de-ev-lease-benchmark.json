@@ -1,0 +1,359 @@
+{
+  "benchmark": "January 2027 UK, Netherlands & Germany EV Lease, Tax & Home Charger Benchmark",
+  "published_date": "2026-12-17",
+  "source": "https://evlease.net/",
+  "license": "CC BY 4.0",
+  "markets": {
+    "UK": {
+      "url": "https://evlease.net/deals/uk-ev-lease-salary-sacrifice-january-2027",
+      "hub_url": "https://evlease.net/salary-sacrifice",
+      "tax_rule_jan_2027": "4% BiK (2026/27 tax year through 5 April 2027; rises to 5% on 6 April 2027)",
+      "verified_offers": 114,
+      "models": 114,
+      "lowest_monthly": "£196.20/mo",
+      "lowest_model": "Leapmotor T03",
+      "top_10": [
+        {
+          "model": "Leapmotor T03",
+          "monthly": "£196.20/mo",
+          "provider": "Octopus Electric Vehicles",
+          "verified_on": "2026-12-16",
+          "url": "https://evlease.net/evs/leapmotor-t03"
+        },
+        {
+          "model": "Citroen e-C3",
+          "monthly": "£251.92/mo",
+          "provider": "Octopus Electric Vehicles",
+          "verified_on": "2026-12-16",
+          "url": "https://evlease.net/evs/citroen-e-c3"
+        },
+        {
+          "model": "Opel Frontera Electric",
+          "monthly": "£262.03/mo",
+          "provider": "Octopus Electric Vehicles",
+          "verified_on": "2026-12-16",
+          "url": "https://evlease.net/evs/opel-frontera-electric"
+        },
+        {
+          "model": "Fiat Grande Panda Electric",
+          "monthly": "£264.34/mo",
+          "provider": "Octopus Electric Vehicles",
+          "verified_on": "2026-12-16",
+          "url": "https://evlease.net/evs/fiat-grande-panda"
+        },
+        {
+          "model": "Citroen e-C3 Aircross",
+          "monthly": "£297.46/mo",
+          "provider": "Octopus Electric Vehicles",
+          "verified_on": "2026-12-16",
+          "url": "https://evlease.net/evs/citroen-e-c3-aircross"
+        },
+        {
+          "model": "Dacia Spring",
+          "monthly": "£300/mo",
+          "provider": "Octopus Electric Vehicles",
+          "verified_on": "2026-12-16",
+          "url": "https://evlease.net/evs/dacia-spring"
+        },
+        {
+          "model": "Leapmotor B10",
+          "monthly": "£304.56/mo",
+          "provider": "Octopus Electric Vehicles",
+          "verified_on": "2026-12-16",
+          "url": "https://evlease.net/evs/leapmotor-b10"
+        },
+        {
+          "model": "Ford Puma Gen-E",
+          "monthly": "£311.41/mo",
+          "provider": "Octopus Electric Vehicles",
+          "verified_on": "2026-12-16",
+          "url": "https://evlease.net/evs/ford-puma-gen-e"
+        },
+        {
+          "model": "Nissan Micra Electric",
+          "monthly": "£314.98/mo",
+          "provider": "Octopus Electric Vehicles",
+          "verified_on": "2026-12-16",
+          "url": "https://evlease.net/evs/nissan-micra-electric"
+        },
+        {
+          "model": "Leapmotor B05",
+          "monthly": "£318.77/mo",
+          "provider": "Octopus Electric Vehicles",
+          "verified_on": "2026-12-16",
+          "url": "https://evlease.net/evs/leapmotor-b05"
+        }
+      ]
+    },
+    "NL": {
+      "url": "https://evlease.net/deals/netherlands-ev-lease-20-percent-bijtelling-january-2027",
+      "hub_url": "https://evlease.net/nl/private-lease",
+      "tax_rule_jan_2027": "20% bijtelling up to EUR 30,000 for 2027 registrations (22% above; up from 18% for 2026 registrations); 0% bijtelling on private lease",
+      "verified_offers": 292,
+      "models": 84,
+      "providers": 26,
+      "lowest_monthly": "€259/mo",
+      "lowest_model": "Leapmotor T03",
+      "top_10": [
+        {
+          "model": "Leapmotor T03",
+          "monthly": "€259/mo",
+          "provider": "Broekhuis",
+          "verified_on": "2026-12-16",
+          "url": "https://evlease.net/nl/private-lease/leapmotor-t03"
+        },
+        {
+          "model": "Leapmotor T03",
+          "monthly": "€299/mo",
+          "provider": "Leapmotor Private Lease (Nederland)",
+          "verified_on": "2026-12-16",
+          "url": "https://evlease.net/nl/private-lease/leapmotor-t03"
+        },
+        {
+          "model": "Leapmotor T03",
+          "monthly": "€299/mo",
+          "provider": "Van Mossel Autolease",
+          "verified_on": "2026-12-16",
+          "url": "https://evlease.net/nl/private-lease/leapmotor-t03"
+        },
+        {
+          "model": "Citroen e-C3",
+          "monthly": "€299/mo",
+          "provider": "Broekhuis",
+          "verified_on": "2026-12-16",
+          "url": "https://evlease.net/nl/private-lease/citroen-e-c3"
+        },
+        {
+          "model": "Citroen e-C3",
+          "monthly": "€309/mo",
+          "provider": "ANWB Private Lease",
+          "verified_on": "2026-12-16",
+          "url": "https://evlease.net/nl/private-lease/citroen-e-c3"
+        },
+        {
+          "model": "Hyundai Inster",
+          "monthly": "€319/mo",
+          "provider": "Hyundai Private Lease (Nederland)",
+          "verified_on": "2026-12-16",
+          "url": "https://evlease.net/nl/private-lease/hyundai-inster"
+        },
+        {
+          "model": "Hyundai Inster",
+          "monthly": "€326/mo",
+          "provider": "Broekhuis",
+          "verified_on": "2026-12-16",
+          "url": "https://evlease.net/nl/private-lease/hyundai-inster"
+        },
+        {
+          "model": "Renault Twingo E-Tech",
+          "monthly": "€334/mo",
+          "provider": "Van Mossel Autolease",
+          "verified_on": "2026-12-16",
+          "url": "https://evlease.net/nl/private-lease/renault-twingo-etech"
+        },
+        {
+          "model": "Dacia Spring",
+          "monthly": "€339/mo",
+          "provider": "Dacia Private Lease (Nederland)",
+          "verified_on": "2026-12-16",
+          "url": "https://evlease.net/nl/private-lease/dacia-spring"
+        },
+        {
+          "model": "Leapmotor T03",
+          "monthly": "€341/mo",
+          "provider": "JustLease",
+          "verified_on": "2026-12-16",
+          "url": "https://evlease.net/nl/private-lease/leapmotor-t03"
+        }
+      ]
+    },
+    "DE": {
+      "url": "https://evlease.net/deals/germany-ev-lease-025-percent-dienstwagen-january-2027",
+      "hub_url": "https://evlease.net/countries/de",
+      "tax_rule_jan_2027": "0.25% Bruttolistenpreis monthly Dienstwagen rate up to EUR 100,000 list price + Kfz-Steuer exemption through 2030",
+      "verified_offers": 258,
+      "models": 66,
+      "providers": 1,
+      "lowest_monthly": "€142.02/mo",
+      "lowest_model": "MG MG4 Electric",
+      "top_10": [
+        {
+          "model": "MG MG4 Electric",
+          "monthly": "€142.02/mo",
+          "provider": "LeasingMarkt.de",
+          "verified_on": "2026-12-14",
+          "url": "https://evlease.net/evs/mg-mg4-electric"
+        },
+        {
+          "model": "MG MG4 Electric",
+          "monthly": "€169/mo",
+          "provider": "LeasingMarkt.de",
+          "verified_on": "2026-12-14",
+          "url": "https://evlease.net/evs/mg-mg4-electric"
+        },
+        {
+          "model": "Hyundai IONIQ 5",
+          "monthly": "€176.17/mo",
+          "provider": "LeasingMarkt.de",
+          "verified_on": "2026-12-14",
+          "url": "https://evlease.net/evs/hyundai-ioniq-5"
+        },
+        {
+          "model": "Nissan Micra Electric",
+          "monthly": "€213/mo",
+          "provider": "LeasingMarkt.de",
+          "verified_on": "2026-12-14",
+          "url": "https://evlease.net/evs/nissan-micra-electric"
+        },
+        {
+          "model": "MG MG4 Electric",
+          "monthly": "€218.49/mo",
+          "provider": "LeasingMarkt.de",
+          "verified_on": "2026-12-14",
+          "url": "https://evlease.net/evs/mg-mg4-electric"
+        },
+        {
+          "model": "Opel Grandland Electric",
+          "monthly": "€222.69/mo",
+          "provider": "LeasingMarkt.de",
+          "verified_on": "2026-12-14",
+          "url": "https://evlease.net/evs/opel-grandland-electric"
+        },
+        {
+          "model": "Cupra Tavascan",
+          "monthly": "€223/mo",
+          "provider": "LeasingMarkt.de",
+          "verified_on": "2026-12-14",
+          "url": "https://evlease.net/evs/cupra-tavascan"
+        },
+        {
+          "model": "Volkswagen ID.3",
+          "monthly": "€226.05/mo",
+          "provider": "LeasingMarkt.de",
+          "verified_on": "2026-12-14",
+          "url": "https://evlease.net/evs/volkswagen-id3"
+        },
+        {
+          "model": "Fiat Grande Panda Electric",
+          "monthly": "€227.89/mo",
+          "provider": "LeasingMarkt.de",
+          "verified_on": "2026-12-14",
+          "url": "https://evlease.net/evs/fiat-grande-panda"
+        },
+        {
+          "model": "Opel Grandland Electric",
+          "monthly": "€234/mo",
+          "provider": "LeasingMarkt.de",
+          "verified_on": "2026-12-14",
+          "url": "https://evlease.net/evs/opel-grandland-electric"
+        }
+      ]
+    }
+  },
+  "home_chargers_uk_nl_de": [
+    {
+      "country": "UK",
+      "product": "EVBASE Type1 to Type 2 Adapter EV Connector AC Double Adapters Charging Cable - White",
+      "provider": "EVbase",
+      "price": "£136",
+      "verified_on": "2026-12-16",
+      "url": "https://evlease.net/ev-chargers"
+    },
+    {
+      "country": "DE",
+      "product": "EVBASE Type1 to Type 2 Adapter EV Connector AC Double Adapters Charging Cable - White",
+      "provider": "EVbase",
+      "price": "€161.95",
+      "verified_on": "2026-12-16",
+      "url": "https://evlease.net/ev-chargers"
+    },
+    {
+      "country": "NL",
+      "product": "EVBASE Type1 to Type 2 Adapter EV Connector AC Double Adapters Charging Cable - White",
+      "provider": "EVbase",
+      "price": "€161.95",
+      "verified_on": "2026-12-16",
+      "url": "https://evlease.net/ev-chargers"
+    },
+    {
+      "country": "NL",
+      "product": "EcoFlow DELTA 3 Classic (1024Wh) draagbaar energiestation",
+      "provider": "EcoFlow Netherlands",
+      "price": "€549",
+      "verified_on": "2026-12-16",
+      "url": "https://evlease.net/ev-chargers"
+    },
+    {
+      "country": "UK",
+      "product": "zappi GLO - Untethered",
+      "provider": "myenergi zappi",
+      "price": "£539",
+      "verified_on": "2026-12-16",
+      "url": "https://evlease.net/ev-chargers"
+    },
+    {
+      "country": "DE",
+      "product": "ALLPOWERS P1800 Mit 200W Solarpanel | 1800W Solargenerator",
+      "provider": "ALLPOWERS DE",
+      "price": "€678.99",
+      "verified_on": "2026-12-16",
+      "url": "https://evlease.net/ev-chargers"
+    },
+    {
+      "country": "DE",
+      "product": "go-e Charger Gemini flex 11 kW",
+      "provider": "go-e",
+      "price": "€749",
+      "verified_on": "2026-12-16",
+      "url": "https://evlease.net/ev-chargers"
+    },
+    {
+      "country": "UK",
+      "product": "zappi EV Charger",
+      "provider": "myenergi zappi",
+      "price": "£779",
+      "verified_on": "2026-12-16",
+      "url": "https://evlease.net/ev-chargers"
+    },
+    {
+      "country": "DE",
+      "product": "Basic Set",
+      "provider": "Juice Technology",
+      "price": "€999",
+      "verified_on": "2026-12-16",
+      "url": "https://evlease.net/ev-chargers"
+    },
+    {
+      "country": "NL",
+      "product": "Basic Set",
+      "provider": "Juice Technology",
+      "price": "€999",
+      "verified_on": "2026-12-16",
+      "url": "https://evlease.net/ev-chargers"
+    },
+    {
+      "country": "NL",
+      "product": "zappi laadpaal op zonne-energie",
+      "provider": "myenergi zappi",
+      "price": "€999",
+      "verified_on": "2026-12-16",
+      "url": "https://evlease.net/ev-chargers"
+    },
+    {
+      "country": "DE",
+      "product": "JUICE CHARGER me 3 unlimited",
+      "provider": "Juice Technology",
+      "price": "€1,499",
+      "verified_on": "2026-12-16",
+      "url": "https://evlease.net/ev-chargers"
+    },
+    {
+      "country": "NL",
+      "product": "JUICE CHARGER me 3 unlimited",
+      "provider": "Juice Technology",
+      "price": "€1,499",
+      "verified_on": "2026-12-16",
+      "url": "https://evlease.net/ev-chargers"
+    }
+  ]
+}
