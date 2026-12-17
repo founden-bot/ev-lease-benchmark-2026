@@ -64,3 +64,16 @@ Primary-source open dataset compiled by **[EVLease.net](https://evlease.net/sala
 Every price in this index was read directly from the provider's published UK salary sacrifice listing (octopusev.com, verified 2026-12-16). Real-world range, usable battery capacity, and average 10–80% DC fast-charging figures are matched from EV Database where listed. Salary sacrifice illustrations depend on employer scheme design, gross salary, tax band (20% basic / 40% higher / 45% additional), National Insurance savings, and the 2026/27 4% Benefit-in-Kind rate; always confirm final net payroll cost with your employer or scheme provider.
 
 License: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Attribution: EVLease.net (https://evlease.net/salary-sacrifice).
+
+## Live UK Category Hubs & Provider Comparisons (EVLease.net)
+
+- **All 114 UK Salary Sacrifice EVs (4% BiK 2026/27 -> 5% 2027/28):** [https://evlease.net/uk/salary-sacrifice](https://evlease.net/uk/salary-sacrifice)
+- **UK EV Salary Sacrifice Under £350/mo:** [https://evlease.net/uk/salary-sacrifice/under-350](https://evlease.net/uk/salary-sacrifice/under-350)
+- **UK Electric SUVs on Salary Sacrifice:** [https://evlease.net/uk/salary-sacrifice/suvs](https://evlease.net/uk/salary-sacrifice/suvs)
+- **Long-Range UK EVs (260+ mi Real Range):** [https://evlease.net/uk/salary-sacrifice/long-range](https://evlease.net/uk/salary-sacrifice/long-range)
+- **7-Seater Electric Cars on UK Salary Sacrifice:** [https://evlease.net/uk/salary-sacrifice/7-seater](https://evlease.net/uk/salary-sacrifice/7-seater)
+- **Octopus EV vs LeaseLoco (UK 2027):** [https://evlease.net/uk/salary-sacrifice/vs/leaseloco](https://evlease.net/uk/salary-sacrifice/vs/leaseloco)
+- **Octopus EV vs The Electric Car Scheme (UK 2027):** [https://evlease.net/uk/salary-sacrifice/vs/the-electric-car-scheme](https://evlease.net/uk/salary-sacrifice/vs/the-electric-car-scheme)
+- **Octopus EV vs Tusker (UK 2027):** [https://evlease.net/uk/salary-sacrifice/vs/tusker](https://evlease.net/uk/salary-sacrifice/vs/tusker)
+- **Octopus EV vs Nationwide Vehicle Contracts (UK 2027):** [https://evlease.net/uk/salary-sacrifice/vs/nationwide-vehicle-contracts](https://evlease.net/uk/salary-sacrifice/vs/nationwide-vehicle-contracts)
+- **UK EV Salary Sacrifice vs Personal Lease (PCH):** [https://evlease.net/uk/salary-sacrifice/vs/personal-lease](https://evlease.net/uk/salary-sacrifice/vs/personal-lease)
