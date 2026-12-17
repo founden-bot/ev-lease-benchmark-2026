@@ -1,0 +1,292 @@
+{
+  "titel": "Elektroauto Leasing Preisbenchmark Deutschland 2027 (Privat, Gewerbe & 0,25-%-Dienstwagen)",
+  "stand": "2026-12-14",
+  "quelle": "https://evlease.net/de/elektroauto-leasing",
+  "lizenz": "CC BY 4.0",
+  "statistik": {
+    "angebote_gesamt": 258,
+    "modelle": 66,
+    "gewerbeleasing_angebote": 169,
+    "privatleasing_angebote": 89,
+    "guenstigste_rate_gewerbe_netto": "MG MG4 Electric: 142,02 €/Monat",
+    "guenstigste_rate_privat_brutto": "MG MG4 Electric: 169 €/Monat"
+  },
+  "steuerregeln_2027": {
+    "dienstwagen": "0,25 % Bruttolistenpreis/Monat für reine BEVs bis 100.000 € Bruttolistenpreis",
+    "kfz_steuer": "Befreiung bis 2030 für reine Elektroautos"
+  },
+  "top_modelle": [
+    {
+      "modell": "MG MG4 Electric",
+      "ab_monat_eur": 142.02,
+      "gewerbe_ab_eur": 142.02,
+      "privat_ab_eur": 169,
+      "angebote": 3,
+      "url": "https://evlease.net/de/elektroauto-leasing/mg-mg4-electric"
+    },
+    {
+      "modell": "Hyundai IONIQ 5",
+      "ab_monat_eur": 176.17,
+      "gewerbe_ab_eur": 176.17,
+      "privat_ab_eur": null,
+      "angebote": 7,
+      "url": "https://evlease.net/de/elektroauto-leasing/hyundai-ioniq-5"
+    },
+    {
+      "modell": "Nissan Micra Electric",
+      "ab_monat_eur": 213,
+      "gewerbe_ab_eur": 213,
+      "privat_ab_eur": null,
+      "angebote": 1,
+      "url": "https://evlease.net/de/elektroauto-leasing/nissan-micra-electric"
+    },
+    {
+      "modell": "Opel Grandland Electric",
+      "ab_monat_eur": 222.69,
+      "gewerbe_ab_eur": 222.69,
+      "privat_ab_eur": 379,
+      "angebote": 6,
+      "url": "https://evlease.net/de/elektroauto-leasing/opel-grandland-electric"
+    },
+    {
+      "modell": "Cupra Tavascan",
+      "ab_monat_eur": 223,
+      "gewerbe_ab_eur": 223,
+      "privat_ab_eur": 565,
+      "angebote": 5,
+      "url": "https://evlease.net/de/elektroauto-leasing/cupra-tavascan"
+    },
+    {
+      "modell": "Volkswagen ID.3",
+      "ab_monat_eur": 226.05,
+      "gewerbe_ab_eur": 226.05,
+      "privat_ab_eur": 269,
+      "angebote": 3,
+      "url": "https://evlease.net/de/elektroauto-leasing/volkswagen-id3"
+    },
+    {
+      "modell": "Fiat Grande Panda Electric",
+      "ab_monat_eur": 227.89,
+      "gewerbe_ab_eur": null,
+      "privat_ab_eur": 227.89,
+      "angebote": 1,
+      "url": "https://evlease.net/de/elektroauto-leasing/fiat-grande-panda"
+    },
+    {
+      "modell": "Renault Megane E-Tech",
+      "ab_monat_eur": 239.5,
+      "gewerbe_ab_eur": 239.5,
+      "privat_ab_eur": 285,
+      "angebote": 4,
+      "url": "https://evlease.net/de/elektroauto-leasing/renault-megane-etech"
+    },
+    {
+      "modell": "Cupra Raval",
+      "ab_monat_eur": 251.26,
+      "gewerbe_ab_eur": 251.26,
+      "privat_ab_eur": 299,
+      "angebote": 6,
+      "url": "https://evlease.net/de/elektroauto-leasing/cupra-raval"
+    },
+    {
+      "modell": "Leapmotor B10",
+      "ab_monat_eur": 252.1,
+      "gewerbe_ab_eur": 252.1,
+      "privat_ab_eur": 300,
+      "angebote": 2,
+      "url": "https://evlease.net/de/elektroauto-leasing/leapmotor-b10"
+    },
+    {
+      "modell": "MG MGS5 EV",
+      "ab_monat_eur": 263.37,
+      "gewerbe_ab_eur": 268.07,
+      "privat_ab_eur": 263.37,
+      "angebote": 4,
+      "url": "https://evlease.net/de/elektroauto-leasing/mg-s5-ev"
+    },
+    {
+      "modell": "Ford Explorer Electric",
+      "ab_monat_eur": 265,
+      "gewerbe_ab_eur": 265,
+      "privat_ab_eur": 326,
+      "angebote": 5,
+      "url": "https://evlease.net/de/elektroauto-leasing/ford-explorer-ev"
+    },
+    {
+      "modell": "Cupra Born",
+      "ab_monat_eur": 267.23,
+      "gewerbe_ab_eur": 267.23,
+      "privat_ab_eur": 318,
+      "angebote": 2,
+      "url": "https://evlease.net/de/elektroauto-leasing/cupra-born"
+    },
+    {
+      "modell": "Jeep Avenger Electric",
+      "ab_monat_eur": 276.47,
+      "gewerbe_ab_eur": 276.47,
+      "privat_ab_eur": 319,
+      "angebote": 4,
+      "url": "https://evlease.net/de/elektroauto-leasing/jeep-avenger-electric"
+    },
+    {
+      "modell": "Alpine A290",
+      "ab_monat_eur": 277,
+      "gewerbe_ab_eur": 277,
+      "privat_ab_eur": null,
+      "angebote": 2,
+      "url": "https://evlease.net/de/elektroauto-leasing/alpine-a290"
+    },
+    {
+      "modell": "Kia EV4",
+      "ab_monat_eur": 279.83,
+      "gewerbe_ab_eur": 279.83,
+      "privat_ab_eur": 311.06,
+      "angebote": 6,
+      "url": "https://evlease.net/de/elektroauto-leasing/kia-ev4"
+    },
+    {
+      "modell": "Volkswagen ID.Cross",
+      "ab_monat_eur": 283,
+      "gewerbe_ab_eur": 283,
+      "privat_ab_eur": 319,
+      "angebote": 8,
+      "url": "https://evlease.net/de/elektroauto-leasing/volkswagen-id-cross"
+    },
+    {
+      "modell": "Kia PV5",
+      "ab_monat_eur": 285,
+      "gewerbe_ab_eur": 285,
+      "privat_ab_eur": 439,
+      "angebote": 5,
+      "url": "https://evlease.net/de/elektroauto-leasing/kia-pv5"
+    },
+    {
+      "modell": "Hyundai IONIQ 3",
+      "ab_monat_eur": 289,
+      "gewerbe_ab_eur": null,
+      "privat_ab_eur": 289,
+      "angebote": 1,
+      "url": "https://evlease.net/de/elektroauto-leasing/hyundai-ioniq-3"
+    },
+    {
+      "modell": "Kia EV3",
+      "ab_monat_eur": 289.4,
+      "gewerbe_ab_eur": 289.4,
+      "privat_ab_eur": 360,
+      "angebote": 4,
+      "url": "https://evlease.net/de/elektroauto-leasing/kia-ev3"
+    },
+    {
+      "modell": "Volkswagen ID.4",
+      "ab_monat_eur": 300.84,
+      "gewerbe_ab_eur": 300.84,
+      "privat_ab_eur": 358,
+      "angebote": 2,
+      "url": "https://evlease.net/de/elektroauto-leasing/volkswagen-id4"
+    },
+    {
+      "modell": "Peugeot E-3008",
+      "ab_monat_eur": 301.26,
+      "gewerbe_ab_eur": 301.26,
+      "privat_ab_eur": null,
+      "angebote": 1,
+      "url": "https://evlease.net/de/elektroauto-leasing/peugeot-e-3008"
+    },
+    {
+      "modell": "Volvo EX30",
+      "ab_monat_eur": 304.48,
+      "gewerbe_ab_eur": 304.48,
+      "privat_ab_eur": 362.33,
+      "angebote": 3,
+      "url": "https://evlease.net/de/elektroauto-leasing/volvo-ex30"
+    },
+    {
+      "modell": "Volkswagen ID. Buzz",
+      "ab_monat_eur": 305,
+      "gewerbe_ab_eur": 305,
+      "privat_ab_eur": 479,
+      "angebote": 4,
+      "url": "https://evlease.net/de/elektroauto-leasing/volkswagen-id-buzz"
+    },
+    {
+      "modell": "Mazda 6e",
+      "ab_monat_eur": 306.63,
+      "gewerbe_ab_eur": 306.63,
+      "privat_ab_eur": 364.89,
+      "angebote": 6,
+      "url": "https://evlease.net/de/elektroauto-leasing/mazda-6e"
+    },
+    {
+      "modell": "Peugeot E-2008",
+      "ab_monat_eur": 311.41,
+      "gewerbe_ab_eur": null,
+      "privat_ab_eur": 311.41,
+      "angebote": 1,
+      "url": "https://evlease.net/de/elektroauto-leasing/peugeot-e-2008"
+    },
+    {
+      "modell": "Kia EV2",
+      "ab_monat_eur": 315,
+      "gewerbe_ab_eur": null,
+      "privat_ab_eur": 315,
+      "angebote": 1,
+      "url": "https://evlease.net/de/elektroauto-leasing/kia-ev2"
+    },
+    {
+      "modell": "Peugeot E-208",
+      "ab_monat_eur": 316.17,
+      "gewerbe_ab_eur": 316.17,
+      "privat_ab_eur": null,
+      "angebote": 1,
+      "url": "https://evlease.net/de/elektroauto-leasing/peugeot-e-208"
+    },
+    {
+      "modell": "Toyota C-HR+",
+      "ab_monat_eur": 318,
+      "gewerbe_ab_eur": null,
+      "privat_ab_eur": 318,
+      "angebote": 3,
+      "url": "https://evlease.net/de/elektroauto-leasing/toyota-c-hr"
+    },
+    {
+      "modell": "Renault Scenic E-Tech",
+      "ab_monat_eur": 325,
+      "gewerbe_ab_eur": 325,
+      "privat_ab_eur": null,
+      "angebote": 2,
+      "url": "https://evlease.net/de/elektroauto-leasing/renault-scenic-etech"
+    }
+  ],
+  "wallboxen_de": [
+    {
+      "produkt": "EVBASE Type1 to Type 2 Adapter EV Connector AC Double Adapters Charging Cable - White",
+      "anbieter": "EVbase",
+      "preis": "€161.95",
+      "url": "https://evlease.net/ev-chargers/best-11kw-22kw-wallbox-germany-austria-2026"
+    },
+    {
+      "produkt": "ALLPOWERS P1800 Mit 200W Solarpanel | 1800W Solargenerator",
+      "anbieter": "ALLPOWERS DE",
+      "preis": "€678.99",
+      "url": "https://evlease.net/ev-chargers/best-11kw-22kw-wallbox-germany-austria-2026"
+    },
+    {
+      "produkt": "go-e Charger Gemini flex 11 kW",
+      "anbieter": "go-e",
+      "preis": "€749",
+      "url": "https://evlease.net/ev-chargers/best-11kw-22kw-wallbox-germany-austria-2026"
+    },
+    {
+      "produkt": "Basic Set",
+      "anbieter": "Juice Technology",
+      "preis": "€999",
+      "url": "https://evlease.net/ev-chargers/best-11kw-22kw-wallbox-germany-austria-2026"
+    },
+    {
+      "produkt": "JUICE CHARGER me 3 unlimited",
+      "anbieter": "Juice Technology",
+      "preis": "€1,499",
+      "url": "https://evlease.net/ev-chargers/best-11kw-22kw-wallbox-germany-austria-2026"
+    }
+  ]
+}
