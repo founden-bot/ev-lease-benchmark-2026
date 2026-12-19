@@ -38,6 +38,8 @@ Five European markets tighten EV company-car, VAT, or deductibility rules on **1
 ## Live Country Lease & Home Charger Hubs
 - Pan-European 2027 Tax Matrix: https://evlease.net/eu-ev-tax-2027
 - UK Salary Sacrifice (114 live EVs): https://evlease.net/uk/salary-sacrifice
+- UK BiK 4% vs 5% (2026/27-2027/28) & £50,000 VED ECS Table: https://evlease.net/uk/salary-sacrifice/bik-2026-2027
+- NL 12% Employer Pseudo-eindheffing 2027 (ICE vs EV): https://evlease.net/nl/zakelijk-leasen/pseudo-eindheffing-2027
 - UK Home Chargers: https://evlease.net/uk/ev-chargers
 - NL Bijtelling 2026 vs 2027: https://evlease.net/nl/zakelijk-leasen/bijtelling-2026-2027
 - NL Thuislaadpaal: https://evlease.net/nl/thuislaadpaal
