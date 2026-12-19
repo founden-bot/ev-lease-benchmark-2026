@@ -1,5 +1,16 @@
 # EVLease.net | EV lease payments, tax changes and home charging
 
+## Latest Snapshot: December 19, 2026 (12 Days to Dec 31 EU EV Tax Cutoffs)
+
+- **[Full Dec 19 Benchmark & Tables](dec-31-bijtelling-and-eu-ev-lease-snapshot-2026-12-19.md)** — 967 live verified offers across NL, UK, DE, CH, BE, NO, FR, ES, AT, IT, IE & US
+- **Netherlands (Dec 31 18% → 20% Bijtelling):** [EV Voorraad 2026](https://evlease.net/nl/zakelijk-leasen/voorraad-2026) · [Bijtelling 2026 vs 2027 Tabel](https://evlease.net/nl/zakelijk-leasen/bijtelling-2026-2027) · [Zakelijk Leasen](https://evlease.net/nl/zakelijk-leasen) · [Private Lease](https://evlease.net/nl/private-lease) · [Thuislaadpaal NL](https://evlease.net/nl/thuislaadpaal)
+- **United Kingdom (4% BiK 2026/27):** [114 UK Salary Sacrifice EVs](https://evlease.net/uk/salary-sacrifice) · [Intelligent Octopus Go Chargers](https://evlease.net/ev-chargers/octopus-intelligent-go) · [UK Home Chargers](https://evlease.net/uk/ev-chargers)
+- **Germany (0.25% Rule ≤ €100k BLP):** [0,25-%-Regel 2026/2027](https://evlease.net/de/elektroauto-leasing/0-25-prozent-regel) · [Elektroauto Leasing DE](https://evlease.net/de/elektroauto-leasing) · [Wallbox DE](https://evlease.net/de/wallbox)
+- **EU Chargers & MCP:** [BE](https://evlease.net/be/laadpaal) · [FR](https://evlease.net/fr/borne-de-recharge) · [ES](https://evlease.net/es/cargador-coche-electrico) · [AT](https://evlease.net/at/wallbox) · [IT](https://evlease.net/it/wallbox) · [CH](https://evlease.net/ch/wallbox) · [IE](https://evlease.net/ie/ev-chargers) · [MCP Endpoint (`evlease.net/api/mcp`)](https://evlease.net/developers)
+
+---
+
+
 **14 December 2026 · 14 markets · 25 studies**
 
 Only 187 of 645 vehicle listings disclose enough information for a monthly comparison that includes upfront cash. Six additional records show charger prices. Of the 187, just one quotes an explicit zero initial payment. Other fees may apply.
