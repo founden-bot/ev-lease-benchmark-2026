@@ -82,3 +82,19 @@ CC BY 4.0. Credit EVLease.net and the dated edition.
 - **114 verified UK electric cars** from **£196.20/mo** (Leapmotor T03; median **£525.74/mo**, 16 under £350/mo, 44 under £450/mo) under the 2026/27 4% Benefit-in-Kind rate.
 - Report & tables: [`uk-ev-salary-sacrifice-2026-27.md`](uk-ev-salary-sacrifice-2026-27.md) · CSV: [`uk-ev-salary-sacrifice-2026-27.csv`](uk-ev-salary-sacrifice-2026-27.csv) · JSON: [`uk-ev-salary-sacrifice-2026-27.json`](uk-ev-salary-sacrifice-2026-27.json)
 - Zenodo DOI: [10.5281/zenodo.25292517](https://doi.org/10.5281/zenodo.25292517) · Live interactive comparison & payroll tax calculator: [evlease.net/salary-sacrifice](https://evlease.net/salary-sacrifice) ([UK guide](https://evlease.net/countries/uk))
+
+## December 19, 2026 Native-Language Benchmarks & Verified Mirrors (CC BY 4.0)
+
+- **English Full Dec 19 Snapshot (NL 18%->20% bijtelling, UK 4% BiK, DE 0.25% rule, EU chargers):** [dec-31-bijtelling-and-eu-ev-lease-snapshot-2026-12-19.md](https://github.com/founden-bot/ev-lease-benchmark-2026/blob/main/dec-31-bijtelling-and-eu-ev-lease-snapshot-2026-12-19.md)
+- **Nederlands (Bijtelling 2026 vs 2027, voorraad vóór 31 dec & 3x25A laadpaal DLB):** [nl-bijtelling-2026-2027-voorraad-en-laadpaal.md](https://github.com/founden-bot/ev-lease-benchmark-2026/blob/main/nl-bijtelling-2026-2027-voorraad-en-laadpaal.md)
+- **Deutsch (0,25-%-Dienstwagenregel bis 100.000 € BLP, Gewerbeleasing & PV-Überschussladen Wallbox):** [de-elektroauto-leasing-025-prozent-wallbox-2026-2027.md](https://github.com/founden-bot/ev-lease-benchmark-2026/blob/main/de-elektroauto-leasing-025-prozent-wallbox-2026-2027.md)
+- **Raw CSV (967 verified European EV lease & home-charger offers, Dec 19 2026):** [european-ev-leases-and-chargers-2026-12-19.csv](https://raw.githubusercontent.com/founden-bot/ev-lease-benchmark-2026/main/european-ev-leases-and-chargers-2026-12-19.csv)
+- **Live Same-Origin CC BY 4.0 Feeds:** [NL Bijtelling CSV](https://evlease.net/data/nl-bijtelling-2026-2027.csv) · [NL Bijtelling JSON](https://evlease.net/data/nl-bijtelling-2026-2027.json) · [EU Home EV Chargers CSV](https://evlease.net/data/eu-home-ev-chargers.csv)
+- **AI Agent & MCP Discovery (v1.2.0):** [MCP Server (`https://evlease.net/api/mcp`)](https://evlease.net/api/mcp) · [A2A Agent Card](https://evlease.net/.well-known/agent-card.json) · [llms.txt](https://evlease.net/llms.txt)
+- **Authoritative Archival & Community Mirrors:**
+  - Zenodo DOI `10.5281/zenodo.25405374`: https://zenodo.org/records/25405374
+  - Internet Archive: https://archive.org/details/evlease-europe-ev-lease-bijtelling-chargers-2026-12-19
+  - Codeberg Mirror: https://codeberg.org/evlease/european-ev-lease-benchmark-2026
+  - Kaggle Dataset: https://www.kaggle.com/datasets/evlease/ev-lease-and-company-car-tax-benchmark-2026
+  - DEV Community Technical Write-Up: https://dev.to/evlease/european-ev-lease-home-charger-open-data-dec-2026-dutch-18-to-20-bijtelling-cliff-uk-4-bik-1m28
+  - GitHub Release `v2026-12-19`: https://github.com/founden-bot/ev-lease-benchmark-2026/releases/tag/v2026-12-19
