@@ -96,5 +96,6 @@ CC BY 4.0. Credit EVLease.net and the dated edition.
   - Internet Archive: https://archive.org/details/evlease-europe-ev-lease-bijtelling-chargers-2026-12-19
   - Codeberg Mirror: https://codeberg.org/evlease/european-ev-lease-benchmark-2026
   - Kaggle Dataset: https://www.kaggle.com/datasets/evlease/ev-lease-and-company-car-tax-benchmark-2026
+  - Hugging Face Dataset (Dec 19 refresh): https://huggingface.co/datasets/evlease/ev-lease-benchmark-2026
   - DEV Community Technical Write-Up: https://dev.to/evlease/european-ev-lease-home-charger-open-data-dec-2026-dutch-18-to-20-bijtelling-cliff-uk-4-bik-1m28
   - GitHub Release `v2026-12-19`: https://github.com/founden-bot/ev-lease-benchmark-2026/releases/tag/v2026-12-19
