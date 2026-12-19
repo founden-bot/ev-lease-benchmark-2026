@@ -8,6 +8,12 @@
 - **Germany (0.25% Rule ≤ €100k BLP):** [0,25-%-Regel 2026/2027](https://evlease.net/de/elektroauto-leasing/0-25-prozent-regel) · [Elektroauto Leasing DE](https://evlease.net/de/elektroauto-leasing) · [Wallbox DE](https://evlease.net/de/wallbox)
 - **EU Chargers & MCP:** [BE](https://evlease.net/be/laadpaal) · [FR](https://evlease.net/fr/borne-de-recharge) · [ES](https://evlease.net/es/cargador-coche-electrico) · [AT](https://evlease.net/at/wallbox) · [IT](https://evlease.net/it/wallbox) · [CH](https://evlease.net/ch/wallbox) · [IE](https://evlease.net/ie/ev-chargers) · [MCP Endpoint (`evlease.net/api/mcp`)](https://evlease.net/developers)
 
+### Open Data Mirrors, Machine-Readable Endpoints & Dec 19 Charger Guides
+- **Live CC BY 4.0 CSV/JSON Feeds:** [NL Bijtelling 2026 vs 2027 CSV](https://evlease.net/data/nl-bijtelling-2026-2027.csv) · [NL Bijtelling JSON](https://evlease.net/data/nl-bijtelling-2026-2027.json) · [EU/UK Home EV Chargers CSV](https://evlease.net/data/eu-home-ev-chargers.csv) · [UK 4% BiK Salary Sacrifice CSV](https://evlease.net/data/uk-ev-salary-sacrifice.csv) · [NL Private Lease CSV](https://evlease.net/data/nl-private-lease-ev.csv)
+- **Dec 19 Charger Comparison Guides:** [Ohme Home Pro vs Zappi vs Easee One vs Pod Point (UK)](https://evlease.net/uk/ev-chargers/ohme-vs-zappi-vs-easee) · [Thuislaadpaal met Dynamic Load Balancing & Zonnepanelen (NL)](https://evlease.net/nl/thuislaadpaal/dynamische-load-balancing) · [11 kW Wallbox mit PV-Überschussladen & § 14a EnWG (DE)](https://evlease.net/de/wallbox/pv-ueberschussladen)
+- **Agent & AI Discovery:** [Keyless MCP Server (`https://evlease.net/api/mcp`)](https://evlease.net/developers) · [A2A Agent Card](https://evlease.net/.well-known/agent-card.json) · [llms.txt](https://evlease.net/llms.txt) · [OpenAPI 3.1](https://evlease.net/openapi.json)
+- **Verified Archival Mirrors (Dec 19, 2026):** [Zenodo DOI 10.5281/zenodo.25405374](https://zenodo.org/records/25405374) · [Internet Archive](https://archive.org/details/evlease-europe-ev-lease-bijtelling-chargers-2026-12-19) · [Codeberg Mirror](https://codeberg.org/evlease/european-ev-lease-benchmark-2026) · [Dev.to Technical Breakdown](https://dev.to/evlease/european-ev-lease-home-charger-open-data-dec-2026-dutch-18-to-20-bijtelling-cliff-uk-4-bik-1m28)
+
 ---
 
 
