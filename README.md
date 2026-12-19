@@ -1,5 +1,13 @@
 # EVLease.net | EV lease payments, tax changes and home charging
 
+## Featured: 2026 vs 2027 EU & UK EV Tax Changes (13 Countries, Verified 2026-12-19)
+
+- **Full 13-Country Comparison Hub:** [EVLease.net EU & UK EV Tax Changes 2027](https://evlease.net/eu-ev-tax-2027)
+- **Markdown Benchmark Report:** [eu-uk-ev-tax-2027-benchmark.md](./eu-uk-ev-tax-2027-benchmark.md)
+- **Open CC BY 4.0 Data:** [eu-uk-ev-tax-2027.csv](./eu-uk-ev-tax-2027.csv) | [eu-uk-ev-tax-2027.json](./eu-uk-ev-tax-2027.json)
+- **Key Jan 1 & Apr 6, 2027 Shifts:** NL 18%->20% bijtelling + **new 12% employer ICE pseudo-eindheffing** (0% EV) + 30% MRB; UK 4%->5% BiK (Apr 6) + **GBP 50k VED ECS cap** (GBP 2,200 saved); BE 100%->95% deductibility; NO NOK 300k->150k VAT cap; AT 0%->0.375% Sachbezug; IE EUR 30k->15k BIK OMV; DE 0.25% <=EUR 100k + Kfz-Steuer free to 2035; FR 70% AEN through Dec 31, 2027; DK 2027 hike postponed.
+
+
 ## Latest Snapshot: December 19, 2026 (12 Days to Dec 31 EU EV Tax Cutoffs)
 
 - **[Full Dec 19 Benchmark & Tables](dec-31-bijtelling-and-eu-ev-lease-snapshot-2026-12-19.md)** — 967 live verified offers across NL, UK, DE, CH, BE, NO, FR, ES, AT, IT, IE & US
