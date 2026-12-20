@@ -1,12 +1,16 @@
-# Nederland: Bijtelling 2026 (18%) vs 2027 (20%), Zakelijke EV Voorraad & Thuislaadpaal (19 dec 2026)
+# Nederland: Alle 4 EV-regels per 1 januari 2027, Bijtelling 18% vs 20% & Lease-overzicht (20 dec 2026)
 
-*Primaire open dataset (CC BY 4.0) door [EVLease.net](https://evlease.net/) — stand 19 december 2026 (12 dagen voor de bijtellingsgrens van 31 december 2026).*
+*Primaire open dataset (CC BY 4.0) door [EVLease.net](https://evlease.net/) — bijgewerkt 20 december 2026 (11 dagen vóór de belastinggrens van 1 januari 2027).*
 
-- **Volledige bijtellingstabel 2026 vs 2027:** https://evlease.net/nl/zakelijk-leasen/bijtelling-2026-2027
-- **Direct uit voorraad zakelijk leasen (kenteken vóór 31 dec 2026):** https://evlease.net/nl/zakelijk-leasen/voorraad-2026
-- **Zakelijk elektrisch leasen overzicht (93 geverifieerde prijzen):** https://evlease.net/nl/zakelijk-leasen
-- **Private lease elektrische auto (212 prijzen, 87 modellen):** https://evlease.net/nl/private-lease
-- **Thuislaadpaal met Dynamic Load Balancing (3x25A) & zonnepanelen:** https://evlease.net/nl/thuislaadpaal/dynamische-load-balancing
+- **Alle 4 EV-regels per 1 januari 2027 (bijtelling, pseudo-eindheffing, MRB & saldering):** https://evlease.net/nl/elektrische-auto-2027
+- **Volledige 110-modellen bijtellingstabel 2026 (18%) vs 2027 (20%):** https://evlease.net/nl/zakelijk-leasen/bijtelling-2026-2027
+- **Direct uit voorraad zakelijk leasen (kenteken/DET vóór 31 dec 2026):** https://evlease.net/nl/zakelijk-leasen/voorraad-2026
+- **12% Werkgevers-pseudo-eindheffing 2027 (brandstof vs 0% EV):** https://evlease.net/nl/zakelijk-leasen/pseudo-eindheffing-2027
+- **Zakelijk elektrisch leasen overzicht (92 geverifieerde prijzen):** https://evlease.net/nl/zakelijk-leasen
+- **Private lease elektrische auto (271 prijzen, 82 modellen vanaf € 259 p/m):** https://evlease.net/nl/private-lease
+- **Actuele private lease aanbiedingen december 2026:** https://evlease.net/nl/private-lease/aanbieding
+- **Thuislaadpaal met Dynamic Load Balancing (3x25A) & zonnepanelen (einde saldering 2027):** https://evlease.net/nl/thuislaadpaal/dynamische-load-balancing
+- **Interactieve Nederlandse bijtelling calculator (2026 vs 2027):** https://evlease.net/calculators/nl-bijtelling
 - **Machine-leesbare open data (CC BY 4.0):** [CSV](https://evlease.net/data/nl-bijtelling-2026-2027.csv) · [JSON](https://evlease.net/data/nl-bijtelling-2026-2027.json)
 
 ## 1. De 31-decembergrens: 18% bijtelling in 2026 vs 20% in 2027
