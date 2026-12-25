@@ -1,0 +1,537 @@
+{
+  "readOn": "2026-12-25",
+  "us": {
+    "readOn": "2026-12-25",
+    "ends": "2027-01-04",
+    "offerCount": 200,
+    "carCount": 42,
+    "top5": [
+      {
+        "car": "Kia Niro EV",
+        "year": 2026,
+        "trim": "Wind FWD",
+        "monthly": 269,
+        "term": 36,
+        "due": 3999,
+        "allIn": 373,
+        "states": 16,
+        "ends": "2027-01-04"
+      },
+      {
+        "car": "Kia EV3",
+        "year": 2027,
+        "trim": "Wind FWD",
+        "monthly": 329,
+        "term": 36,
+        "due": 3999,
+        "allIn": 431,
+        "states": 17,
+        "ends": "2027-01-04"
+      },
+      {
+        "car": "Kia EV6",
+        "year": 2026,
+        "trim": "Light Long Range RWD",
+        "monthly": 349,
+        "term": 36,
+        "due": 4499,
+        "allIn": 464,
+        "states": 3,
+        "ends": "2027-01-04"
+      },
+      {
+        "car": "Toyota bZ",
+        "year": 2026,
+        "trim": "XLE FWD",
+        "monthly": 379,
+        "term": 39,
+        "due": 3999,
+        "allIn": 472,
+        "states": 6,
+        "ends": "2027-01-04"
+      },
+      {
+        "car": "Toyota C-HR",
+        "year": 2026,
+        "trim": "SE AWD",
+        "monthly": 379,
+        "term": 39,
+        "due": 3999,
+        "allIn": 491,
+        "states": 3,
+        "ends": "2027-01-04"
+      },
+      {
+        "car": "Subaru Uncharted",
+        "year": 2027,
+        "trim": "Premium FWD",
+        "monthly": 439,
+        "term": 36,
+        "due": 2449,
+        "allIn": 495,
+        "states": 6,
+        "ends": "2027-01-04"
+      }
+    ],
+    "insuranceLenders": 15,
+    "insuranceReadOn": "2026-12-25",
+    "insuranceSample": [
+      {
+        "id": "tesla",
+        "name": "Tesla",
+        "limits": {
+          "person": 100000,
+          "accident": 300000,
+          "property": 50000
+        },
+        "deductible": 2500,
+        "gap": "yes"
+      },
+      {
+        "id": "gm-financial",
+        "name": "GM Financial",
+        "limits": {
+          "person": 100000,
+          "accident": 300000,
+          "property": 50000
+        },
+        "deductible": 1000,
+        "gap": "ask"
+      },
+      {
+        "id": "hyundai",
+        "name": "Hyundai",
+        "limits": null,
+        "deductible": null,
+        "gap": "yes"
+      },
+      {
+        "id": "kia",
+        "name": "Kia",
+        "limits": null,
+        "deductible": null,
+        "gap": "ask"
+      },
+      {
+        "id": "honda",
+        "name": "Honda",
+        "limits": null,
+        "deductible": 1000,
+        "gap": "yes"
+      },
+      {
+        "id": "ford",
+        "name": "Ford",
+        "limits": null,
+        "deductible": 1000,
+        "gap": "yes"
+      },
+      {
+        "id": "toyota",
+        "name": "Toyota",
+        "limits": null,
+        "deductible": 1000,
+        "gap": "ask"
+      },
+      {
+        "id": "lexus",
+        "name": "Lexus",
+        "limits": null,
+        "deductible": 1000,
+        "gap": "ask"
+      }
+    ]
+  },
+  "uk": {
+    "ssModels": 135,
+    "lowestGuide": {
+      "model": "Leapmotor T03",
+      "monthly": 196.2,
+      "provider": "Octopus Electric Vehicles"
+    },
+    "octopusQuotesReadOn": "2026-12-23",
+    "octopusQuotes": [
+      {
+        "version": "MG4 Urban",
+        "takeHome": {
+          "pay": 50000,
+          "band": 20,
+          "monthly": 332.81
+        }
+      },
+      {
+        "version": "Jaecoo E5 Luxury",
+        "takeHome": {
+          "pay": 50000,
+          "band": 20,
+          "monthly": 402.98
+        }
+      },
+      {
+        "version": "Porsche Taycan 4S Sport Saloon",
+        "takeHome": {
+          "pay": 150000,
+          "band": 45,
+          "monthly": 1281.76
+        }
+      },
+      {
+        "version": "Skoda Elroq 60 Edition",
+        "takeHome": {
+          "pay": 90000,
+          "band": 40,
+          "monthly": 354
+        }
+      },
+      {
+        "version": "Audi Q6 e-tron Quattro S line",
+        "takeHome": {
+          "pay": 90000,
+          "band": 40,
+          "monthly": 667
+        }
+      }
+    ],
+    "octopusUsed": [
+      {
+        "version": "Vauxhall Corsa Electric GS Line 11kW",
+        "year": 2023,
+        "takeHome": {
+          "pay": 50000,
+          "band": 20,
+          "monthly": 335
+        }
+      },
+      {
+        "version": "MG4 Trophy Long Range",
+        "year": 2023,
+        "takeHome": {
+          "pay": 50000,
+          "band": 20,
+          "monthly": 345
+        }
+      },
+      {
+        "version": "Peugeot E-2008 Allure",
+        "year": 2024,
+        "takeHome": {
+          "pay": 50000,
+          "band": 20,
+          "monthly": 366
+        }
+      }
+    ]
+  },
+  "nl": {
+    "privateModels": 93,
+    "privateTop5": [
+      {
+        "model": "Leapmotor T03",
+        "monthly": 259,
+        "provider": "Broekhuis"
+      },
+      {
+        "model": "Citroen e-C3",
+        "monthly": 299,
+        "provider": "Broekhuis"
+      },
+      {
+        "model": "Hyundai Inster",
+        "monthly": 319,
+        "provider": "Hyundai Private Lease (Nederland)"
+      },
+      {
+        "model": "Renault Twingo E-Tech",
+        "monthly": 334,
+        "provider": "Van Mossel Autolease"
+      },
+      {
+        "model": "Dacia Spring",
+        "monthly": 339,
+        "provider": "Dacia Private Lease (Nederland)"
+      }
+    ],
+    "bizModels": 17,
+    "bizTop5": [
+      {
+        "model": "Volkswagen ID.3",
+        "monthly": 478,
+        "provider": "ElektrischeAutoLease.nl"
+      },
+      {
+        "model": "Renault Megane E-Tech",
+        "monthly": 542,
+        "provider": "ElektrischeAutoLease.nl"
+      },
+      {
+        "model": "Polestar 2",
+        "monthly": 548,
+        "provider": "ElektrischeAutoLease.nl"
+      },
+      {
+        "model": "Kia EV6",
+        "monthly": 550,
+        "provider": "ElektrischeAutoLease.nl"
+      },
+      {
+        "model": "Jeep Avenger Electric",
+        "monthly": 551,
+        "provider": "ElektrischeAutoLease.nl"
+      }
+    ]
+  },
+  "codes": [
+    {
+      "slug": "juice-technology-ch",
+      "brand": "Juice Technology",
+      "code": "KEVIN",
+      "savings": "\u20ac50 (CHF 50) off a Juice Booster or Juice Charger me 3",
+      "markets": [
+        "CH",
+        "DE",
+        "AT",
+        "NL",
+        "BE",
+        "FR",
+        "IT",
+        "ES",
+        "IE"
+      ],
+      "expiresOn": null,
+      "sample": {
+        "name": "JUICE BOOSTER 2 Basic Set Switzerland",
+        "listed": "CHF 999",
+        "after": "CHF 949"
+      }
+    },
+    {
+      "slug": "evdance-eu",
+      "brand": "EVDANCE EU",
+      "code": "EVD10",
+      "savings": "10% off first order",
+      "markets": [
+        "DE",
+        "FR",
+        "NL",
+        "BE",
+        "AT",
+        "ES",
+        "IT",
+        "IE"
+      ],
+      "expiresOn": null,
+      "sample": {
+        "name": "EVDANCE Schuko-Ladekabel Typ 2, 3,7 kW, 6,1 m",
+        "listed": "\u20ac139.95",
+        "after": "\u20ac125.96"
+      }
+    },
+    {
+      "slug": "vevor-de",
+      "brand": "VEVOR Germany",
+      "code": "VEVORAFF",
+      "savings": "5% off sitewide",
+      "markets": [
+        "DE",
+        "AT"
+      ],
+      "expiresOn": "2027-12-31",
+      "sample": {
+        "name": "VEVOR Ladekabel Typ 2, 7 kW, 5 m",
+        "listed": "\u20ac84.90",
+        "after": "\u20ac80.66"
+      }
+    },
+    {
+      "slug": "vevor-ev",
+      "brand": "VEVOR US",
+      "code": "VVOTD",
+      "savings": "8% off sitewide",
+      "markets": [
+        "US"
+      ],
+      "expiresOn": "2026-12-31",
+      "sample": null
+    },
+    {
+      "slug": "vevor-eu",
+      "brand": "VEVOR Europe",
+      "code": "VEVORAFF",
+      "savings": "5% off sitewide",
+      "markets": [
+        "NL",
+        "BE",
+        "ES",
+        "AT",
+        "IE",
+        "SE",
+        "DK"
+      ],
+      "expiresOn": "2027-12-31",
+      "sample": {
+        "name": "VEVOR laadkabel type 2, 7 kW, 5 m",
+        "listed": "\u20ac84.90",
+        "after": "\u20ac80.66"
+      }
+    },
+    {
+      "slug": "vevor-fr",
+      "brand": "VEVOR France",
+      "code": "VEVORAFF",
+      "savings": "5% off sitewide",
+      "markets": [
+        "FR"
+      ],
+      "expiresOn": "2027-12-31",
+      "sample": {
+        "name": "VEVOR c\u00e2ble de recharge type 2, 7 kW, 5 m",
+        "listed": "\u20ac82.90",
+        "after": "\u20ac78.76"
+      }
+    },
+    {
+      "slug": "vevor-uk",
+      "brand": "VEVOR UK",
+      "code": "VEVORAFF",
+      "savings": "5% off sitewide",
+      "markets": [
+        "UK"
+      ],
+      "expiresOn": "2027-12-31",
+      "sample": null
+    },
+    {
+      "slug": "vevor-it",
+      "brand": "VEVOR Italy",
+      "code": "VEVORAFF",
+      "savings": "5% off sitewide",
+      "markets": [
+        "IT"
+      ],
+      "expiresOn": "2027-12-31",
+      "sample": {
+        "name": "VEVOR Caricabatterie portatile 7,4 kW monofase Tipo 2, cavo 6 m",
+        "listed": "\u20ac125.90",
+        "after": "\u20ac119.61"
+      }
+    },
+    {
+      "slug": "hansshow-ev",
+      "brand": "Hansshow",
+      "code": "KEVIN71",
+      "savings": "20% off",
+      "markets": [
+        "US",
+        "UK",
+        "DE",
+        "NL",
+        "FR",
+        "BE",
+        "CH",
+        "AT",
+        "SE",
+        "NO",
+        "DK",
+        "ES",
+        "IT",
+        "IE"
+      ],
+      "expiresOn": null,
+      "sample": {
+        "name": "Hansshow Tesla CCS Combo 1 DC Fast Charging Adapter",
+        "listed": "$99.99",
+        "after": "$79.99"
+      }
+    },
+    {
+      "slug": "ecoflow-nl",
+      "brand": "EcoFlow Netherlands",
+      "code": "EFEUAFF5",
+      "savings": "5% off (excludes new launches)",
+      "markets": [
+        "NL",
+        "BE"
+      ],
+      "expiresOn": "2027-12-31",
+      "sample": {
+        "name": "EcoFlow DELTA 3 Classic (1024 Wh) Draagbare Accu",
+        "listed": "\u20ac549",
+        "after": "\u20ac521.55"
+      }
+    },
+    {
+      "slug": "allpowers-us",
+      "brand": "ALLPOWERS US",
+      "code": "AFPOWER",
+      "savings": "10% off power stations",
+      "markets": [
+        "US"
+      ],
+      "expiresOn": "2027-09-16",
+      "sample": {
+        "name": "ALLPOWERS P1800 1800W Solar EV Backup Kit",
+        "listed": "$748.45",
+        "after": "$673.61"
+      }
+    },
+    {
+      "slug": "allpowers-de",
+      "brand": "ALLPOWERS Germany",
+      "code": "XMAS10",
+      "savings": "10% off sitewide",
+      "markets": [
+        "DE",
+        "AT",
+        "CH"
+      ],
+      "expiresOn": "2027-01-15",
+      "sample": {
+        "name": "ALLPOWERS P1800 1800W Solar-Backup mit 200W Panel",
+        "listed": "\u20ac678.99",
+        "after": "\u20ac611.09"
+      }
+    },
+    {
+      "slug": "allpowers-fr",
+      "brand": "ALLPOWERS France",
+      "code": "AFFAP12",
+      "savings": "12% off sitewide",
+      "markets": [
+        "FR",
+        "BE"
+      ],
+      "expiresOn": "2027-01-31",
+      "sample": {
+        "name": "ALLPOWERS R1500 LITE 1600W G\u00e9n\u00e9rateur Solaire",
+        "listed": "\u20ac529",
+        "after": "\u20ac465.52"
+      }
+    },
+    {
+      "slug": "allpowers-es",
+      "brand": "ALLPOWERS Spain",
+      "code": "ESALLPOWERS",
+      "savings": "10% off sitewide",
+      "markets": [
+        "ES"
+      ],
+      "expiresOn": "2036-09-30",
+      "sample": {
+        "name": "ALLPOWERS P1800 Estaci\u00f3n de Energ\u00eda Port\u00e1til 1800W (1024 Wh)",
+        "listed": "\u20ac499",
+        "after": "\u20ac449.10"
+      }
+    },
+    {
+      "slug": "free2move-de",
+      "brand": "Free2move Germany",
+      "code": "AFN-QUU5-26",
+      "savings": "\u20ac0 registration + \u20ac5 starting credit",
+      "markets": [
+        "DE"
+      ],
+      "expiresOn": "2026-12-31",
+      "sample": null
+    }
+  ]
+}
