@@ -1,5 +1,14 @@
 # EVLease.net | EV lease payments, tax changes and home charging
 
+## Featured: January 2027 US, UK & Netherlands EV Lease, Insurance & Home Charger Benchmark (Verified 2026-12-25)
+
+- **Full January 2027 Benchmark:** [january-2027-us-uk-nl-benchmark.md](./january-2027-us-uk-nl-benchmark.md) | **JSON Data (CC BY 4.0):** [january-2027-us-uk-nl.json](./january-2027-us-uk-nl.json)
+- **United States:** [51-State Maker EV Lease Deals (through Jan 4, 2027)](https://evlease.net/us/ev-lease-deals) · [State EV Lease Rebates](https://evlease.net/us/ev-lease-rebates) · [15-Lender Lease Insurance Checker](https://evlease.net/ev-lease-insurance) · [US Level 2 Chargers](https://evlease.net/us/ev-chargers) · [US Charger Codes](https://evlease.net/ev-discount-codes?market=US)
+- **United Kingdom:** [135 UK 4% BiK Salary Sacrifice EVs (Octopus EV quotes)](https://evlease.net/uk/salary-sacrifice) · [UK Home Chargers & Octopus Go](https://evlease.net/uk/ev-chargers) · [UK Charger Codes](https://evlease.net/ev-discount-codes?market=UK)
+- **Netherlands:** [Alle 4 EV-regels per 1 jan 2027](https://evlease.net/nl/elektrische-auto-2027) · [93 NL Private Lease EVs](https://evlease.net/nl/private-lease) · [Thuislaadpalen NL](https://evlease.net/nl/thuislaadpaal) · [NL Kortingscodes](https://evlease.net/ev-discount-codes?market=NL)
+- **Verified EV Charger Discount Codes (15 Active):** [evlease.net/ev-discount-codes](https://evlease.net/ev-discount-codes) | **Free MCP v1.8.0 (`evlease.net/api/mcp`):** 13 tools
+
+
 ## Featured: 2026 vs 2027 EU & UK EV Tax Changes (13 Countries, Verified 2026-12-19)
 
 - **Full 13-Country Comparison Hub:** [EVLease.net EU & UK EV Tax Changes 2027](https://evlease.net/eu-ev-tax-2027)
