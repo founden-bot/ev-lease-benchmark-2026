@@ -1,5 +1,11 @@
 # EVLease.net | EV lease payments, tax changes and home charging
 
+### January 1, 2027 EV Total-Monthly-Cost & Home-Charger Bundle Calculators (UK, Netherlands, 51 US States)
+- **Interactive 3-Market Bundle Calculator:** https://evlease.net/calculators/ev-2027-cost-bundle (UK 4%→5% BiK + £50k VED + SME Employer NI; NL 20% bijtelling + 12% ICE pseudo-eindheffing + ERE cashback; US 51-state rebates + 34-state utility L2 rebates)
+- **Dedicated US 51-State EV Lease & Level 2 Charger Rebate Calculator:** https://evlease.net/calculators/us-ev-rebates (Colorado Jan 1, 2027 $4,500/$2,000 jump, 36-month term traps, Qmerit/EnergySage install costs)
+- **Benchmark Guide & Open Data (CC BY 4.0):** [ev-2027-tax-charger-bundle-guide.md](./ev-2027-tax-charger-bundle-guide.md) · [ev-2027-tax-charger-bundle.csv](./ev-2027-tax-charger-bundle.csv) · [ev-2027-tax-charger-bundle.json](./ev-2027-tax-charger-bundle.json)
+- **MCP v1.10.0 (`calculate_2027_ev_bundle`, keyless):** `https://evlease.net/api/mcp`
+
 ### Q1 2027 Off-Lease & Used EV Benchmarks (US, UK, Netherlands)
 - **Guide & Battery SoH Standards:** [used-ev-2027-off-lease-guide.md](./used-ev-2027-off-lease-guide.md) (live interactive TCO & checklist: https://evlease.net/used-ev-buying-guide)
 - **50 Verified 2024–2025 US Cohorts & Warranties (ODbL):** [used-ev-2027-off-lease-benchmarks.csv](./used-ev-2027-off-lease-benchmarks.csv) · [used-ev-2027-off-lease-benchmarks.json](./used-ev-2027-off-lease-benchmarks.json)
