@@ -1,5 +1,10 @@
 # EVLease.net | EV lease payments, tax changes and home charging
 
+### Q1 2027 Off-Lease & Used EV Benchmarks (US, UK, Netherlands)
+- **Guide & Battery SoH Standards:** [used-ev-2027-off-lease-guide.md](./used-ev-2027-off-lease-guide.md) (live interactive TCO & checklist: https://evlease.net/used-ev-buying-guide)
+- **50 Verified 2024–2025 US Cohorts & Warranties (ODbL):** [used-ev-2027-off-lease-benchmarks.csv](./used-ev-2027-off-lease-benchmarks.csv) · [used-ev-2027-off-lease-benchmarks.json](./used-ev-2027-off-lease-benchmarks.json)
+- **Market Guides:** [US Off-Lease EV Guide](https://evlease.net/us/used-ev-guide) · [UK Pre-April-2025 VED & Used EV Guide](https://evlease.net/uk/used-ev-guide) · [NL Occasions & Bijtelling 2027](https://evlease.net/nl/tweedehands-elektrische-auto-kopen)
+
 ## Featured: January 2027 US, UK & Netherlands EV Lease, Insurance & Home Charger Benchmark (Verified 2026-12-25)
 
 - **Full January 2027 Benchmark:** [january-2027-us-uk-nl-benchmark.md](./january-2027-us-uk-nl-benchmark.md) | **JSON Data (CC BY 4.0):** [january-2027-us-uk-nl.json](./january-2027-us-uk-nl.json)
