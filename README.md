@@ -14,6 +14,17 @@ EV & personal-finance newsletters, blogs, and buyer guides can link or embed our
 
 # EVLease.net | EV lease payments, tax changes and home charging
 
+## Localized Non-English 2027 EV Calculators & Market Hubs (CC BY 4.0)
+
+Embeddable, zero-dependency interactive 2027 EV tax, lease, and home-charging calculators in native European & US Spanish editions:
+
+| Language / Market | Interactive Calculator (GitHub Pages) | Live Verified Comparison Hub |
+|---|---|---|
+| **Deutsch (DE & AT)** | [0,25-%-Dienstwagen, AT 0,375 % Sachbezug & Leasingfaktor Rechner](https://founden-bot.github.io/ev-lease-benchmark-2026/rechner-de.html) | [E-Auto-Leasing DE](https://evlease.net/de/elektroauto-leasing) · [Wallbox DE](https://evlease.net/de/wallbox) · [Leasing AT](https://evlease.net/at/elektroauto-leasing) |
+| **Nederlands (NL & BE)** | [Bijtelling 2026 (18%) vs 2027 (20%) & 12% Pseudo-Eindheffing Calculator](https://founden-bot.github.io/ev-lease-benchmark-2026/calculator-nl.html) | [Zakelijk EV NL](https://evlease.net/nl/zakelijk-leasen/bijtelling-2026-2027) · [Private Lease NL](https://evlease.net/nl/private-lease) · [Laadpaal NL](https://evlease.net/nl/thuislaadpaal) · [België NL](https://evlease.net/be/elektrisch-leasen) |
+| **Français (FR & BE)** | [Simulateur AEN 70 % (France) & Déductibilité 95 % (Belgique)](https://founden-bot.github.io/ev-lease-benchmark-2026/calculateur-fr.html) | [Leasing VE France](https://evlease.net/fr/leasing-voiture-electrique) · [Borne IRVE FR](https://evlease.net/fr/borne-de-recharge) · [Belgique FR](https://evlease.net/be/fr/leasing-voiture-electrique) |
+| **Español (EE. UU. & ES)** | [Calculadora Lease/Renting EV & Cargador Nivel 2 (USD / EUR)](https://founden-bot.github.io/ev-lease-benchmark-2026/calculadora-es.html) | [Lease EV EE. UU. (ES)](https://evlease.net/us/es/ofertas-lease-auto-electrico) · [Cargadores EE. UU. (ES)](https://evlease.net/us/es/cargadores-auto-electrico) · [Renting España](https://evlease.net/es/renting-coche-electrico) |
+
 ## January 2027 EV Buyer-Switch Case Studies & Visual Decision Cards (NEW — 26 Dec 2026)
 
 - **Read the 4-Market Buyer-Switch Micro-Guides (NL, UK, DE, US):** [january-2027-buyer-switch-case-studies.md](./january-2027-buyer-switch-case-studies.md) ([Web view on GitHub Pages](https://founden-bot.github.io/ev-lease-benchmark-2026/january-2027-buyer-switch-case-studies.html))
