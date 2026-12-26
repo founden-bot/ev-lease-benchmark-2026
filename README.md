@@ -1,5 +1,14 @@
 # EVLease.net | EV lease payments, tax changes and home charging
 
+## January 2027 EV Buyer-Switch Case Studies & Visual Decision Cards (NEW — 26 Dec 2026)
+
+- **Read the 4-Market Buyer-Switch Micro-Guides (NL, UK, DE, US):** [january-2027-buyer-switch-case-studies.md](./january-2027-buyer-switch-case-studies.md) ([Web view on GitHub Pages](https://founden-bot.github.io/ev-lease-benchmark-2026/january-2027-buyer-switch-case-studies.html))
+- **Download the 6-Page House-Styled Visual Playbook PDF:** [evlease-jan2027-buyer-switch-playbook.pdf](./cards/jan2027/evlease-jan2027-buyer-switch-playbook.pdf) · [Internet Archive Flipbook](https://archive.org/details/evlease-jan2027-ev-buyer-switch-playbook)
+- **Live EVLease.net Comparison Hubs:** [NL 1 Jan 2027 Hub](https://evlease.net/nl/elektrische-auto-2027) · [UK Salary Sacrifice (135 EVs)](https://evlease.net/uk/salary-sacrifice) · [Germany E-Auto Leasing](https://evlease.net/de/elektroauto-leasing) · [US 51-State Leases & Rebates](https://evlease.net/calculators/us-ev-rebates) · [Open 2027 Benchmarks](https://evlease.net/benchmarks/2027)
+
+![January 2027 4-Market EV Buyer-Switch Matrix](https://raw.githubusercontent.com/founden-bot/ev-lease-benchmark-2026/main/cards/jan2027/2027-ev-buyer-switch-4market-matrix.png)
+
+
 ### Open 2027 EV Lease, Tax (BiK / Bijtelling / US Rebates) & AI-Citation Pack (Verified 2026-12-25)
 - **Open 2027 Benchmark Web Hub:** https://evlease.net/benchmarks/2027 (UK, Netherlands & US model tables with copy-ready Markdown)
 - **Canonical Machine-Readable `/facts.json` (CC BY 4.0, open CORS):** https://evlease.net/facts.json ([mirror](./facts.json))
