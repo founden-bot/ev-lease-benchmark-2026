@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>2027 EV Lease, Tax &amp; Home Wallbox Cost Calculator (US, DE, UK, NL) — EVLease.net Open Tool</title>
+<meta name="description" content="Free embeddable January 1, 2027 EV lease, company-car tax (UK BiK, NL bijtelling, DE 0.25% Dienstwagen), and US/EU home wallbox cost calculator backed by EVLease.net CC BY 4.0 data." />
+<link rel="canonical" href="https://evlease.net/calculators/ev-2027-cost-bundle" />
+<style>
+  :root { --bg:#ffffff; --card:#f8fafc; --ink:#0f172a; --muted:#475569; --border:#e2e8f0; --accent:#0f172a; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.5; padding:16px; }
+  .wrap { max-width:760px; margin:0 auto; }
+  h1 { font-size:1.35rem; margin:0 0 6px; }
+  .sub { color:var(--muted); font-size:0.9rem; margin:0 0 16px; }
+  .tabs { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:14px; }
+  .tab { border:1px solid var(--border); background:#fff; color:var(--ink); padding:8px 14px; border-radius:999px; cursor:pointer; font-size:0.88rem; font-weight:600; }
+  .tab.active { background:var(--ink); color:#fff; border-color:var(--ink); }
+  .panel { display:none; border:1px solid var(--border); background:var(--card); border-radius:14px; padding:18px; }
+  .panel.active { display:block; }
+  .row { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:12px; }
+  @media (max-width:560px) { .row { grid-template-columns:1fr; } }
+  label { display:block; font-size:0.82rem; color:var(--muted); margin-bottom:4px; font-weight:600; }
+  input, select { width:100%; padding:9px 10px; border:1px solid var(--border); border-radius:8px; background:#fff; color:var(--ink); font-size:0.95rem; }
+  .result { background:#fff; border:1px solid var(--border); border-radius:12px; padding:14px; margin-top:12px; }
+  .metric { font-size:1.25rem; font-weight:700; margin-bottom:4px; }
+  .note { font-size:0.86rem; color:var(--muted); margin:4px 0; }
+  .cta { display:inline-block; margin-top:10px; margin-right:8px; padding:9px 14px; background:var(--ink); color:#fff; text-decoration:none; border-radius:8px; font-size:0.88rem; font-weight:600; }
+  .cta.sec { background:#fff; color:var(--ink); border:1px solid var(--border); }
+  .embed-box { margin-top:18px; border:1px solid var(--border); border-radius:12px; padding:14px; background:#fff; }
+  .embed-code { width:100%; font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:0.78rem; padding:8px; border:1px solid var(--border); border-radius:8px; background:#f8fafc; color:var(--ink); }
+  .footer { margin-top:14px; font-size:0.8rem; color:var(--muted); }
+  .footer a { color:var(--ink); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>2027 EV Lease, Tax &amp; Home Wallbox Cost Calculator</h1>
+  <p class="sub">Interactive open-data tool (CC BY 4.0) built from EVLease.net&apos;s verified 26 Dec 2026 statutory dataset (1,074 live EV lease offers across 14 markets).</p>
+
+  <div class="tabs" role="tablist">
+    <button class="tab active" data-tab="us">US (2027 Leases &amp; L2 Rebates)</button>
+    <button class="tab" data-tab="de">Germany (0.25% &amp; AFIR Wallbox)</button>
+    <button class="tab" data-tab="nl">Netherlands (20% Bijtelling &amp; ERE)</button>
+    <button class="tab" data-tab="uk">UK (5% BiK &amp; &pound;50k VED)</button>
+  </div>
+
+  <div id="panel-us" class="panel active">
+    <div class="row">
+      <div><label for="us-lease">Monthly EV Lease ($)</label><input id="us-lease" type="number" value="379" min="150" max="2000" /></div>
+      <div><label for="us-state">State / Incentive Profile</label>
+        <select id="us-state">
+          <option value="CO">Colorado (2027: $4,500 under $40k / $2,000 up to $50k)</option>
+          <option value="CA">California (Utility L2 rebates + PG&amp;E/SCE/LADWP)</option>
+          <option value="NY">New York (36-mo lease min + Utility L2 rebates)</option>
+          <option value="NJ">New Jersey (36-mo lease min + Utility L2 rebates)</option>
+          <option value="MA">Massachusetts (36-mo lease min + Utility L2 rebates)</option>
+          <option value="TX">Texas (Utility L2 rebates + competitive EV rates)</option>
+          <option value="OTHER">Other US State (34 states offer utility L2 rebates)</option>
+        </select>
+      </div>
+    </div>
+    <div class="row">
+      <div><label for="us-charger">Home L2 Charger + Install ($)</label><input id="us-charger" type="number" value="1250" min="300" max="4000" /></div>
+      <div><label for="us-rebate">Estimated Utility L2 Rebate ($)</label><input id="us-rebate" type="number" value="500" min="0" max="2500" /></div>
+    </div>
+    <div class="result" id="res-us"></div>
+  </div>
+
+  <div id="panel-de" class="panel">
+    <div class="row">
+      <div><label for="de-blp">Bruttolistenpreis / BLP (&euro;)</label><input id="de-blp" type="number" value="52000" min="20000" max="150000" /></div>
+      <div><label for="de-tax">Personal Marginal Tax Rate (%)</label><input id="de-tax" type="number" value="42" min="14" max="45" /></div>
+    </div>
+    <div class="row">
+      <div><label for="de-wallbox">EU AFIR 2027 Wallbox / Charger (&euro;)</label><input id="de-wallbox" type="number" value="699" min="200" max="3000" /></div>
+      <div><label for="de-km">Monthly Home Charging (kWh)</label><input id="de-km" type="number" value="250" min="50" max="1200" /></div>
+    </div>
+    <div class="result" id="res-de"></div>
+  </div>
+
+  <div id="panel-nl" class="panel">
+    <div class="row">
+      <div><label for="nl-cat">Cataloguswaarde EV (&euro;)</label><input id="nl-cat" type="number" value="42000" min="20000" max="120000" /></div>
+      <div><label for="nl-tax">Inkomstenbelasting schijf (%)</label>
+        <select id="nl-tax"><option value="37.48">37.48% (tot &euro;76.817)</option><option value="49.5">49.50% (boven &euro;76.817)</option></select>
+      </div>
+    </div>
+    <div class="row">
+      <div><label for="nl-kwh">Jaarlijks thuisladen (kWh voor ERE)</label><input id="nl-kwh" type="number" value="3200" min="0" max="12000" /></div>
+      <div><label for="nl-year">Registratiejaar (DET)</label>
+        <select id="nl-year"><option value="2027">2027 (20% tot &euro;30k, 22% daarboven)</option><option value="2026">2026 voorraad (18% tot &euro;30k, 22% daarboven)</option></select>
+      </div>
+    </div>
+    <div class="result" id="res-nl"></div>
+  </div>
+
+  <div id="panel-uk" class="panel">
+    <div class="row">
+      <div><label for="uk-p11d">Car P11D List Price (&pound;)</label><input id="uk-p11d" type="number" value="44990" min="18000" max="120000" /></div>
+      <div><label for="uk-gross">Gross Salary Sacrifice (&pound;/mo)</label><input id="uk-gross" type="number" value="580" min="200" max="2000" /></div>
+    </div>
+    <div class="row">
+      <div><label for="uk-band">Income Tax + Employee NI Band</label>
+        <select id="uk-band"><option value="0.42">40% Tax + 2% NI (42%)</option><option value="0.28">20% Tax + 8% NI (28%)</option><option value="0.47">45% Tax + 2% NI (47%)</option></select>
+      </div>
+      <div><label for="uk-yr">Tax Year</label>
+        <select id="uk-yr"><option value="0.05">2027/28 (5% BiK, &pound;50k VED threshold)</option><option value="0.04">2026/27 (4% BiK)</option><option value="0.07">2028/29 (7% BiK)</option></select>
+      </div>
+    </div>
+    <div class="result" id="res-uk"></div>
+  </div>
+
+  <div class="embed-box">
+    <label for="embed-code">Free Embed for EV Newsletters, Blogs &amp; Calculators (CC BY 4.0)</label>
+    <input id="embed-code" class="embed-code" readonly value="&lt;iframe src=&quot;https://founden-bot.github.io/ev-lease-benchmark-2026/calculator.html&quot; width=&quot;100%&quot; height=&quot;620&quot; style=&quot;border:1px solid #e2e8f0;border-radius:12px&quot; loading=&quot;lazy&quot; title=&quot;2027 EV Lease &amp; Wallbox Cost Calculator by EVLease.net&quot;&gt;&lt;/iframe&gt;" />
+    <div class="footer">
+      Live data source: <a href="https://evlease.net/benchmarks/2027?utm_source=github_pages&utm_medium=embed_calc&utm_campaign=jan2027-dist" target="_blank" rel="noopener">EVLease.net 2027 Open Benchmark</a> &middot;
+      <a href="https://evlease.net/facts.json" target="_blank" rel="noopener">facts.json (CC BY 4.0)</a> &middot;
+      <a href="https://evlease.net/calculators/ev-2027-cost-bundle?utm_source=github_pages&utm_medium=embed_calc&utm_campaign=jan2027-dist" target="_blank" rel="noopener">Full 4-Market Calculator</a>
+    </div>
+  </div>
+</div>
+<script>
+  const tabs = document.querySelectorAll(".tab");
+  tabs.forEach(btn => btn.addEventListener("click", () => {
+    tabs.forEach(b => b.classList.remove("active"));
+    document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
+    btn.classList.add("active");
+    document.getElementById("panel-" + btn.dataset.tab).classList.add("active");
+  }));
+
+  function updateUS() {
+    const lease = +document.getElementById("us-lease").value || 0;
+    const state = document.getElementById("us-state").value;
+    const ch = +document.getElementById("us-charger").value || 0;
+    const reb = +document.getElementById("us-rebate").value || 0;
+    const netCharger = Math.max(0, ch - reb);
+    const amortized = Math.round(netCharger / 36);
+    const totalMo = lease + amortized;
+    const min36 = ["NY","NJ","MA"].includes(state) ? "Note: " + state + " requires a 36-month minimum lease for state EV rebates." : (state === "CO" ? "Colorado 2027 credit: $4,500 under $40k MSRP / $2,000 up to $50k." : "34 US states currently offer utility Level-2 home charger rebates.");
+    document.getElementById("res-us").innerHTML =
+      `<div class="metric">Effective monthly EV + home charger cost: $${totalMo}/mo</div>
+       <div class="note">Net home L2 charger + install after rebate: <strong>$${netCharger}</strong> ($${amortized}/mo over 36 mo). ${min36}</div>
+       <a class="cta" target="_blank" rel="noopener" href="https://evlease.net/us/ev-lease-deals?utm_source=github_pages&utm_medium=embed_calc&utm_campaign=jan2027-dist">Compare 42 Live US EV Leases</a>
+       <a class="cta sec" target="_blank" rel="noopener" href="https://evlease.net/calculators/us-ev-rebates?utm_source=github_pages&utm_medium=embed_calc&utm_campaign=jan2027-dist">Check 34-State Utility Charger Rebates</a>`;
+  }
+
+  function updateDE() {
+    const blp = +document.getElementById("de-blp").value || 0;
+    const tax = (+document.getElementById("de-tax").value || 0) / 100;
+    const wb = +document.getElementById("de-wallbox").value || 0;
+    const kwh = +document.getElementById("de-km").value || 0;
+    const rate = blp <= 100000 ? 0.0025 : 0.005;
+    const evTaxMo = Math.round(blp * rate * tax);
+    const iceTaxMo = Math.round(blp * 0.01 * tax);
+    const savingYr = (iceTaxMo - evTaxMo) * 12;
+    const chargeMo = Math.round(kwh * 0.30);
+    document.getElementById("res-de").innerHTML =
+      `<div class="metric">Netto-Dienstwagensteuer: &euro;${evTaxMo}/Monat (Ersparnis &euro;${savingYr.toLocaleString()}/Jahr vs. Verbrenner)</div>
+       <div class="note">Angewandter Satz: <strong>${(rate*100).toFixed(2)}%</strong> (0,25%-Grenze bis &euro;100.000 BLP). Gesch&auml;tzte Stromkosten zuhause: ~&euro;${chargeMo}/Mo. Wallbox (&euro;${wb}) f&auml;llt ab 1.1.2027 unter EU AFIR ISO 15118-20.</div>
+       <a class="cta" target="_blank" rel="noopener" href="https://evlease.net/de/elektroauto-leasing?utm_source=github_pages&utm_medium=embed_calc&utm_campaign=jan2027-dist">83 DE Elektroauto-Leasing-Angebote</a>
+       <a class="cta sec" target="_blank" rel="noopener" href="https://evlease.net/de/wallbox?utm_source=github_pages&utm_medium=embed_calc&utm_campaign=jan2027-dist">DE Wallbox &amp; Anker SOLIX Vergleich</a>`;
+  }
+
+  function updateNL() {
+    const cat = +document.getElementById("nl-cat").value || 0;
+    const tax = (+document.getElementById("nl-tax").value || 0) / 100;
+    const kwh = +document.getElementById("nl-kwh").value || 0;
+    const yr = document.getElementById("nl-year").value;
+    const lowPct = yr === "2027" ? 0.20 : 0.18;
+    const bruto = Math.min(cat, 30000) * lowPct + Math.max(0, cat - 30000) * 0.22;
+    const nettoMo = Math.round((bruto * tax) / 12);
+    const ereYr = Math.round(kwh * 0.09);
+    const icePenaltyYr = Math.round(cat * 0.12);
+    document.getElementById("res-nl").innerHTML =
+      `<div class="metric">Netto bijtelling (${yr}): &euro;${nettoMo}/maand &middot; ERE thuisladen cashback: ~&euro;${ereYr}/jaar</div>
+       <div class="note">Werkgevers besparen vanaf 1 jan 2027 <strong>&euro;${icePenaltyYr.toLocaleString()}/jaar</strong> (12% pseudo-eindheffing op nieuwe brandstofauto&apos;s, 0% op EV&apos;s). ERE is belastingvrij (KG:204:2026:16).</div>
+       <a class="cta" target="_blank" rel="noopener" href="https://evlease.net/nl/elektrische-auto-2027?utm_source=github_pages&utm_medium=embed_calc&utm_campaign=jan2027-dist">137 NL EV Lease-deals (2027)</a>
+       <a class="cta sec" target="_blank" rel="noopener" href="https://evlease.net/nl/ere-vergoeding-thuisladen?utm_source=github_pages&utm_medium=embed_calc&utm_campaign=jan2027-dist">ERE Thuisladen &amp; Laadpaal Check</a>`;
+  }
+
+  function updateUK() {
+    const p11d = +document.getElementById("uk-p11d").value || 0;
+    const gross = +document.getElementById("uk-gross").value || 0;
+    const band = +document.getElementById("uk-band").value || 0.42;
+    const bik = +document.getElementById("uk-yr").value || 0.05;
+    const bikTaxMo = Math.round((p11d * bik * (band > 0.45 ? 0.45 : (band > 0.35 ? 0.40 : 0.20))) / 12);
+    const netTakeHome = Math.round(gross * (1 - band) + bikTaxMo);
+    const vedNote = p11d > 40000 && p11d <= 50000 ? "Qualifies for the lifted &pound;50,000 VED expensive-car threshold (saves &pound;2,200 over 5 yrs)." : (p11d <= 40000 ? "Under &pound;40,000 VED threshold." : "Above &pound;50,000 VED expensive-car threshold.");
+    document.getElementById("res-uk").innerHTML =
+      `<div class="metric">Estimated net take-home cost: &pound;${netTakeHome}/mo (incl. &pound;${bikTaxMo}/mo BiK tax)</div>
+       <div class="note">${vedNote} Employers also save 15% Employer NI. OZEV &pound;500 flat/renter grant ends 31 Mar 2027.</div>
+       <a class="cta" target="_blank" rel="noopener" href="https://evlease.net/uk/salary-sacrifice?utm_source=github_pages&utm_medium=embed_calc&utm_campaign=jan2027-dist">Compare 135 UK Salary Sacrifice EVs</a>
+       <a class="cta sec" target="_blank" rel="noopener" href="https://evlease.net/uk/ev-chargers?utm_source=github_pages&utm_medium=embed_calc&utm_campaign=jan2027-dist">Compare UK Home Chargers</a>`;
+  }
+
+  ["us-lease","us-state","us-charger","us-rebate"].forEach(id => document.getElementById(id).addEventListener("input", updateUS));
+  ["de-blp","de-tax","de-wallbox","de-km"].forEach(id => document.getElementById(id).addEventListener("input", updateDE));
+  ["nl-cat","nl-tax","nl-kwh","nl-year"].forEach(id => document.getElementById(id).addEventListener("input", updateNL));
+  ["uk-p11d","uk-gross","uk-band","uk-yr"].forEach(id => document.getElementById(id).addEventListener("input", updateUK));
+  updateUS(); updateDE(); updateNL(); updateUK();
+</script>
+</body>
+</html>
