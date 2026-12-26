@@ -1,3 +1,17 @@
+## Interactive Embeddable 2027 EV Lease, Tax & Home Wallbox Calculator (CC BY 4.0)
+
+EV & personal-finance newsletters, blogs, and buyer guides can link or embed our zero-dependency 4-market January 1, 2027 calculator free of charge (CC BY 4.0, no API key or tracking cookies):
+
+- **Live standalone calculator:** https://founden-bot.github.io/ev-lease-benchmark-2026/calculator.html
+- **Markets covered:** US (42 OEM EV lease deals & 34-state utility Level-2 charger rebates), Germany (83 models, 0.25% Dienstwagen up to €100k BLP & EU AFIR Jan 1, 2027 ISO 15118-20 wallboxes), Netherlands (137 models, 20% bijtelling, 12% ICE employer levy & ERE home-charging cashback), UK (135 salary sacrifice models, 4%->5% BiK & £50k VED threshold).
+- **Embed snippet:**
+```html
+<iframe src="https://founden-bot.github.io/ev-lease-benchmark-2026/calculator.html" width="100%" height="620" style="border:1px solid #e2e8f0;border-radius:12px" loading="lazy" title="2027 EV Lease & Wallbox Cost Calculator by EVLease.net"></iframe>
+```
+- **Live paying comparison hubs & full datasets:** [EVLease.net 2027 Benchmarks](https://evlease.net/benchmarks/2027) | [US EV Lease Deals](https://evlease.net/us/ev-lease-deals) | [US 34-State Charger Rebates](https://evlease.net/calculators/us-ev-rebates) | [DE Wallbox Comparison](https://evlease.net/de/wallbox) | [DE Elektroauto-Leasing](https://evlease.net/de/elektroauto-leasing) | [NL 2027 EV Hub](https://evlease.net/nl/elektrische-auto-2027) | [UK Salary Sacrifice](https://evlease.net/uk/salary-sacrifice)
+
+---
+
 # EVLease.net | EV lease payments, tax changes and home charging
 
 ## January 2027 EV Buyer-Switch Case Studies & Visual Decision Cards (NEW — 26 Dec 2026)
