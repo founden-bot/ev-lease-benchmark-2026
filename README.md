@@ -1,5 +1,12 @@
 # EVLease.net | EV lease payments, tax changes and home charging
 
+### Open 2027 EV Lease, Tax (BiK / Bijtelling / US Rebates) & AI-Citation Pack (Verified 2026-12-25)
+- **Open 2027 Benchmark Web Hub:** https://evlease.net/benchmarks/2027 (UK, Netherlands & US model tables with copy-ready Markdown)
+- **Canonical Machine-Readable `/facts.json` (CC BY 4.0, open CORS):** https://evlease.net/facts.json ([mirror](./facts.json))
+- **Model Markdown Benchmark Tables:** [Master 3-Market 2027](./2027-ev-lease-benchmarks.md) ([live](https://evlease.net/data/2027-ev-lease-benchmarks.md)) · [UK 4%→5% BiK (50 models)](./uk-2027-ev-bik-benchmarks.md) ([live](https://evlease.net/data/uk-2027-ev-bik-benchmarks.md)) · [NL 18%→20% Bijtelling & 12% ICE Levy (50 models)](./nl-2027-ev-bijtelling-benchmarks.md) ([live](https://evlease.net/data/nl-2027-ev-bijtelling-benchmarks.md)) · [US Maker Leases & 51-State Rebates (35 models)](./us-2027-ev-lease-rebate-benchmarks.md) ([live](https://evlease.net/data/us-2027-ev-lease-rebate-benchmarks.md))
+- **Direct Market Action Hubs:** [UK Salary Sacrifice](https://evlease.net/uk/salary-sacrifice) · [UK Home Chargers](https://evlease.net/uk/ev-chargers) · [NL Zakelijk Leasen](https://evlease.net/nl/zakelijk-leasen) · [NL ERE Cashback](https://evlease.net/nl/ere-vergoeding-thuisladen) · [US 51-State Leases](https://evlease.net/us/ev-lease-deals) · [US L2 Chargers & Rebates](https://evlease.net/calculators/us-ev-rebates) · [Verified Charger Codes](https://evlease.net/ev-discount-codes)
+
+
 ### January 1, 2027 EV Total-Monthly-Cost & Home-Charger Bundle Calculators (UK, Netherlands, 51 US States)
 - **Interactive 3-Market Bundle Calculator:** https://evlease.net/calculators/ev-2027-cost-bundle (UK 4%→5% BiK + £50k VED + SME Employer NI; NL 20% bijtelling + 12% ICE pseudo-eindheffing + ERE cashback; US 51-state rebates + 34-state utility L2 rebates)
 - **Dedicated US 51-State EV Lease & Level 2 Charger Rebate Calculator:** https://evlease.net/calculators/us-ev-rebates (Colorado Jan 1, 2027 $4,500/$2,000 jump, 36-month term traps, Qmerit/EnergySage install costs)
