@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Simulateur Avantage en Nature 70 % (France) & Déductibilité 95 % (Belgique) 2027 | EVLease.net</title>
+<style>
+:root{--bg:#F8FAFC;--card:#FFFFFF;--ink:#0F172A;--muted:#475569;--line:#E2E8F0;--blue:#2563EB;--blue2:#1D4ED8;--cyan:#0EA5E9}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Plus Jakarta Sans","Inter",Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+.wrap{max-width:760px;margin:0 auto;padding:20px 16px 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-bottom:16px;box-shadow:0 1px 2px rgba(15,23,42,.04)}
+.badge{display:inline-block;font-size:12px;font-weight:600;color:var(--blue);background:#EFF6FF;border:1px solid #BFDBFE;border-radius:999px;padding:4px 10px;margin-bottom:10px}
+h1{margin:0 0 8px;font-size:24px;line-height:1.25;letter-spacing:-.02em}
+p.sub{margin:0;color:var(--muted);font-size:14px}
+label{display:block;font-size:13px;font-weight:600;margin-bottom:6px;color:var(--ink)}
+input,select{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:12px;font-size:15px;font-family:inherit;background:#fff;color:var(--ink)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+.kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:16px}
+.kpi{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.kpi .k{font-size:12px;color:var(--muted)}
+.kpi .v{font-size:20px;font-weight:700;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;margin-top:2px}
+.cta-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+a.btn{display:inline-flex;align-items:center;padding:10px 16px;border-radius:999px;font-size:13px;font-weight:600;text-decoration:none;border:1px solid var(--line);color:var(--ink);background:#fff}
+a.btn.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+a.btn.primary:hover{background:var(--blue2)}
+.embed{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;background:#F1F5F9;padding:10px;border-radius:10px;overflow-x:auto;border:1px solid var(--line)}
+.foot{font-size:12px;color:var(--muted);margin-top:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <span class="badge">France & Belgique (FR) · 2027</span>
+    <h1>Simulateur Avantage en Nature 70 % (France) & Déductibilité 95 % (Belgique) 2027</h1>
+    <p class="sub">2027 est la dernière année prévue de l'abattement AEN de 70 % (plafonné ~4 641,60 €/an) en France pour les VE éco-scorés. Estimez l'économie face à un véhicule thermique.</p>
+  </div>
+  <div class="card">
+        <div class="grid">
+          <div><label for="loyer">Loyer LLD annuel TTC (€)</label><input id="loyer" type="number" value="7200" min="2400" max="24000" step="300"></div>
+          <div><label for="tmi">Tranche marginale d'impôt (%)</label><select id="tmi"><option value="30" selected>30 %</option><option value="41">41 %</option><option value="45">45 %</option></select></div>
+        </div>
+        <div class="kpi-grid">
+          <div class="kpi"><div class="k">AEN annuel thermique (30 % loyer)</div><div class="v" id="iceA">–</div></div>
+          <div class="kpi"><div class="k">AEN annuel VE (après -70 %)</div><div class="v" id="evA">–</div></div>
+          <div class="kpi"><div class="k">Impôt économisé / an</div><div class="v" id="saveY">–</div></div>
+          <div class="kpi"><div class="k">Économie sur 36 mois</div><div class="v" id="save3">–</div></div>
+        </div></div>
+  <div class="card">
+    <div class="cta-row"><a class="btn primary" href="https://evlease.net/fr/leasing-voiture-electrique?utm_source=github_pages&utm_medium=embed_calc&utm_campaign=fr_2027_localized" target="_blank" rel="noopener">Guide LOA / LLD & AEN 70 % France →</a><a class="btn" href="https://evlease.net/fr/borne-de-recharge?utm_source=github_pages&utm_medium=embed_calc&utm_campaign=fr_2027_localized" target="_blank" rel="noopener">Comparer les bornes IRVE (France)</a><a class="btn" href="https://evlease.net/be/fr/leasing-voiture-electrique?utm_source=github_pages&utm_medium=embed_calc&utm_campaign=be_fr_2027_localized" target="_blank" rel="noopener">Belgique FR : 100 % → 95 % en 2027</a></div>
+    <p class="foot">CC BY 4.0 · Source & live verified offers: <a href="https://evlease.net" target="_blank" rel="noopener">EVLease.net</a></p>
+    <div class="embed">&lt;iframe src="https://founden-bot.github.io/ev-lease-benchmark-2026/calculateur-fr.html" width="100%" height="560" style="border:0;border-radius:16px;" loading="lazy"&gt;&lt;/iframe&gt;</div>
+  </div>
+</div>
+<script>function calc(){const l=+loyer.value||0,t=(+tmi.value||0)/100;const base=l*0.30;const abat=Math.min(4641.6,base*0.70);const ev=Math.max(0,base-abat);const sy=(base-ev)*t;iceA.textContent=Math.round(base).toLocaleString("fr-FR")+" €";evA.textContent=Math.round(ev).toLocaleString("fr-FR")+" €";saveY.textContent=Math.round(sy).toLocaleString("fr-FR")+" €";save3.textContent=Math.round(sy*3).toLocaleString("fr-FR")+" €";}["loyer","tmi"].forEach(id=>document.getElementById(id).addEventListener("input",calc));calc();</script>
+</body>
+</html>
