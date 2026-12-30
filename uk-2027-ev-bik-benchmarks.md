@@ -1,7 +1,7 @@
 # UK 2027 EV Salary Sacrifice, BiK (4% to 5%) & Home-Charger Model Benchmark
 
 - **Source:** [EVLease.net 2027 Open Benchmark Hub](https://evlease.net/benchmarks/2027) (CC BY 4.0)
-- **Data read date:** 2026-12-25 · **P11D source:** ev-database.org · **Tax rules:** gov.uk (4% BiK in 2026/27, 5% BiK from 6 April 2027, £50,000 zero-emission VED ECS cap)
+- **Data read date:** 2026-12-30 · **P11D source:** ev-database.org · **Tax rules:** gov.uk (4% BiK in 2026/27, 5% BiK from 6 April 2027, £50,000 zero-emission VED ECS cap)
 - **Live UK hubs:** [UK EV Salary Sacrifice (135 models)](https://evlease.net/uk/salary-sacrifice) · [UK Home Chargers](https://evlease.net/uk/ev-chargers) · [UK EV Electricity Tariffs](https://evlease.net/uk/ev-tariffs) · [2027 Total Cost Calculator](https://evlease.net/calculators/ev-2027-cost-bundle?market=UK) · [UK Charger Codes](https://evlease.net/ev-discount-codes?market=UK)
 - **Machine-readable feeds:** [facts.json](https://evlease.net/facts.json) · [UK Salary Sacrifice CSV](https://evlease.net/data/uk-ev-salary-sacrifice.csv) · [MCP Server](https://evlease.net/api/mcp)
 
@@ -22,7 +22,7 @@
 | Ford Puma Gen-E | £29,940 | £311 | £220 | £230 | +£10 | Yes | £40 | [Compare Ford Puma Gen-E](https://evlease.net/uk/salary-sacrifice/ford-puma-gen-e) |
 | MG MG4 Electric | £23,440 | £313 | £213 | £221 | +£8 | Yes | £40 | [Compare MG MG4 Electric](https://evlease.net/uk/salary-sacrifice/mg-mg4-electric) |
 | Nissan Micra Electric | £22,940 | £315 | £213 | £221 | +£7 | Yes | £40 | [Compare Nissan Micra Electric](https://evlease.net/uk/salary-sacrifice/nissan-micra-electric) |
-| Leapmotor B05 | — | £319 | £185 | £185 | — | — | £40 | [Compare Leapmotor B05](https://evlease.net/uk/salary-sacrifice/leapmotor-b05) |
+| Leapmotor B05 | n/a | £319 | £185 | £185 | n/a | n/a | £40 | [Compare Leapmotor B05](https://evlease.net/uk/salary-sacrifice/leapmotor-b05) |
 | BYD Dolphin Surf | £18,620 | £319 | £210 | £216 | +£6 | Yes | £40 | [Compare BYD Dolphin Surf](https://evlease.net/uk/salary-sacrifice/byd-dolphin-surf) |
 | Peugeot E-2008 | £29,710 | £325 | £228 | £238 | +£10 | Yes | £40 | [Compare Peugeot E-2008](https://evlease.net/uk/salary-sacrifice/peugeot-e-2008) |
 | MINI Cooper Electric | £29,945 | £327 | £230 | £240 | +£10 | Yes | £40 | [Compare MINI Cooper Electric](https://evlease.net/uk/salary-sacrifice/mini-cooper-electric) |
@@ -76,4 +76,4 @@
 | Renault Scenic E-Tech | 3 yr / 5,000 mi/yr | 40% (£90,000) | £457.54 | octopusev.com/approved-used-evs | [View on EVLease.net](https://evlease.net/uk/salary-sacrifice/renault-scenic-etech) |
 
 ---
-License: CC BY 4.0 — attribute [EVLease.net](https://evlease.net).
+License: CC BY 4.0 (attribute [EVLease.net](https://evlease.net)).

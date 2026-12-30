@@ -49,42 +49,42 @@
 
 | State | State Lease Rebate (<$40k / <=$50k) | Min Lease Term | Top Utility L2 Rebate | Avg L2 Install ($) | Avg Power (¢/kWh) | Off-Peak (¢/kWh) | Live Calculator |
 |---|---|---:|---:|---:|---:|---:|---|
-| Colorado (CO) | $4,500 / $2,000 | 24 mo | $1,000 (Gunnison County Electric (GCEA)) | $2,398 | 16.8¢ | — | [Calculate CO](https://evlease.net/calculators/us-ev-rebates?state=CO) |
-| California (CA) | $3,500 / $3,500 | — | $1,500 (Riverside Public Utilities) | $2,576 | 32.4¢ | 22.6¢ | [Calculate CA](https://evlease.net/calculators/us-ev-rebates?state=CA) |
+| Colorado (CO) | $4,500 / $2,000 | 24 mo | $1,000 (Gunnison County Electric (GCEA)) | $2,398 | 16.8¢ | n/a | [Calculate CO](https://evlease.net/calculators/us-ev-rebates?state=CO) |
+| California (CA) | $3,500 / $3,500 | n/a | $1,500 (Riverside Public Utilities) | $2,576 | 32.4¢ | 22.6¢ | [Calculate CA](https://evlease.net/calculators/us-ev-rebates?state=CA) |
 | Massachusetts (MA) | $3,500 / $3,500 | 36 mo | $750 (Reading Municipal Light (RMLD)) | $2,896 | 30.4¢ | 27.4¢ | [Calculate MA](https://evlease.net/calculators/us-ev-rebates?state=MA) |
-| Rhode Island (RI) | $3,000 / $3,000 | 24 mo | — | $3,025 | 29.9¢ | — | [Calculate RI](https://evlease.net/calculators/us-ev-rebates?state=RI) |
-| Delaware (DE) | $2,500 / $1,500 | 36 mo | — | $2,092 | 18.3¢ | — | [Calculate DE](https://evlease.net/calculators/us-ev-rebates?state=DE) |
-| New York (NY) | $2,000 / $2,000 | 36 mo | $100 (PSEG Long Island) | $2,624 | 28.8¢ | — | [Calculate NY](https://evlease.net/calculators/us-ev-rebates?state=NY) |
-| Connecticut (CT) | $1,500 / $1,500 | 24 mo | $1,500 (Eversource) | $2,494 | 27.2¢ | — | [Calculate CT](https://evlease.net/calculators/us-ev-rebates?state=CT) |
+| Rhode Island (RI) | $3,000 / $3,000 | 24 mo | n/a | $3,025 | 29.9¢ | n/a | [Calculate RI](https://evlease.net/calculators/us-ev-rebates?state=RI) |
+| Delaware (DE) | $2,500 / $1,500 | 36 mo | n/a | $2,092 | 18.3¢ | n/a | [Calculate DE](https://evlease.net/calculators/us-ev-rebates?state=DE) |
+| New York (NY) | $2,000 / $2,000 | 36 mo | $100 (PSEG Long Island) | $2,624 | 28.8¢ | n/a | [Calculate NY](https://evlease.net/calculators/us-ev-rebates?state=NY) |
+| Connecticut (CT) | $1,500 / $1,500 | 24 mo | $1,500 (Eversource) | $2,494 | 27.2¢ | n/a | [Calculate CT](https://evlease.net/calculators/us-ev-rebates?state=CT) |
 | New Jersey (NJ) | $1,500 / $1,500 | 36 mo | $1,500 (PSE&G) | $2,850 | 23.7¢ | 21.7¢ | [Calculate NJ](https://evlease.net/calculators/us-ev-rebates?state=NJ) |
-| Michigan (MI) | None | — | $1,000 (Lansing Board of Water & Light) | $2,565 | 21.6¢ | 8.4¢ | [Calculate MI](https://evlease.net/calculators/us-ev-rebates?state=MI) |
-| Ohio (OH) | None | — | $1,000 (Butler Rural Electric Cooperative) | $2,873 | 18.7¢ | — | [Calculate OH](https://evlease.net/calculators/us-ev-rebates?state=OH) |
-| Vermont (VT) | None | — | $900 (Burlington Electric Department) | $2,600 | 24.2¢ | 18.3¢ | [Calculate VT](https://evlease.net/calculators/us-ev-rebates?state=VT) |
-| Illinois (IL) | None | — | $750 (ComEd) | $2,882 | 19.2¢ | — | [Calculate IL](https://evlease.net/calculators/us-ev-rebates?state=IL) |
-| Maryland (MD) | None | — | $700 (Maryland Energy Administration) | $2,570 | 21.3¢ | 16¢ | [Calculate MD](https://evlease.net/calculators/us-ev-rebates?state=MD) |
-| Wisconsin (WI) | None | — | $700 (St. Croix Electric Cooperative) | $2,595 | 18.9¢ | — | [Calculate WI](https://evlease.net/calculators/us-ev-rebates?state=WI) |
-| Texas (TX) | None | — | $600 (Guadalupe Valley Electric Cooperative (GVEC)) | $2,186 | 16¢ | 13.5¢ | [Calculate TX](https://evlease.net/calculators/us-ev-rebates?state=TX) |
-| Washington (WA) | None | — | $600 (Tacoma Power) | $2,062 | 14.4¢ | — | [Calculate WA](https://evlease.net/calculators/us-ev-rebates?state=WA) |
-| Alabama (AL) | None | — | $500 (Alabama Power) | $3,139 | 16.5¢ | 14.8¢ | [Calculate AL](https://evlease.net/calculators/us-ev-rebates?state=AL) |
-| Kansas (KS) | None | — | $500 (Evergy) | $3,081 | 15.2¢ | — | [Calculate KS](https://evlease.net/calculators/us-ev-rebates?state=KS) |
-| Minnesota (MN) | None | — | $500 (Dakota Electric) | $2,592 | 16.3¢ | 3.8¢ | [Calculate MN](https://evlease.net/calculators/us-ev-rebates?state=MN) |
-| Missouri (MO) | None | — | $500 (Evergy) | $2,475 | 14¢ | 6.3¢ | [Calculate MO](https://evlease.net/calculators/us-ev-rebates?state=MO) |
-| Nebraska (NE) | None | — | $500 (Nebraska Public Power District) | $2,270 | 12.9¢ | — | [Calculate NE](https://evlease.net/calculators/us-ev-rebates?state=NE) |
-| North Dakota (ND) | None | — | $500 (Cass County Electric Cooperative) | $2,055 | 12.7¢ | — | [Calculate ND](https://evlease.net/calculators/us-ev-rebates?state=ND) |
-| Oregon (OR) | None | — | $500 (Eugene Water & Electric Board (EWEB)) | $1,834 | 15.6¢ | 10.3¢ | [Calculate OR](https://evlease.net/calculators/us-ev-rebates?state=OR) |
-| Indiana (IN) | None | — | $400 (Johnson County REMC) | $2,131 | 17.1¢ | — | [Calculate IN](https://evlease.net/calculators/us-ev-rebates?state=IN) |
-| Arizona (AZ) | None | — | $300 (Tucson Electric Power (TEP)) | $2,063 | 15.4¢ | — | [Calculate AZ](https://evlease.net/calculators/us-ev-rebates?state=AZ) |
-| New Hampshire (NH) | None | — | $300 (New Hampshire Electric Co-op) | $2,754 | 27.3¢ | — | [Calculate NH](https://evlease.net/calculators/us-ev-rebates?state=NH) |
-| West Virginia (WV) | None | — | $300 (Appalachian Power) | $3,150 | 15.8¢ | — | [Calculate WV](https://evlease.net/calculators/us-ev-rebates?state=WV) |
-| Georgia (GA) | None | — | $250 (Carroll EMC) | $2,185 | 15.2¢ | — | [Calculate GA](https://evlease.net/calculators/us-ev-rebates?state=GA) |
-| Louisiana (LA) | None | — | $250 (SWEPCO) | $2,669 | 13.3¢ | — | [Calculate LA](https://evlease.net/calculators/us-ev-rebates?state=LA) |
-| Mississippi (MS) | None | — | $250 (Mississippi Power) | $3,680 | 15.1¢ | — | [Calculate MS](https://evlease.net/calculators/us-ev-rebates?state=MS) |
-| South Carolina (SC) | None | — | $250 (York Electric Cooperative) | $2,087 | 16¢ | — | [Calculate SC](https://evlease.net/calculators/us-ev-rebates?state=SC) |
-| Alaska (AK) | None | — | $200 (Chugach Electric) | $3,049 | 27.4¢ | — | [Calculate AK](https://evlease.net/calculators/us-ev-rebates?state=AK) |
-| Florida (FL) | None | — | $200 (Kissimmee Utility Authority (KUA)) | $2,087 | 15.3¢ | — | [Calculate FL](https://evlease.net/calculators/us-ev-rebates?state=FL) |
-| North Carolina (NC) | None | — | $100 (Cape Hatteras Electric Cooperative) | $2,027 | 15.1¢ | — | [Calculate NC](https://evlease.net/calculators/us-ev-rebates?state=NC) |
-| Virginia (VA) | None | — | $100 (Appalachian Power) | $2,232 | 16.9¢ | 14.9¢ | [Calculate VA](https://evlease.net/calculators/us-ev-rebates?state=VA) |
-| Tennessee (TN) | None | — | $50 (EPB (Chattanooga)) | $2,530 | 13.7¢ | — | [Calculate TN](https://evlease.net/calculators/us-ev-rebates?state=TN) |
+| Michigan (MI) | None | n/a | $1,000 (Lansing Board of Water & Light) | $2,565 | 21.6¢ | 8.4¢ | [Calculate MI](https://evlease.net/calculators/us-ev-rebates?state=MI) |
+| Ohio (OH) | None | n/a | $1,000 (Butler Rural Electric Cooperative) | $2,873 | 18.7¢ | n/a | [Calculate OH](https://evlease.net/calculators/us-ev-rebates?state=OH) |
+| Vermont (VT) | None | n/a | $900 (Burlington Electric Department) | $2,600 | 24.2¢ | 18.3¢ | [Calculate VT](https://evlease.net/calculators/us-ev-rebates?state=VT) |
+| Illinois (IL) | None | n/a | $750 (ComEd) | $2,882 | 19.2¢ | n/a | [Calculate IL](https://evlease.net/calculators/us-ev-rebates?state=IL) |
+| Maryland (MD) | None | n/a | $700 (Maryland Energy Administration) | $2,570 | 21.3¢ | 16¢ | [Calculate MD](https://evlease.net/calculators/us-ev-rebates?state=MD) |
+| Wisconsin (WI) | None | n/a | $700 (St. Croix Electric Cooperative) | $2,595 | 18.9¢ | n/a | [Calculate WI](https://evlease.net/calculators/us-ev-rebates?state=WI) |
+| Texas (TX) | None | n/a | $600 (Guadalupe Valley Electric Cooperative (GVEC)) | $2,186 | 16¢ | 13.5¢ | [Calculate TX](https://evlease.net/calculators/us-ev-rebates?state=TX) |
+| Washington (WA) | None | n/a | $600 (Tacoma Power) | $2,062 | 14.4¢ | n/a | [Calculate WA](https://evlease.net/calculators/us-ev-rebates?state=WA) |
+| Alabama (AL) | None | n/a | $500 (Alabama Power) | $3,139 | 16.5¢ | 14.8¢ | [Calculate AL](https://evlease.net/calculators/us-ev-rebates?state=AL) |
+| Kansas (KS) | None | n/a | $500 (Evergy) | $3,081 | 15.2¢ | n/a | [Calculate KS](https://evlease.net/calculators/us-ev-rebates?state=KS) |
+| Minnesota (MN) | None | n/a | $500 (Dakota Electric) | $2,592 | 16.3¢ | 3.8¢ | [Calculate MN](https://evlease.net/calculators/us-ev-rebates?state=MN) |
+| Missouri (MO) | None | n/a | $500 (Evergy) | $2,475 | 14¢ | 6.3¢ | [Calculate MO](https://evlease.net/calculators/us-ev-rebates?state=MO) |
+| Nebraska (NE) | None | n/a | $500 (Nebraska Public Power District) | $2,270 | 12.9¢ | n/a | [Calculate NE](https://evlease.net/calculators/us-ev-rebates?state=NE) |
+| North Dakota (ND) | None | n/a | $500 (Cass County Electric Cooperative) | $2,055 | 12.7¢ | n/a | [Calculate ND](https://evlease.net/calculators/us-ev-rebates?state=ND) |
+| Oregon (OR) | None | n/a | $500 (Eugene Water & Electric Board (EWEB)) | $1,834 | 15.6¢ | 10.3¢ | [Calculate OR](https://evlease.net/calculators/us-ev-rebates?state=OR) |
+| Indiana (IN) | None | n/a | $400 (Johnson County REMC) | $2,131 | 17.1¢ | n/a | [Calculate IN](https://evlease.net/calculators/us-ev-rebates?state=IN) |
+| Arizona (AZ) | None | n/a | $300 (Tucson Electric Power (TEP)) | $2,063 | 15.4¢ | n/a | [Calculate AZ](https://evlease.net/calculators/us-ev-rebates?state=AZ) |
+| New Hampshire (NH) | None | n/a | $300 (New Hampshire Electric Co-op) | $2,754 | 27.3¢ | n/a | [Calculate NH](https://evlease.net/calculators/us-ev-rebates?state=NH) |
+| West Virginia (WV) | None | n/a | $300 (Appalachian Power) | $3,150 | 15.8¢ | n/a | [Calculate WV](https://evlease.net/calculators/us-ev-rebates?state=WV) |
+| Georgia (GA) | None | n/a | $250 (Carroll EMC) | $2,185 | 15.2¢ | n/a | [Calculate GA](https://evlease.net/calculators/us-ev-rebates?state=GA) |
+| Louisiana (LA) | None | n/a | $250 (SWEPCO) | $2,669 | 13.3¢ | n/a | [Calculate LA](https://evlease.net/calculators/us-ev-rebates?state=LA) |
+| Mississippi (MS) | None | n/a | $250 (Mississippi Power) | $3,680 | 15.1¢ | n/a | [Calculate MS](https://evlease.net/calculators/us-ev-rebates?state=MS) |
+| South Carolina (SC) | None | n/a | $250 (York Electric Cooperative) | $2,087 | 16¢ | n/a | [Calculate SC](https://evlease.net/calculators/us-ev-rebates?state=SC) |
+| Alaska (AK) | None | n/a | $200 (Chugach Electric) | $3,049 | 27.4¢ | n/a | [Calculate AK](https://evlease.net/calculators/us-ev-rebates?state=AK) |
+| Florida (FL) | None | n/a | $200 (Kissimmee Utility Authority (KUA)) | $2,087 | 15.3¢ | n/a | [Calculate FL](https://evlease.net/calculators/us-ev-rebates?state=FL) |
+| North Carolina (NC) | None | n/a | $100 (Cape Hatteras Electric Cooperative) | $2,027 | 15.1¢ | n/a | [Calculate NC](https://evlease.net/calculators/us-ev-rebates?state=NC) |
+| Virginia (VA) | None | n/a | $100 (Appalachian Power) | $2,232 | 16.9¢ | 14.9¢ | [Calculate VA](https://evlease.net/calculators/us-ev-rebates?state=VA) |
+| Tennessee (TN) | None | n/a | $50 (EPB (Chattanooga)) | $2,530 | 13.7¢ | n/a | [Calculate TN](https://evlease.net/calculators/us-ev-rebates?state=TN) |
 
 ---
-License: CC BY 4.0 — attribute [EVLease.net](https://evlease.net).
+License: CC BY 4.0 (attribute [EVLease.net](https://evlease.net)).
