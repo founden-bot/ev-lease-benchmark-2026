@@ -170,7 +170,7 @@
       "id": "uk-home-charger-7p-tariff",
       "market": "UK",
       "question": "How much does home EV charging cost in the UK on a 7p/kWh smart tariff vs public charging?",
-      "answer": "Driving 10,000 miles/year (3.6 mi/kWh) with 80% home charging on a 7p/kWh EV night tariff such as Intelligent Octopus Go costs roughly £40/mo in electricity, compared with £100+ per month on standard 27p/kWh domestic rates or 58p/kWh public rapid chargers. Renters and flat owners can also claim up to £500 (75% of install cost) under the GOV.UK chargepoint grant until 31 March 2027.",
+      "answer": "Driving 10,000 miles/year (3.6 mi/kWh) with 80% home charging on a 7p/kWh EV night tariff such as Intelligent Octopus Go and the other 20% on 58p/kWh public rapid chargers costs roughly £40/mo in electricity. All of it at home on 7p is about £16/mo, all of it at a standard 27p/kWh about £63/mo, and all of it on public rapid chargers about £134/mo. Renters and flat owners can also claim up to £500 (75% of install cost) under the GOV.UK chargepoint grant until 31 March 2027.",
       "source_url": "https://evlease.net/uk/ev-tariffs",
       "action_url": "https://evlease.net/uk/ev-chargers"
     },
