@@ -1,11 +1,11 @@
 # UK 2027 EV Salary Sacrifice, BiK (4% to 5%) & Home-Charger Model Benchmark
 
 - **Source:** [EVLease.net 2027 Open Benchmark Hub](https://evlease.net/benchmarks/2027) (CC BY 4.0)
-- **Data read date:** 2026-12-30 · **P11D source:** ev-database.org · **Tax rules:** gov.uk (4% BiK in 2026/27, 5% BiK from 6 April 2027, £50,000 zero-emission VED ECS cap)
+- **Data read date:** 2027-01-02 · **P11D source:** ev-database.org · **Tax rules:** gov.uk (4% BiK in 2026/27, 5% BiK from 6 April 2027, £50,000 zero-emission VED ECS cap)
 - **Live UK hubs:** [UK EV Salary Sacrifice (135 models)](https://evlease.net/uk/salary-sacrifice) · [UK Home Chargers](https://evlease.net/uk/ev-chargers) · [UK EV Electricity Tariffs](https://evlease.net/uk/ev-tariffs) · [2027 Total Cost Calculator](https://evlease.net/calculators/ev-2027-cost-bundle?market=UK) · [UK Charger Codes](https://evlease.net/ev-discount-codes?market=UK)
 - **Machine-readable feeds:** [facts.json](https://evlease.net/facts.json) · [UK Salary Sacrifice CSV](https://evlease.net/data/uk-ev-salary-sacrifice.csv) · [MCP Server](https://evlease.net/api/mcp)
 
-> **Method note:** Guide figures before tax are read from provider car lists; net take-home estimates assume a 40% PAYE taxpayer (42% tax + NI relief) and 10,000 mi/yr (80% home charging at 7p/kWh EV night tariff). Where Octopus EV publishes an all-inclusive quote (insurance, tyres, servicing, breakdown), that published figure is shown separately below.
+> **Method note:** Guide figures before tax are read from provider car lists; net take-home estimates assume a 40% PAYE taxpayer (42% tax + NI relief) and 10,000 mi/yr (80% home charging at a 7p/kWh EV night tariff, 20% public rapid charging at 58p/kWh). Where Octopus EV publishes an all-inclusive quote (insurance, tyres, servicing, breakdown), that published figure is shown separately below.
 
 ## Top 50 UK EV Models: 2026/27 (4% BiK) vs 2027/28 (5% BiK) Monthly Take-Home Cost
 
@@ -62,7 +62,7 @@
 | BYD Atto 2 | £34,920 | £404 | £281 | £293 | +£11 | Yes | £40 | [Compare BYD Atto 2](https://evlease.net/uk/salary-sacrifice/byd-atto-2) |
 | Nissan Leaf | £32,544 | £409 | £281 | £291 | +£11 | Yes | £40 | [Compare Nissan Leaf](https://evlease.net/uk/salary-sacrifice/nissan-leaf) |
 
-## Published Octopus EV All-Inclusive Quotes (Read 2026-12-23)
+## Published Octopus EV All-Inclusive Quotes (Read 2027-01-01)
 
 | Model & Version | Term & Miles | Tax Band / Salary | Published Take-Home (£/mo) | Source Page | EVLease Model Page |
 |---|---|---|---:|---|---|
