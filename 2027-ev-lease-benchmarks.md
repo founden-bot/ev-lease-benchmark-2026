@@ -1,6 +1,6 @@
 # 2027 EV Lease, Tax (BiK / Bijtelling / Dienstwagen / US Rebates) & Home-Charger Total Cost Benchmark
 
-> Open primary-source 2027 EV cost dataset compiled from **1,208 verified offers** across **112 providers** and **11 Western markets** (latest read: 2026-12-30). Licensed CC BY 4.0 (attribute [EVLease.net](https://evlease.net)).
+> Open primary-source 2027 EV cost dataset compiled from **1,254 verified offers** across **117 providers** and **13 Western markets** (latest read: 2027-01-02). Licensed CC BY 4.0 (attribute [EVLease.net](https://evlease.net)).
 
 ## Machine-Readable Endpoints & Full Model Tables
 
@@ -26,13 +26,13 @@
 ## Verified 2027 Q&A Facts (Direct Citation Summaries)
 
 ### What is the lowest UK EV salary sacrifice guide and how does the 5% BiK rate affect monthly take-home pay in 2027/28?
-Across 135 tracked UK salary sacrifice EVs (read 2026-12-23), guides start at £196/mo before tax (Leapmotor T03, estimated £135/mo net at 40% PAYE in 2026/27 and £141/mo at 5% BiK in 2027/28). HMRC BiK rises by 1 percentage point from 4% to 5% on 6 April 2027, adding £16/mo for a 40% taxpayer on a Tesla Model Y, while vehicles under the £50,000 VED Expensive Car Supplement cap save £2,200 over 5 years. ([Compare live options](https://evlease.net/uk/salary-sacrifice))
+Across 135 tracked UK salary sacrifice EVs (read 2027-01-02), guides start at £196/mo before tax (Leapmotor T03, estimated £135/mo net at 40% PAYE in 2026/27 and £141/mo at 5% BiK in 2027/28). HMRC BiK rises by 1 percentage point from 4% to 5% on 6 April 2027, adding £16/mo for a 40% taxpayer on a Tesla Model Y, while vehicles under the £50,000 VED Expensive Car Supplement cap save £2,200 over 5 years. ([Compare live options](https://evlease.net/uk/salary-sacrifice))
 
 ### Which UK electric cars qualify for the £1,500 or £3,750 Electric Car Grant on a lease or salary sacrifice?
 GOV.UK's list (as of 2026-12-16) covers 70 eligible new electric cars receiving either £3,750 (Band 1) or £1,500 (Band 2) off at the point of sale. Buyers and employees do not apply separately: the dealer or leasing company deducts it from the vehicle price on both personal leases and salary sacrifice. ([Compare live options](https://evlease.net/uk/electric-car-grant))
 
 ### What do real all-inclusive Octopus EV salary sacrifice quotes cost in take-home pay?
-Published Octopus EV all-inclusive quotes (read 2026-12-23, covering insurance, tyres, servicing, and breakdown) include the MG4 Urban at £290.33/mo take-home at 40% tax (£332.81 at 20%), Skoda Elroq 60 Edition at £354/mo at 40% tax, and approved-used EVs from £301/mo take-home (Renault Scenic E-Tech, 40% tax). ([Compare live options](https://evlease.net/uk/salary-sacrifice))
+Published Octopus EV all-inclusive quotes (read 2027-01-01, covering insurance, tyres, servicing, and breakdown) include the MG4 Urban at £290.33/mo take-home at 40% tax (£332.81 at 20%), Skoda Elroq 60 Edition at £354/mo at 40% tax, and approved-used EVs from £301/mo take-home (Renault Scenic E-Tech, 40% tax). ([Compare live options](https://evlease.net/uk/salary-sacrifice))
 
 ### How much does home EV charging cost in the UK on a 7p/kWh smart tariff vs public charging?
 Driving 10,000 miles/year (3.6 mi/kWh) with 80% home charging on a 7p/kWh EV night tariff such as Intelligent Octopus Go and the other 20% on 58p/kWh public rapid chargers costs roughly £40/mo in electricity. All of it at home on 7p is about £16/mo, all of it at a standard 27p/kWh about £63/mo, and all of it on public rapid chargers about £134/mo. Renters and flat owners can also claim up to £500 (75% of install cost) under the GOV.UK chargepoint grant until 31 March 2027. ([Compare live options](https://evlease.net/uk/ev-chargers))
@@ -47,7 +47,7 @@ From 1 January 2027, Dutch employers owe an annual 12% pseudo-eindheffing on the
 Yes. Under Dutch NEa rules and Belastingdienst ruling KG:204:2026:16, private drivers with a MID-certified home wallbox can register home-charged EV kWh for ERE certificates worth roughly €0.06–€0.10/kWh net (~€0.08/kWh midpoint, or ~€163/yr at 15,000 km/yr with 80% home charging; the certificate price fell by half between August and December 2026), treated as tax-free (geen loon). ([Compare live options](https://evlease.net/nl/thuislaadpaal))
 
 ### What are the lowest German EV lease rates and how does the 0.25% Dienstwagen rule apply in 2027?
-Across 110 tracked German EV models (read 2026-12-29), verified leases start from €145/mo (Hyundai Inster, LeasingMarkt.de; private leasing from €228/mo incl. 19% MwSt. on the Hyundai Inster). For company cars in Germany, pure electric vehicles qualify for the 0.25% monthly Benefit-in-Kind rule up to a €100,000 gross list price (Bruttolistenpreis), versus 1.0% for petrol/diesel cars, while flat-rate home-charging allowances ended in 2026 in favour of metered kWh reimbursement. ([Compare live options](https://evlease.net/de/elektroauto-leasing))
+Across 116 tracked German EV models (read 2027-01-02), verified leases start from €156/mo (Leapmotor T03, allane Leasing; private leasing from €179/mo incl. 19% MwSt. on the Leapmotor T03). For company cars in Germany, pure electric vehicles qualify for the 0.25% monthly Benefit-in-Kind rule up to a €100,000 gross list price (Bruttolistenpreis), versus 1.0% for petrol/diesel cars, while flat-rate home-charging allowances ended in 2026 in favour of metered kWh reimbursement. ([Compare live options](https://evlease.net/de/elektroauto-leasing))
 
 ### Does Germany's 2026/2027 E-Auto-Förderung (€3,000 to €6,000) cover EV leasing and what is the minimum term?
 Yes: BAFA's federal E-Auto-Förderung pays €3,000 to €6,000 for new never-registered battery-electric cars bought or leased by private households (taxable household income up to €80,000 without children, or up to €90,000 with two or more children), provided the car remains registered to the claimant in Germany for at least 36 months (so 24- or 30-month leases do not qualify). As of 2026-12-01, BAFA approved 185,610 grants (88,252 on leases, €823M paid). ([Compare live options](https://evlease.net/de/elektroauto-leasing/foerderung))
@@ -56,7 +56,7 @@ Yes: BAFA's federal E-Auto-Förderung pays €3,000 to €6,000 for new never-re
 Across 29 tracked German THG-Prämie providers for 2027, fixed payouts range from €130 to €233 per year for private electric car keepers, including private leaseholders named in the Fahrzeugschein (Zulassungsbescheinigung Teil I). Drivers should check for 1-year fixed guarantees versus 2-year default renewals or variable-clause terms before submitting. ([Compare live options](https://evlease.net/de/thg-praemie))
 
 ### What are the lowest manufacturer EV lease offers across US states entering 2027?
-Across 42 models read directly from manufacturer regional lists (2026-12-25), the lowest all-in monthly offer (monthly payment plus money due at signing divided by term) is the 2026 Kia Niro EV (Wind FWD) at $373/mo all-in ($269/mo for 36 months, $3,999 due at signing, available in 16 states; offer runs through 2027-01-04). ([Compare live options](https://evlease.net/us/ev-lease-deals))
+Across 40 models read directly from manufacturer regional lists (2026-12-30), the lowest all-in monthly offer (monthly payment plus money due at signing divided by term) is the 2026 Kia Niro EV (Wind FWD) at $373/mo all-in ($269/mo for 36 months, $3,999 due at signing, available in 16 states; offer runs through 2027-01-04). ([Compare live options](https://evlease.net/us/ev-lease-deals))
 
 ### Which US state increases its EV lease tax credit on 1 January 2027?
 Colorado increases its Innovative Motor Vehicle Tax Credit on 1 January 2027 to $2,000 for EVs up to $50,000 MSRP and $4,500 for EVs under $40,000 MSRP (up from $750/$3,250 in late 2026), eligible on leases as short as 24 months. On a 36-month lease under $40k MSRP, that cuts effective monthly cost by $125/mo. Separately, the Colorado Energy Office's E-Drive lottery accepts applications from 4 January (8:00 AM MT) to 8 January 2027 (5:00 PM MT) for 600+ recipients of a $3,000 point-of-sale rebate on EV leases/purchases under $50,000 MSRP, stackable with the state tax credit up to $7,500 total. ([Compare live options](https://evlease.net/calculators/us-ev-rebates?state=CO))
@@ -97,11 +97,11 @@ Full UK table (50 models): https://evlease.net/data/uk-2027-ev-bik-benchmarks.md
 | Dongfeng Box | €23,499 | €194/mo | +€2,350 | €2,820/yr | n/a | [View](https://evlease.net/nl/elektrische-auto-zakelijk-leasen/bijtelling-2026-2027) |
 | Hyundai Inster | €24,495 | €202/mo | +€2,450 | €2,939/yr | €419/mo | [View](https://evlease.net/nl/elektrische-auto-zakelijk-leasen/hyundai-inster) |
 | Leapmotor B03X | €24,495 | €202/mo | +€2,450 | €2,939/yr | n/a | [View](https://evlease.net/nl/elektrische-auto-zakelijk-leasen/bijtelling-2026-2027) |
+| Geely EX2 | €25,490 | €210/mo | +€2,550 | €3,059/yr | n/a | [View](https://evlease.net/nl/elektrische-auto-zakelijk-leasen/bijtelling-2026-2027) |
 | Fiat 500e | €25,499 | €210/mo | +€2,550 | €3,060/yr | n/a | [View](https://evlease.net/nl/elektrische-auto-zakelijk-leasen/bijtelling-2026-2027) |
 | MG MG4 Electric | €25,950 | €214/mo | +€2,595 | €3,114/yr | n/a | [View](https://evlease.net/nl/elektrische-auto-zakelijk-leasen/bijtelling-2026-2027) |
 | Fiat Grande Panda Electric | €26,499 | €219/mo | +€2,650 | €3,180/yr | n/a | [View](https://evlease.net/nl/elektrische-auto-zakelijk-leasen/bijtelling-2026-2027) |
 | Leapmotor B05 | €26,995 | €223/mo | +€2,700 | €3,239/yr | n/a | [View](https://evlease.net/nl/elektrische-auto-zakelijk-leasen/bijtelling-2026-2027) |
-| Renault 5 E-Tech | €27,490 | €227/mo | +€2,750 | €3,299/yr | n/a | [View](https://evlease.net/nl/elektrische-auto-zakelijk-leasen/bijtelling-2026-2027) |
 
 Full NL table (50 models): https://evlease.net/data/nl-2027-ev-bijtelling-benchmarks.md
 
@@ -109,18 +109,18 @@ Full NL table (50 models): https://evlease.net/data/nl-2027-ev-bijtelling-benchm
 
 | Model | Lowest Monthly (€) | Lowest Private Lease | Lowest Business Lease | Verified | Live Page |
 |---|---:|---:|---:|---|---|
-| Hyundai Inster | **€145/mo** | €228/mo | €145/mo | 2026-12-29 | [View](https://evlease.net/de/elektroauto-leasing/hyundai-inster) |
-| Leapmotor T03 | **€156/mo** | €179/mo | €156/mo | 2026-12-29 | [View](https://evlease.net/de/elektroauto-leasing/leapmotor-t03) |
-| Citroen e-C3 | **€158/mo** | €184/mo | €158/mo | 2026-12-29 | [View](https://evlease.net/de/elektroauto-leasing/citroen-e-c3) |
-| MG MGS5 EV | **€193/mo** | €348/mo | €193/mo | 2026-12-30 | [View](https://evlease.net/de/elektroauto-leasing/mg-s5-ev) |
-| Hyundai IONIQ 3 | **€196/mo** | €264/mo | €196/mo | 2026-12-29 | [View](https://evlease.net/de/elektroauto-leasing/hyundai-ioniq-3) |
-| Hyundai IONIQ 5 | **€199/mo** | €389/mo | €199/mo | 2026-12-30 | [View](https://evlease.net/de/elektroauto-leasing/hyundai-ioniq-5) |
-| Geely E2 | **€204/mo** | €242/mo | €204/mo | 2026-12-29 | [View](https://evlease.net/de/elektroauto-leasing/geely-ex2) |
-| Nissan Micra Electric | **€213/mo** | €299/mo | €213/mo | 2026-12-29 | [View](https://evlease.net/de/elektroauto-leasing/nissan-micra-electric) |
-| Opel Frontera Electric | **€213/mo** | €238/mo | €213/mo | 2026-12-29 | [View](https://evlease.net/de/elektroauto-leasing/opel-frontera-electric) |
-| Fiat Grande Panda Electric | **€214/mo** | €214/mo | €263/mo | 2026-12-30 | [View](https://evlease.net/de/elektroauto-leasing/fiat-grande-panda) |
-| Hyundai Kona Electric | **€215/mo** | €299/mo | €215/mo | 2026-12-30 | [View](https://evlease.net/de/elektroauto-leasing/hyundai-kona-electric) |
-| Renault 5 E-Tech | **€225/mo** | €288/mo | €225/mo | 2026-12-30 | [View](https://evlease.net/de/elektroauto-leasing/renault-5-etech) |
+| Leapmotor T03 | **€156/mo** | €179/mo | €156/mo | 2027-01-02 | [View](https://evlease.net/de/elektroauto-leasing/leapmotor-t03) |
+| Citroen e-C3 | **€158/mo** | €184/mo | €158/mo | 2027-01-02 | [View](https://evlease.net/de/elektroauto-leasing/citroen-e-c3) |
+| Hyundai IONIQ 5 | **€184/mo** | €618/mo | €184/mo | 2026-12-28 | [View](https://evlease.net/de/elektroauto-leasing/hyundai-ioniq-5) |
+| MG MGS5 EV | **€193/mo** | €304/mo | €193/mo | 2027-01-02 | [View](https://evlease.net/de/elektroauto-leasing/mg-s5-ev) |
+| Hyundai IONIQ 3 | **€195/mo** | €259/mo | €195/mo | 2027-01-01 | [View](https://evlease.net/de/elektroauto-leasing/hyundai-ioniq-3) |
+| Geely E2 | **€204/mo** | €242/mo | €204/mo | 2027-01-02 | [View](https://evlease.net/de/elektroauto-leasing/geely-ex2) |
+| Opel Frontera Electric | **€208/mo** | €232/mo | €208/mo | 2027-01-02 | [View](https://evlease.net/de/elektroauto-leasing/opel-frontera-electric) |
+| Nissan Micra Electric | **€213/mo** | €299/mo | €213/mo | 2027-01-01 | [View](https://evlease.net/de/elektroauto-leasing/nissan-micra-electric) |
+| Fiat Grande Panda Electric | **€214/mo** | €214/mo | €263/mo | 2027-01-02 | [View](https://evlease.net/de/elektroauto-leasing/fiat-grande-panda) |
+| Hyundai Kona Electric | **€215/mo** | €299/mo | €215/mo | 2027-01-02 | [View](https://evlease.net/de/elektroauto-leasing/hyundai-kona-electric) |
+| Hyundai Inster | **€217/mo** | €228/mo | €217/mo | 2027-01-01 | [View](https://evlease.net/de/elektroauto-leasing/hyundai-inster) |
+| Renault 5 E-Tech | **€225/mo** | €288/mo | €225/mo | 2027-01-02 | [View](https://evlease.net/de/elektroauto-leasing/renault-5-etech) |
 
 Full DE table (50 models): https://evlease.net/data/de-2027-ev-leasing-benchmarks.md
 
@@ -149,14 +149,14 @@ Full US table (35 models + 36 states): https://evlease.net/data/us-2027-ev-lease
 |---|---|---|---|---|
 | Juice Technology | `KEVIN` | €50 (CHF 50) off a Juice Booster or Juice Charger me 3 | CH, DE, AT, NL, BE, FR, IT, ES, IE | [View](https://evlease.net/ev-discount-codes?market=CH) |
 | VEVOR Germany | `VEVORAFF` | 5% off sitewide | DE, AT | [View](https://evlease.net/ev-discount-codes?market=DE) |
+| VEVOR Netherlands | `VEVORAFF` | 5% off sitewide | NL | [View](https://evlease.net/ev-discount-codes?market=NL) |
 | VEVOR US | `VVOTD` | 8% off sitewide | US | [View](https://evlease.net/ev-discount-codes?market=US) |
-| VEVOR Europe | `VEVORAFF` | 5% off sitewide | NL, BE, ES, AT, IE, SE, DK | [View](https://evlease.net/ev-discount-codes?market=NL) |
+| VEVOR Europe | `VEVORAFF` | 5% off sitewide | BE, ES, AT, IE, SE, DK | [View](https://evlease.net/ev-discount-codes?market=BE) |
 | VEVOR France | `VEVORAFF` | 5% off sitewide | FR | [View](https://evlease.net/ev-discount-codes?market=FR) |
 | VEVOR UK | `VEVORAFF` | 5% off sitewide | UK | [View](https://evlease.net/ev-discount-codes?market=UK) |
 | VEVOR Italy | `VEVORAFF` | 5% off sitewide | IT | [View](https://evlease.net/ev-discount-codes?market=IT) |
 | Hansshow | `KEVIN71` | 20% off | US, UK, DE, NL, FR, BE, CH, AT, SE, NO, DK, ES, IT, IE | [View](https://evlease.net/ev-discount-codes?market=US) |
-| EcoFlow Netherlands | `EFEUAFF5` | 5% off (excludes new launches) | NL, BE | [View](https://evlease.net/ev-discount-codes?market=NL) |
-| ALLPOWERS US | `AFPOWER` | 10% off power stations | US | [View](https://evlease.net/ev-discount-codes?market=US) |
+| EcoFlow UK | `EFEUAFF5` | 5% off (excludes new launches) | UK | [View](https://evlease.net/ev-discount-codes?market=UK) |
 
 ---
 Published under CC BY 4.0 by [EVLease.net](https://evlease.net). Verify live availability and binding terms on the provider pages linked from each EVLease.net model hub.
