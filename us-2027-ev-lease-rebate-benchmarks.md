@@ -1,7 +1,7 @@
 # US 2027 EV Lease Offers, State Rebates & Utility Level 2 Home-Charger Benchmark
 
 - **Source:** [EVLease.net 2027 Open Benchmark Hub](https://evlease.net/benchmarks/2027) (CC BY 4.0)
-- **Manufacturer lease read date:** 2026-12-25 · **State & utility rebate rules:** verified for 1 January 2027 (Colorado rises to $2,000 up to $50k MSRP / $4,500 under $40k MSRP; 36-month minimum lease traps in NY, NJ, MA, DE; 34 states with utility L2 charger rebates)
+- **Manufacturer lease read date:** 2026-12-30 · **State & utility rebate rules:** verified for 1 January 2027 (Colorado rises to $2,000 up to $50k MSRP / $4,500 under $40k MSRP; 36-month minimum lease traps in NY, NJ, MA, DE; 34 states with utility L2 charger rebates)
 - **Live US hubs:** [51-State US EV Lease Deals](https://evlease.net/us/ev-lease-deals) · [US 51-State Rebate & L2 Calculator](https://evlease.net/calculators/us-ev-rebates) · [US Level 2 Chargers](https://evlease.net/us/ev-chargers) · [Electrician L2 Install Quotes](https://evlease.net/us/ev-charger-installation) · [US Charger Codes](https://evlease.net/ev-discount-codes?market=US)
 - **Machine-readable feeds:** [facts.json](https://evlease.net/facts.json) · [US Lease Offers CSV](https://evlease.net/data/us-ev-lease-offers-by-state.csv) · [2027 Bundle CSV](https://evlease.net/data/ev-2027-tax-charger-bundle.csv) · [MCP Server](https://evlease.net/api/mcp)
 
@@ -39,11 +39,11 @@
 | Cadillac Lyriq | 2027 AWD Luxury w/AWD | $669 | 24 mo | $4,989 | **$849/mo** | 44 | $849/mo | 2027-01-04 | [View Cadillac Lyriq](https://evlease.net/us/ev-lease/cadillac-lyriq) |
 | BMW i5 | 2027 eDrive40 | $749 | 36 mo | $6,969 | **$922/mo** | 51 | $922/mo | 2027-01-04 | [View BMW i5](https://evlease.net/us/ev-lease/bmw-i5) |
 | Genesis Electrified GV70 | 2027 AWD | $779 | 33 mo | $5,999 | **$937/mo** | 51 | $937/mo | 2027-01-04 | [View Genesis Electrified GV70](https://evlease.net/us/ev-lease/genesis-electrified-gv70) |
-| Lucid Gravity | 2027 Touring | $799 | 36 mo | $6,299 | **$952/mo** | 51 | $952/mo | 2026-12-31 | [View Lucid Gravity](https://evlease.net/us/ev-lease/lucid-gravity) |
 | Mercedes-Benz GLC Electric | 2027 400 4MATIC | $849 | 36 mo | $6,598 | **$1009/mo** | 51 | $1009/mo | 2027-01-04 | [View Mercedes-Benz GLC Electric](https://evlease.net/us/ev-lease/mercedes-benz-glc-electric) |
 | Mercedes-Benz EQE Sedan | 2026 320+ | $859 | 36 mo | $6,333 | **$1011/mo** | 51 | $1011/mo | 2027-01-04 | [View Mercedes-Benz EQE Sedan](https://evlease.net/us/ev-lease/mercedes-benz-eqe-sedan) |
 | Mercedes-Benz EQE SUV | 2026 320+ | $859 | 36 mo | $6,333 | **$1011/mo** | 51 | $1011/mo | 2027-01-04 | [View Mercedes-Benz EQE SUV](https://evlease.net/us/ev-lease/mercedes-benz-eqe-suv) |
-| Lucid Air | 2027 Pure | $849 | 36 mo | $7,349 | **$1030/mo** | 51 | $1030/mo | 2026-12-31 | [View Lucid Air](https://evlease.net/us/ev-lease/lucid-air) |
+| GMC Sierra EV | 2026 4WD Elevation | $599 | 24 mo | $11,639 | **$1059/mo** | 26 | $1059/mo | 2027-01-04 | [View GMC Sierra EV](https://evlease.net/us/ev-lease/gmc-sierra-ev) |
+| Volvo EX90 | 2026 Twin Plus | $909 | 36 mo | $8,919 | **$1132/mo** | 51 | $1132/mo | 2027-01-04 | [View Volvo EX90](https://evlease.net/us/ev-lease/volvo-ex90) |
 
 ## US States with 2027 EV Lease Rebates & Utility Level 2 Charger Incentives (36 States)
 
